@@ -1,0 +1,14 @@
+{
+  "name": "Station WF-907",
+  "short_name": "WF-907",
+  "description": "Gamified study app for the Adobe Workfront Core Developer Expert exam (AD0-E907)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e23",
+  "theme_color": "#0b0e23",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

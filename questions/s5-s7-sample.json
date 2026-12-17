@@ -1,0 +1,458 @@
+[
+ {
+  "id": "s5-merge-001",
+  "section": 5,
+  "objective": 1,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A PMO lead builds a Work Item report and wants the Task Name and Issue Name to show in one column called Work Item. She plans to add sharecol=true in text mode without adding a separator column for a line break. Why is this approach a good fit here?",
+  "options": [
+   "A merged column without a line break keeps conditional formatting from both columns",
+   "A work item is either a task or an issue, so the two values never appear on one row together",
+   "Columns merged without a line break also stay merged when the view is exported to Excel",
+   "Merging without a line break is the only way to merge columns that use the viewalias attribute"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Merging without a line break is the recommended approach when the two columns can never both hold a value for the same record. A Work Item is always either a task or an issue, so the values never run together.",
+  "distractors": {
+   "0": "When merged columns have different formatting, only the formatting of the first column is kept.",
+   "2": "Merged columns are split back into separate columns in an Excel or Tab Delimited export.",
+   "3": "viewalias limits merging in general. Adobe advises avoiding it, or putting it last in the column."
+  },
+  "quote": "This approach is recommended when you merge two columns that can never show a value for the same record at the same time.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-wild-001",
+  "section": 5,
+  "objective": 2,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "Twelve department heads each need a project report that shows only the projects of their own Home Group. Most of them belong to several groups. The admin wants to build and maintain a single report. Which filter rule meets the requirement?",
+  "options": [
+   "Group ID Equals $$USER.otherGroupIDs",
+   "Group ID Equals $$USER.homeGroupID",
+   "Team ID Equals $$USER.homeTeamID",
+   "Company ID Equals $$USER.companyID"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "$$USER.homeGroupID resolves to the Home Group of whoever is logged in, so one shared report returns different results for each department head.",
+  "distractors": {
+   "0": "$$USER.otherGroupIDs includes all groups on the user's profile, not only the Home Group, so users in several groups would see too much.",
+   "2": "Teams and groups are different objects. A project's group is not the user's Home Team.",
+   "3": "$$USER.companyID filters by the user's company, not by their group."
+  },
+  "quote": "For example, filtering for $$USER.homeGroupID in a project report retrieves only projects associated with the Home Group of the user who is logged in.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-parent-001",
+  "section": 5,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A resource manager wants a task report that lists only standalone working tasks: tasks that have no parent task and no children of their own. Which text mode filter returns exactly that list?",
+  "options": [
+   "numberOfChildren=0, numberOfChildren_Mod=eq",
+   "parentID_Mod=notblank",
+   "numberOfChildren=0, numberOfChildren_Mod=eq, parentID_Mod=isblank",
+   "numberOfChildren=0, numberOfChildren_Mod=eq, parentID_Mod=notblank"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "No children (numberOfChildren=0) combined with no parent (parentID_Mod=isblank) returns tasks that are neither parents nor children: standalone working tasks.",
+  "distractors": {
+   "0": "This returns all working tasks, including children of other tasks.",
+   "1": "This returns child tasks, some of which can be parents themselves.",
+   "3": "This returns child tasks with no children, which are not standalone because they have a parent."
+  },
+  "quote": "This pulls a report for all tasks in your system that have no parents nor children. These are standalone working tasks.",
+  "source": "filter-parent-task-filter"
+ },
+ {
+  "id": "s5-chart-001",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "Which chart type can you add to a Workfront report that has no grouping?",
+  "options": [
+   "Gauge chart",
+   "Pie chart",
+   "Line chart",
+   "Bubble chart"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Most charts need the report results to be grouped first. The gauge chart is the only exception.",
+  "distractors": {
+   "1": "A pie chart uses the grouping for its wedges, so it needs a grouping.",
+   "2": "A line chart needs a grouping like the other chart types.",
+   "3": "A bubble chart needs a grouping like the other chart types."
+  },
+  "quote": "The only chart that can be added without a grouping is a gauge chart.",
+  "source": "add-chart-report"
+ },
+ {
+  "id": "s6-appr-001",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "An approval step on a project is assigned to the Creative Director job role. Who can make a decision on that step?",
+  "options": [
+   "Only the user who added the Creative Director role to the Project Team",
+   "Any user in the system with Creative Director as their Primary Role",
+   "Any member of the Home Team of the project owner",
+   "Any user on the Project Team with Creative Director as their Primary or Other Role"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Approvals assigned to a job role can be decided by any Project Team member who holds that job role, either as Primary Role or as one of their Other Roles.",
+  "distractors": {
+   "0": "The decision is not tied to whoever added the role.",
+   "1": "The user must be on the Project Team, and Other Roles count too.",
+   "2": "That describes an approval assigned to a team, not to a job role."
+  },
+  "quote": "The role associated with the approval can be either their Primary Role or any Other Roles.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-grpappr-001",
+  "section": 6,
+  "objective": 4,
+  "type": "multi",
+  "difficulty": 3,
+  "prompt": "A project in the Brand group has a group-level approval process on the project itself, and the same group-level process is set as the Task Default Approval Process. The project owner changes the project's group to Digital. What happens? (Choose two.)",
+  "options": [
+   "The project's approval becomes a single-use approval process",
+   "The project's approval is removed and the project status resets to Planning",
+   "The Task Default Approval Process field is reset to N/A",
+   "The approval process is moved to the Digital group automatically",
+   "Existing task approvals are converted to system-level global approval processes"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "When the group of a project changes, approvals already attached to the project, tasks and issues become single-use approval processes, with the status matched to a similar status of the new group. Default approval fields such as Task Default Approval Process are reset to N/A.",
+  "distractors": {
+   "1": "The approval is kept as a single-use approval process, not removed.",
+   "3": "The global approval process keeps its group. Only the attached copy becomes single-use.",
+   "4": "Task approvals also become single-use approval processes, not system-level ones."
+  },
+  "quote": "Becomes a single-use approval process and the status associated with it updates to match a similar status for the new group.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s6-grpappr-002",
+  "section": 6,
+  "objective": 8,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A company is reorganizing, and 30 projects will move from the Events group to the Field Marketing group. The projects use group-level approval processes tied to Events group statuses. What should the Workfront administrator recommend before the group is changed?",
+  "options": [
+   "Lock the Events group statuses so they are inherited by the Field Marketing group",
+   "Remove the group-level approval processes from the projects, tasks and issues first",
+   "Convert the group statuses to system statuses so the approvals stay group-level",
+   "Create a Baseline on each project so the approvals can be restored after the move"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Changing the group can create a conflict between the approval statuses of the old group and the system-level statuses, which can cause errors. Adobe advises removing the group-level approval processes before updating the group.",
+  "distractors": {
+   "0": "Locked statuses flow down to subgroups only. Field Marketing is a separate group, so nothing is inherited.",
+   "2": "Changing statuses does not stop the attached approvals from conflicting when the group changes.",
+   "3": "A Baseline is a snapshot of dates and estimates. It does not store or restore approval processes."
+  },
+  "quote": "Consider removing the group-level approval processes on the project, or its tasks or issues before updating the group of the project.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s6-ms-001",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "A campaign has eight deliverable projects. Leadership wants a high-level view of where each one stands, using the same set of checkpoints. Which statement about designing the Milestone Path is correct?",
+  "options": [
+   "Each milestone should name a specific deliverable of one project",
+   "Milestones should match the task names of the first project template",
+   "The milestone steps must be general phases or stages of any project",
+   "Each project should get its own Milestone Path so its tasks can be mapped"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "One Milestone Path can be associated with many projects, so its milestones should be general phases that apply to any of them. Key tasks in each project are then associated with those milestones.",
+  "distractors": {
+   "0": "Deliverable-specific milestones would not fit the other projects that share the path.",
+   "1": "Milestones are general phases. Tasks are linked to them, so task names do not need to match.",
+   "3": "A separate path per project defeats the purpose of one shared view across all projects."
+  },
+  "quote": "Because you can associate a milestone path to multiple projects, the milestone steps must be general phases or stages of any project.",
+  "source": "create-milestone-path"
+ },
+ {
+  "id": "s6-rate-001",
+  "section": 6,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "Halfway through a client project, the project manager overrides the billing rate of the Consultant job role on the project from $120 to $140 an hour. The client agreed that the hours already logged stay at $120. Tasks use the Role Hourly Revenue Type. What must happen so the earlier hours keep the old rate?",
+  "options": [
+   "Create a Baseline before the override so Actual Revenue stays frozen",
+   "Include the earlier hours in a Billing Record and mark it as Billed",
+   "Turn off Recalculate Finance on the project until the project is closed",
+   "Change the Revenue Type of the completed tasks to Fixed Revenue"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Overriding the role rate recalculates Actual Revenue with the new rate. Only hours included in a Billing Record marked as Billed keep the rate they were billed at.",
+  "distractors": {
+   "0": "A Baseline is a snapshot for comparison. It does not stop Actual Revenue from being recalculated.",
+   "2": "Recalculate Finance is a manual action, not a setting that you can turn off, and changing the override already triggers recalculation of Actual Revenue.",
+   "3": "Changing the Revenue Type would change how revenue is calculated, not keep the agreed hourly rate."
+  },
+  "quote": "If you want to keep the hours that you have already logged on the project before you overrode the original billing rate billed at the original rate, you must include them into a Billing Record, and you must mark the Billing Record as Billed.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-rate-002",
+  "section": 6,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "An agency (not on the Workflow Ultimate package) raises the Designer job role rate on the company record of Client X. Existing projects for Client X still use the old rate. The option to apply company-level rate changes on manual finance recalculation is not enabled. How does the admin get the new rate onto a project?",
+  "options": [
+   "Remove the company from the project, update the rate, then re-attach the company",
+   "Change the Designer billing rate at the system level, then recalculate the timeline",
+   "Attach a rate card to the project to pull in the updated company rate",
+   "Run Recalculate Finance on each project to pull in the new company rate"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A project does not pick up a changed company billing rate automatically. The company must be removed from the project, the rate updated, and the company re-attached before the new rate takes effect.",
+  "distractors": {
+   "1": "Company and project rates take priority over the system-level rate, and a timeline recalculation does not touch finances.",
+   "2": "Rate cards are a Workflow Ultimate feature and carry their own rates, not the company rate.",
+   "3": "Without that option enabled, a manual finance recalculation does not apply the changed company rate."
+  },
+  "quote": "You must remove the Company from the project, update the rate for the Company, then re-attach the Company to the project, before the new Company rate takes effect on the project.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-util-001",
+  "section": 6,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "A project has one task with 10 Planned Hours assigned to a Consultant billed at $20 an hour, and the project has $100 of Fixed Revenue. The finance lead sees $300 Planned Revenue in Project Details but $200 in the project's Utilization report. What explains the difference?",
+  "options": [
+   "The Utilization report shows only Budgeted Revenue from the Business Case",
+   "The Utilization report counts only hours already logged against the task",
+   "The Utilization report shows only revenue tied to tasks, not the project's Fixed Revenue",
+   "The Utilization report uses the system-level role rate instead of the project rate"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Planned Revenue in Project Details includes task revenue plus the project's Fixed Revenue. The Utilization report only includes Planned Revenue from the tasks.",
+  "distractors": {
+   "0": "Budgeted Revenue is a separate column. The $200 is the Planned Revenue of the task.",
+   "1": "Planned Revenue is based on Planned Hours. Logged hours drive Actual Revenue.",
+   "3": "Both values use the same $20 rate. The gap is exactly the $100 Fixed Revenue."
+  },
+  "quote": "The Planned Revenue in the Utilization Report displays Planned Revenue associated only with the tasks in the project.",
+  "source": "view-utilization-information"
+ },
+ {
+  "id": "s6-jr-001",
+  "section": 6,
+  "objective": 6,
+  "type": "multi",
+  "difficulty": 2,
+  "prompt": "The design department is being onboarded to an existing instance. They ask for a Senior Graphic Designer job role next to the existing Graphic Designer role. Which reasons justify creating the similar job role? (Choose two.)",
+  "options": [
+   "The two roles have different billing rates",
+   "Senior Graphic Designer is the official job title in the HR system",
+   "The department wants roles that only its own group can see",
+   "Capacity must be planned separately for senior and standard designers",
+   "Each designer should have a unique job role for clean resource reports"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explain": "Adobe recommends similar job roles only when there is a clear distinction, such as a different billing rate, work that needs a specific role, or resources managed by role.",
+  "distractors": {
+   "1": "Job roles represent skill sets, not job titles.",
+   "2": "Job roles are global. Use naming conventions to tell apart roles used by different groups.",
+   "4": "Roles that are too granular are discouraged. A role per person defeats role-based planning."
+  },
+  "quote": "The billing rate is different. For example, a senior graphic designer may be billed at a different rate than a graphic designer.",
+  "source": "job-roles-bp"
+ },
+ {
+  "id": "s6-ga-001",
+  "section": 6,
+  "objective": 8,
+  "type": "multi",
+  "difficulty": 2,
+  "prompt": "A global company has 25 Workfront administrators across many departments. The system owner wants to move to a group administration model. Which steps does Adobe recommend before designating group administrators? (Choose two.)",
+  "options": [
+   "Make note of the current number of Workfront administrators",
+   "Give each future group administrator the System Administrator access level",
+   "Assign a group administrator to every subgroup in the hierarchy",
+   "Determine whether some Workfront administrators can become group administrators",
+   "Assign layout templates to individual users instead of to groups"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explain": "Adobe recommends taking stock of how many Workfront administrators and groups you have, and checking whether some admins can be changed to group administrators instead.",
+  "distractors": {
+   "1": "Group administrators need a Plan or Standard license and suitable access, not full system admin rights.",
+   "2": "Top-level groups need a group administrator. For subgroups it is optional.",
+   "4": "Adobe recommends assigning groups or subgroups, not users, to layout templates for better user management."
+  },
+  "quote": "Determine whether you can change the access level of some of the Workfront administrators and designate them as group administrators instead.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-prompt-001",
+  "section": 6,
+  "objective": 6,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A project manager shares a prompted hours report with an external agency by selecting Make this public to external users. The agency says the report always shows all hours, and they cannot pick a date range. What is the cause?",
+  "options": [
+   "Prompts need a Run As User before they work for anyone outside the owner",
+   "The report needs Manage permission for the prompts to show",
+   "Date-based prompts are only filtered by the system time zone",
+   "Users opening a public share link cannot run the report with its prompts"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Through a public share link the report shows without prompts applied. To use prompts, a user needs Workfront credentials, must log in, and must open the report directly in Workfront.",
+  "distractors": {
+   "0": "A Run As User sets whose access the results use. It does not enable prompts on a public link.",
+   "1": "View permission is enough to run a report with prompts inside Workfront.",
+   "2": "Date-based prompts use the browser's time zone, and that does not cause prompts to be missing."
+  },
+  "quote": "When you share a report publicly, users cannot run the report with applied prompts, unless they: have Workfront credentials, log in first, and navigate to the report directly in Workfront (not through the public share link).",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "s7-goals-001",
+  "section": 7,
+  "objective": 1,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A consultant starts a Workfront implementation for a shared services group that supports Marketing, Legal and IT. The sponsor wants to start building request queues and templates next week. What does Adobe recommend doing first?",
+  "options": [
+   "Build one pilot template per department and refine it based on feedback",
+   "Import all active work with Kick-Starts so the teams start from real data",
+   "Document current processes, structure and workflows, then define objectives",
+   "Set up a dashboard of current projects so that the sponsor can measure adoption"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Adobe recommends documenting current processes, organizational structure and workflows first, then defining how Workfront fits the organization. Success criteria come from those objectives.",
+  "distractors": {
+   "0": "Templates come after you know which processes are repeatable and what the objectives are.",
+   "1": "Loading data before the processes and structure are understood locks in an unplanned setup.",
+   "3": "A dashboard can support a success metric, but you need objectives and success criteria first."
+  },
+  "quote": "We recommend you start by documenting your current processes, organizational structure, and workflows, and then define your overall objectives for how Workfront fits in your organization.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-prefs-001",
+  "section": 7,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "During design, the EMEA group admin asks to set Typical hours per work day to 7.5 for EMEA only, while the US group keeps 8. Which response is correct?",
+  "options": [
+   "The admin unlocks Timeline Calculations so EMEA can set its own value",
+   "The EMEA group admin can change it in the group's project preferences",
+   "It can be set per project in the Finance area of Project Details",
+   "It is a system-wide value that Workfront administrators cannot unlock"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Typical hours per work day and Typical work days per week are Timeline Calculations preferences, which cannot be unlocked for groups. They drive duration conversion and the FTE value, so they should be decided carefully at the start.",
+  "distractors": {
+   "0": "Most project preferences can be unlocked for groups, but Timeline Calculations cannot.",
+   "1": "Group admins can only edit project preferences that are unlocked, and this one cannot be unlocked.",
+   "2": "The Finance area lets a project manager change items like the Performance Index Method, not typical hours per day."
+  },
+  "quote": "Workfront administrators cannot unlock Timeline Calculations preferences.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-prefs-002",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "An admin changes the User Time Off preference from Consider user time off in task durations to Ignore user time off in task durations. Which projects use the new setting?",
+  "options": [
+   "All projects with a status of Current, after the nightly recalculation",
+   "All projects, as soon as their timelines are next recalculated",
+   "Only projects and templates created after the change",
+   "Only projects that belong to groups with the preference unlocked"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Only projects and templates created after the change inherit the new User Time Off setting. Existing projects keep the setting they had.",
+  "distractors": {
+   "0": "The nightly recalculation recalculates timelines. It does not apply the new preference to existing projects.",
+   "1": "A timeline recalculation does not apply the new preference to existing projects.",
+   "3": "Locking only decides whether groups can set their own value. It does not change which existing projects are affected."
+  },
+  "quote": "When you change this setting, only the projects and templates created after the change inherit the updated setting.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-appr-001",
+  "section": 7,
+  "objective": 2,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "A new regulation says Legal must sign off before any campaign project moves to Current. The admin creates a system-level approval process for the Current status with Legal as the approver. Forty campaign projects are already in Planning. What else is needed so the rule applies to those projects?",
+  "options": [
+   "Nothing, because a global approval process applies to all items with that status",
+   "Attach the approval process to the existing projects and to the campaign template",
+   "Recalculate the timelines of the existing projects so the approval is picked up",
+   "Set the approval process as the Task Default Approval Process on each project"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Work items do not get an approval process automatically, so it has to be attached manually to the in-flight projects. Attaching it to the template covers projects created later.",
+  "distractors": {
+   "0": "A global approval process is only available to attach. It does nothing until it is attached to an item.",
+   "2": "Timeline recalculation changes dates. It does not attach approvals.",
+   "3": "The Task Default Approval Process applies to new tasks on the project, not to the project status change."
+  },
+  "quote": "When you create a work item, it does not automatically have an approval process attached. You must attach one manually if you want to use one.",
+  "source": "approval-process-in-workfront"
+ }
+]

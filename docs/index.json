@@ -1,0 +1,326 @@
+[
+ {
+  "id": "job-roles-bp",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront-learn/tutorials-workfront/best-practices/job-roles-bp",
+  "section": 6,
+  "file": "docs/job-roles-bp.md"
+ },
+ {
+  "id": "request-queues-bp",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront-learn/tutorials-workfront/best-practices/request-queues-bp",
+  "section": 2,
+  "file": "docs/request-queues-bp.md"
+ },
+ {
+  "id": "manage-proof-comments",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront-learn/tutorials-workfront/workfront-proof/review-and-approve-work-for-proof/manage-proof-comments",
+  "section": 4,
+  "file": "docs/manage-proof-comments.md"
+ },
+ {
+  "id": "map-user-attributes",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/add-users/create-manage-users/map-user-attributes",
+  "section": 1,
+  "file": "docs/map-user-attributes.md"
+ },
+ {
+  "id": "access-levels-overview",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/add-users/legacy-access-levels/access-levels-overview",
+  "section": 1,
+  "file": "docs/access-levels-overview.md"
+ },
+ {
+  "id": "error-auto-provisioned-user-cant-log-in",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/admin-setup-tips/error-auto-provisioned-user-cant-log-in",
+  "section": 1,
+  "file": "docs/error-auto-provisioned-user-cant-log-in.md"
+ },
+ {
+  "id": "create-milestone-path",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/customize/approvals-milestones/create-milestone-path",
+  "section": 6,
+  "file": "docs/create-milestone-path.md"
+ },
+ {
+  "id": "how-changes-affect-group-approvals",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/customize/approvals-milestones/how-changes-affect-group-approvals",
+  "section": 6,
+  "file": "docs/how-changes-affect-group-approvals.md"
+ },
+ {
+  "id": "add-a-calculated-field",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/customize/custom-forms/form-designer/design-a-form/add-a-calculated-field",
+  "section": 2,
+  "file": "docs/add-a-calculated-field.md"
+ },
+ {
+  "id": "design-a-form",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/customize/custom-forms/form-designer/design-a-form/design-a-form",
+  "section": 1,
+  "file": "docs/design-a-form.md"
+ },
+ {
+  "id": "use-custom-statuses-as-default-statuses",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/customize/statuses-priority-labels/use-custom-statuses-as-default-statuses",
+  "section": 2,
+  "file": "docs/use-custom-statuses-as-default-statuses.md"
+ },
+ {
+  "id": "define-wf-goals-objectives",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/get-started-administration/define-wf-goals-objectives",
+  "section": 7,
+  "file": "docs/define-wf-goals-objectives.md"
+ },
+ {
+  "id": "group-administrators",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/manage-groups/group-roles/group-administrators",
+  "section": 6,
+  "file": "docs/group-administrators.md"
+ },
+ {
+  "id": "create-or-edit-a-group-status",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/manage-groups/group-statuses/create-or-edit-a-group-status",
+  "section": 1,
+  "file": "docs/create-or-edit-a-group-status.md"
+ },
+ {
+  "id": "manage-group-statuses",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/manage-groups/group-statuses/manage-group-statuses",
+  "section": 1,
+  "file": "docs/manage-group-statuses.md"
+ },
+ {
+  "id": "kick-starts",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/manage-wf/kick-starts/kick-starts",
+  "section": 1,
+  "file": "docs/kick-starts.md"
+ },
+ {
+  "id": "set-project-preferences",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/set-up-wf/configure-system-defaults/set-project-preferences",
+  "section": 7,
+  "file": "docs/set-project-preferences.md"
+ },
+ {
+  "id": "create-an-agile-team",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/agile/agile-in-workfront/create-an-agile-team",
+  "section": 1,
+  "file": "docs/create-an-agile-team.md"
+ },
+ {
+  "id": "link-documents-from-external-apps",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/documents/add-new-documents-to-workfront/link-documents-from-external-apps",
+  "section": 4,
+  "file": "docs/link-documents-from-external-apps.md"
+ },
+ {
+  "id": "create-documents-folder",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/documents/organize-documents/create-documents-folder",
+  "section": 4,
+  "file": "docs/create-documents-folder.md"
+ },
+ {
+  "id": "budget-resources-project-role-views-resource-planner",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/manage-resources/resource-planning-in-adobe-workfront/budget-resources-project-role-views-resource-planner",
+  "section": 3,
+  "file": "docs/budget-resources-project-role-views-resource-planner.md"
+ },
+ {
+  "id": "view-utilization-information",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/manage-resources/resource-utilization/view-utilization-information",
+  "section": 6,
+  "file": "docs/view-utilization-information.md"
+ },
+ {
+  "id": "manage-user-allocations-workload-balancer",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/manage-resources/the-workload-balancer/manage-user-allocations-workload-balancer",
+  "section": 3,
+  "file": "docs/manage-user-allocations-workload-balancer.md"
+ },
+ {
+  "id": "portfolio-optimizer-overview",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/manage-work/portfolio-management/manage-projects-in-portfolio-optimizer/portfolio-optimizer-overview",
+  "section": 3,
+  "file": "docs/portfolio-optimizer-overview.md"
+ },
+ {
+  "id": "portfolio-optimizer-score",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/manage-work/portfolio-management/manage-projects-in-portfolio-optimizer/portfolio-optimizer-score",
+  "section": 3,
+  "file": "docs/portfolio-optimizer-score.md"
+ },
+ {
+  "id": "areas-of-business-case",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/manage-work/projects/define-business-case/areas-of-business-case",
+  "section": 3,
+  "file": "docs/areas-of-business-case.md"
+ },
+ {
+  "id": "create-edit-risks-on-projects",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/manage-work/projects/define-business-case/create-edit-risks-on-projects",
+  "section": 3,
+  "file": "docs/create-edit-risks-on-projects.md"
+ },
+ {
+  "id": "recalculate-project-timeline",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/manage-work/projects/manage-projects/recalculate-project-timeline",
+  "section": 3,
+  "file": "docs/recalculate-project-timeline.md"
+ },
+ {
+  "id": "override-role-billing-rates-and-calculate-project-revenue",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/manage-work/projects/project-finances/override-role-billing-rates-and-calculate-project-revenue",
+  "section": 6,
+  "file": "docs/override-role-billing-rates-and-calculate-project-revenue.md"
+ },
+ {
+  "id": "create-request-queue",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/manage-work/requests/create-and-manage-request-queues/create-request-queue",
+  "section": 2,
+  "file": "docs/create-request-queue.md"
+ },
+ {
+  "id": "dashboards-overview",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/reporting/dashboards/dashboards-overview",
+  "section": 5,
+  "file": "docs/dashboards-overview.md"
+ },
+ {
+  "id": "get-started-dashboards",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/reporting/dashboards/understand-dashboards/get-started-dashboards",
+  "section": 1,
+  "file": "docs/get-started-dashboards.md"
+ },
+ {
+  "id": "calendar-reports-overview",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/reporting/reports/calendars/calendar-reports-overview",
+  "section": 5,
+  "file": "docs/calendar-reports-overview.md"
+ },
+ {
+  "id": "add-chart-report",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/reporting/reports/create-manage-reports/add-chart-report",
+  "section": 5,
+  "file": "docs/add-chart-report.md"
+ },
+ {
+  "id": "add-prompt-report",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/reporting/reports/create-manage-reports/add-prompt-report",
+  "section": 6,
+  "file": "docs/add-prompt-report.md"
+ },
+ {
+  "id": "share-report",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/reporting/reports/create-manage-reports/share-report",
+  "section": 6,
+  "file": "docs/share-report.md"
+ },
+ {
+  "id": "filter-parent-task-filter",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/reporting/reports/custom-view-samples/filter-parent-task-filter",
+  "section": 5,
+  "file": "docs/filter-parent-task-filter.md"
+ },
+ {
+  "id": "view-merge-columns",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/reporting/reports/custom-view-samples/view-merge-columns",
+  "section": 5,
+  "file": "docs/view-merge-columns.md"
+ },
+ {
+  "id": "understand-wildcard-filter-variables",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/reporting/reports/report-elements/understand-wildcard-filter-variables",
+  "section": 5,
+  "file": "docs/understand-wildcard-filter-variables.md"
+ },
+ {
+  "id": "generate-proof-for-a-document",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/create-proofs/generate-proof-for-a-document",
+  "section": 4,
+  "file": "docs/generate-proof-for-a-document.md"
+ },
+ {
+  "id": "automated-workflow",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/proofing-overview/automated-workflow",
+  "section": 4,
+  "file": "docs/automated-workflow.md"
+ },
+ {
+  "id": "configure-proofing-viewer-settings",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/review-proofs-in-workfront/review-a-proof/configure-proofing-viewer-settings",
+  "section": 4,
+  "file": "docs/configure-proofing-viewer-settings.md"
+ },
+ {
+  "id": "approval-process-in-workfront",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/work-approvals/approval-process-in-workfront",
+  "section": 7,
+  "file": "docs/approval-process-in-workfront.md"
+ },
+ {
+  "id": "configure-the-done-button-for-issues",
+  "url": "https://experienceleague.adobe.com/en/docs/workfront/using/teams-groups/create-manage-teams/configure-the-done-button-for-issues",
+  "section": 1,
+  "file": "docs/configure-the-done-button-for-issues.md"
+ },
+ {
+  "id": "frequently-asked-questions-about-kick-starts",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-workfront/using-kick-starts/frequently-asked-questions-about-kick-starts.md",
+  "section": 1,
+  "file": "docs/frequently-asked-questions-about-kick-starts.md"
+ },
+ {
+  "id": "import-data-via-kickstarts",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-workfront/using-kick-starts/import-data-via-kickstarts.md",
+  "section": 1,
+  "file": "docs/import-data-via-kickstarts.md"
+ },
+ {
+  "id": "create-baselines",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/create-projects/create-baselines.md",
+  "section": 3,
+  "file": "docs/create-baselines.md"
+ },
+ {
+  "id": "convert-issues-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/issues/convert-issues/convert-issues-overview.md",
+  "section": 3,
+  "file": "docs/convert-issues-overview.md"
+ },
+ {
+  "id": "resource-pools",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/resource-planning/resource-pools/resource-pools.md",
+  "section": 3,
+  "file": "docs/resource-pools.md"
+ },
+ {
+  "id": "convert-issue-to-project",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/issues/convert-issues/convert-issue-to-project.md",
+  "section": 2,
+  "file": "docs/convert-issue-to-project.md"
+ },
+ {
+  "id": "sharing-permissions-on-objects-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md",
+  "section": 1,
+  "file": "docs/sharing-permissions-on-objects-overview.md"
+ },
+ {
+  "id": "work-with-resource-pools",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/resource-planning/resource-pools/work-with-resource-pools.md",
+  "section": 3,
+  "file": "docs/work-with-resource-pools.md"
+ },
+ {
+  "id": "convert-issues",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/issues/convert-issues/convert-issues.md",
+  "section": 3,
+  "file": "docs/convert-issues.md"
+ },
+ {
+  "id": "customize-default-issue-types",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/customize-default-issue-types.md",
+  "section": 3,
+  "file": "docs/customize-default-issue-types.md"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s1-ks-001",
+  "section": 1, "objective": 3, "type": "scenario", "difficulty": 2,
+  "prompt": "An admin imports a Kick-Start file to create 40 new job roles. Workfront responds: \"Your file was correct, but nothing was imported.\" The sheet names are correct and there is an empty row above the headers. What is the most likely cause?",
+  "options": [
+   "The isNew column is not set to TRUE for the rows to import",
+   "The file was saved as .xlsx instead of .csv",
+   "Job roles can only be created through the API, not with a Kick-Start",
+   "The rows contain the GUIDs of existing job roles, so they were updated instead"
+  ],
+  "answer": [0],
+  "explain": "isNew must be TRUE on every row you want to import, because a Kick-Start can only import new data. Rows with isNew = FALSE are skipped without an error.",
+  "distractors": {
+   "1": "Kick-Start templates are Excel workbooks, so .xlsx is the expected format.",
+   "2": "Job roles are a standard Kick-Start object.",
+   "3": "A Kick-Start cannot modify existing data, so nothing is ever updated."
+  },
+  "quote": "isNew must be TRUE because you can only import new data with a Kick-Start. You cannot Modify existing data via Kick-Start.",
+  "source": "frequently-asked-questions-about-kick-starts"
+ },
+ {
+  "id": "s1-gs-001",
+  "section": 1, "objective": 2, "type": "duel", "difficulty": 2,
+  "prompt": "A group admin edits a status that their group passed down to its subgroups. In which case does the edit also change the status in those subgroups?",
+  "options": [
+   "When the status is locked",
+   "When the status is unlocked",
+   "Only when a Workfront administrator makes the edit",
+   "Never: subgroups always keep their own copy"
+  ],
+  "answer": [0],
+  "explain": "Edits to a locked status flow down to every subgroup that inherited it. Edits to an unlocked status do not.",
+  "distractors": {
+   "1": "Editing an unlocked status does not affect the subgroups that inherited it.",
+   "2": "Group admins of the higher group can make the change too. Being a Workfront administrator is not the deciding factor; whether the status is locked is.",
+   "3": "Inherited locked statuses stay linked to the group above."
+  },
+  "quote": "When you edit a locked status, your changes affect all subgroups that inherited the status from your group.",
+  "source": "create-or-edit-a-group-status"
+ }
+]
