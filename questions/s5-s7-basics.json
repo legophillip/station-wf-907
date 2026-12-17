@@ -1,0 +1,1406 @@
+[
+ {
+  "id": "s5-merge-b01",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-1",
+  "prompt": "Which text mode line merges two columns into one?",
+  "options": [
+   "sharecol=true",
+   "viewalias=true",
+   "textmode=true",
+   "valueformat=HTML"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Adding sharecol=true to the first column merges it with the next one.",
+  "distractors": {
+   "1": "viewalias can even limit how many columns you can merge.",
+   "2": "textmode=true marks a text mode column; it doesn't merge.",
+   "3": "valueformat sets the format of a value, not merging."
+  },
+  "quote": "Add the following text to the first column you want to merge: sharecol=true",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-merge-b02",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-1",
+  "prompt": "When is merging without a line break recommended?",
+  "options": [
+   "When both columns are dates",
+   "When the columns use conditional formatting",
+   "When you export the view to Excel",
+   "When both values never appear together"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Without a break the values run together, so it fits columns that never both have a value, like Task Name and Issue Name.",
+  "distractors": {
+   "0": "Two dates on one row would run together with no break.",
+   "1": "Conditional formatting may not be supported in merged columns.",
+   "2": "In Excel exports merged columns are split out again anyway."
+  },
+  "quote": "This approach is recommended when you merge two columns that can never show a value for the same record at the same time.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-wild-b01",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-1",
+  "prompt": "A report filters on $$USER.ID. Two users open it. What do they see?",
+  "options": [
+   "Both see all users' results",
+   "The report shows an error",
+   "Each sees their own results",
+   "Both see the creator's results"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "User-based wildcards filter by whoever is logged in and looking at the report.",
+  "distractors": {
+   "3": "The wildcard is not tied to the report creator.",
+   "0": "The filter still applies, just per viewer.",
+   "1": "Sharing reports with wildcards is the normal use."
+  },
+  "quote": "When you share such a filter or report with another user, the wildcard retrieves information for the user looking at the report. The two users see different results.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b02",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-1",
+  "prompt": "Which wildcard returns the ID of the logged-in user?",
+  "options": [
+   "$$USER.accessLevelID",
+   "$$USER.ID",
+   "$$USER.homeGroupID",
+   "$$NOW"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "$$USER.ID is the most common user-based variable and returns the logged-in user's ID.",
+  "distractors": {
+   "2": "This returns the ID of the user's Home Group.",
+   "3": "$$NOW is a date wildcard for the current date and time.",
+   "0": "This returns the ID of the user's access level."
+  },
+  "quote": "The most common user-based variable is $$USER.ID. This always returns the ID of the logged in user.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b03",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-2",
+  "prompt": "What time does $$TODAY stand for?",
+  "options": [
+   "Midnight of the current day",
+   "The current date and time",
+   "The start of this week",
+   "Noon of the current day"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "$$TODAY is midnight today. $$NOW includes the current time.",
+  "distractors": {
+   "1": "That is $$NOW.",
+   "2": "That would be $$TODAYb (beginning of week).",
+   "3": "No wildcard means noon."
+  },
+  "quote": "$$TODAY is always equal to midnight for the current day.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b04",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-2",
+  "prompt": "Which wildcard means two weeks from the start of this week?",
+  "options": [
+   "$$TODAY+2w",
+   "$$NOWe+2w",
+   "$$TODAYb-2w",
+   "$$TODAYb+2w"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "b means beginning of the period, +2w adds two weeks.",
+  "distractors": {
+   "0": "Without b it counts two weeks from today, not from the week start.",
+   "1": "e means the end of the period.",
+   "2": "The minus sign subtracts two weeks."
+  },
+  "quote": "For example, the wildcard $$TODAYb+2w refers to \"2 weeks from the beginning of this week.\"",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-parent-b01",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-parent-1",
+  "prompt": "Which filter shows only working tasks (no children)?",
+  "options": [
+   "parentID_Mod=isblank",
+   "numberOfChildren_Mod=gt",
+   "numberOfChildren=0",
+   "parentID_Mod=notblank"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Tasks with zero children are working tasks, not parent tasks.",
+  "distractors": {
+   "3": "This finds child tasks, which may still be parents.",
+   "0": "This finds tasks with no parent, which can still have children.",
+   "1": "Greater than would find parent tasks."
+  },
+  "quote": "This pulls a report for all tasks which are working tasks in your system. Some of these tasks could have a parent, but they are not parent tasks themselves.",
+  "source": "filter-parent-task-filter"
+ },
+ {
+  "id": "s5-parent-b02",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-parent-1",
+  "prompt": "What does Parent ID Is Not Blank return?",
+  "options": [
+   "Tasks without any subtasks",
+   "Tasks that are children of a parent",
+   "Only standalone tasks",
+   "Only parent tasks"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A task with a Parent ID is a child task; it could still have children of its own.",
+  "distractors": {
+   "2": "Standalone tasks have no parent.",
+   "3": "It returns children, not parents.",
+   "0": "That is Number of Children = 0."
+  },
+  "quote": "This pulls a report for all tasks in your system that have parents and are children tasks of those parents.",
+  "source": "filter-parent-task-filter"
+ },
+ {
+  "id": "s5-chart-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-chart-1",
+  "prompt": "What must a report have before you add most charts?",
+  "options": [
+   "A Grouping",
+   "A Prompt",
+   "A calculated column",
+   "A dashboard"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Charts need grouped results; only a gauge chart works without one.",
+  "distractors": {
+   "1": "Prompts are optional filters, not needed for charts.",
+   "2": "A calculated column is not required.",
+   "3": "Charts live on the report itself."
+  },
+  "quote": "You cannot add charts to most reports unless you first group the information in the report. The only chart that can be added without a grouping is a gauge chart.",
+  "source": "add-chart-report"
+ },
+ {
+  "id": "s5-chart-b02",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-chart-1",
+  "prompt": "Which chart can be added without a grouping?",
+  "options": [
+   "Pie chart",
+   "Bar chart",
+   "Line chart",
+   "Gauge chart"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The gauge chart is the only chart that doesn't need a grouping.",
+  "distractors": {
+   "0": "Pie wedges come from a grouping.",
+   "1": "Bars come from a grouping.",
+   "2": "The line chart's X axis uses a grouping."
+  },
+  "quote": "You cannot add charts to most reports unless you first group the information in the report. The only chart that can be added without a grouping is a gauge chart.",
+  "source": "add-chart-report"
+ },
+ {
+  "id": "s5-cal-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-cal-1",
+  "prompt": "Which objects can a calendar report show?",
+  "options": [
+   "Hours and expenses",
+   "Documents and proofs",
+   "Tasks, issues and projects",
+   "Only projects"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Calendar reports display date information for tasks, issues and projects.",
+  "distractors": {
+   "3": "Tasks and issues are also supported.",
+   "0": "Hours and expenses are not calendar objects.",
+   "1": "Documents and proofs are not calendar objects."
+  },
+  "quote": "You can display date information in a calendar report for the following objects: Tasks Issues Projects",
+  "source": "calendar-reports-overview"
+ },
+ {
+  "id": "s5-cal-b02",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-cal-1",
+  "prompt": "A calendar report gives a 504 error. Likely cause?",
+  "options": [
+   "Missing chart",
+   "Too many filters",
+   "Too many shared users",
+   "No grouping added"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The docs say a 504 error usually means too many filters in the calendar.",
+  "distractors": {
+   "2": "Sharing does not cause a 504 error.",
+   "3": "Groupings are optional in calendars.",
+   "0": "Calendars do not need a chart."
+  },
+  "quote": "If you see a 504 error when running a calendar report, you probably have too many filters in the report.",
+  "source": "calendar-reports-overview"
+ },
+ {
+  "id": "s5-dash-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-dash-1",
+  "prompt": "You share a dashboard. What happens to its reports?",
+  "options": [
+   "They are shared too by default",
+   "They stay private",
+   "They are copied to each user",
+   "Only charts are shared"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Sharing a dashboard also shares its reports, calendars and external pages.",
+  "distractors": {
+   "1": "Reports inherit the dashboard's sharing by default.",
+   "2": "No copies are made; the same reports are shared.",
+   "3": "The whole report is shared, not only its chart."
+  },
+  "quote": "When you share a dashboard with users, all the reports, calendars, and external pages that are on the dashboard are also shared with the same users by default.",
+  "source": "get-started-dashboards"
+ },
+ {
+  "id": "s5-dash-b02",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-dash-1",
+  "prompt": "How many items can a dashboard hold?",
+  "options": [
+   "Up to 10",
+   "Up to 50",
+   "No limit",
+   "Up to 25"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A dashboard holds up to 25 reports, calendars or external pages.",
+  "distractors": {
+   "0": "The limit is higher than 10.",
+   "1": "The limit is lower than 50.",
+   "2": "There is a limit of 25."
+  },
+  "quote": "You can populate a dashboard with up to 25 of the following items in Adobe Workfront:",
+  "source": "get-started-dashboards"
+ },
+ {
+  "id": "s5-prompt-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-prompt-1",
+  "prompt": "How is a prompt different from a filter?",
+  "options": [
+   "It only works in text mode",
+   "It replaces the report view",
+   "It can change on each run",
+   "It is hard coded in the report"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Filters are hard coded; prompts let you pick criteria each time you run the report.",
+  "distractors": {
+   "3": "Being hard coded describes a filter.",
+   "0": "Prompts are built in Report Settings, not only text mode.",
+   "1": "Prompts filter results; they don't change the view."
+  },
+  "quote": "Prompts are open filters that can be customized and applied differently every time you run a report.",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "s5-share-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-share-1",
+  "prompt": "Which report permission lets someone only see and run it?",
+  "options": [
+   "Edit Access",
+   "View",
+   "Manage",
+   "Contribute"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "View lets the recipient see and run the report.",
+  "distractors": {
+   "2": "Manage gives full edit access.",
+   "3": "Contribute is not a report sharing option.",
+   "0": "Edit is set in the access level, not here."
+  },
+  "quote": "Allows your recipient access to see the report in the  Reports  area and run it.",
+  "source": "share-report"
+ },
+ {
+  "id": "s5-share-b02",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-share-1",
+  "prompt": "Which report permission gives full edit access?",
+  "options": [
+   "Manage",
+   "View",
+   "Share",
+   "Owner"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Manage gives full edit access to the report.",
+  "distractors": {
+   "1": "View only lets them see and run it.",
+   "2": "Share is an advanced setting, not the level.",
+   "3": "Owner is not a sharing option."
+  },
+  "quote": "Allows your recipient full edit access to the report.",
+  "source": "share-report"
+ },
+ {
+  "id": "s6-appr-b01",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-1",
+  "prompt": "What starts an approval process on a task?",
+  "options": [
+   "Logging hours on the task",
+   "Assigning a new user",
+   "Adding a document",
+   "Changing to its linked status"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Each approval process is tied to a status; setting that status starts it.",
+  "distractors": {
+   "0": "Hours don't trigger approvals.",
+   "1": "Assignments don't trigger approvals.",
+   "2": "Document approvals are separate from work item approvals."
+  },
+  "quote": "Each approval process corresponds to a certain work item status in the Workfront system.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b02",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-1",
+  "prompt": "While waiting for approval, which status shows?",
+  "options": [
+   "On Hold",
+   "Awaiting Review",
+   "Ready for Printing - Pending Approval",
+   "Ready for Printing"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "During the approval, the status shows with '- Pending Approval' added.",
+  "distractors": {
+   "3": "The new status is set only after approval.",
+   "0": "On Hold is a different status.",
+   "1": "Awaiting Review is not the pending label."
+  },
+  "quote": "During the approval process, when they are deliberating whether to approve it or not, the status of the projects displays as Ready for Printing - Pending Approval.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b03",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-2",
+  "prompt": "Can a single-use approval process be reused on another task?",
+  "options": [
+   "Only by a Workfront administrator",
+   "No, only on its own item",
+   "Yes, within the same project",
+   "Yes, within the same group"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A single-use approval process only affects the item it was created for.",
+  "distractors": {
+   "2": "Even in the same project it can't be reused.",
+   "3": "Group-level global approvals are the reusable group option.",
+   "0": "Admins also can't reuse it."
+  },
+  "quote": "You can use a single-use approval process only once for the specific item for which it was created.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b04",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-2",
+  "prompt": "Who can create a single-use approval on an item?",
+  "options": [
+   "A user with Manage permissions",
+   "Only the Workfront administrator",
+   "Any user with View permissions",
+   "Only the project sponsor"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Manage permissions to the object are enough to attach a single-use approval.",
+  "distractors": {
+   "1": "Admins can, but they are not the only ones.",
+   "2": "View permissions are not enough.",
+   "3": "Sponsors don't have special rights here."
+  },
+  "quote": "you can create and attach a single-use approval process to it when you have Manage permissions to the object for which you want to attach the approval process.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b05",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-3",
+  "prompt": "Which approval type is reusable but only for one group?",
+  "options": [
+   "System-level global approval process",
+   "Single-use approval process",
+   "Legacy document approval",
+   "Group-level global approval process"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Group-level global approvals are reusable within one group.",
+  "distractors": {
+   "0": "System-level ones are for the whole system.",
+   "1": "Single-use ones are not reusable.",
+   "2": "That is for documents, not work items."
+  },
+  "quote": "A group administrator with administrative access to approval processes can create a group-level global approval process for use only by a certain group that they manage.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-grpchg-b01",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-grpchg-1",
+  "prompt": "A project changes group. Its group approval becomes:",
+  "options": [
+   "Deleted from the project",
+   "Unchanged",
+   "A single-use approval process",
+   "A system-level approval process"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Attached group-level approvals become single-use and their status maps to the new group.",
+  "distractors": {
+   "3": "It does not become system-wide.",
+   "0": "It stays on the project as single-use.",
+   "1": "It changes to single-use."
+  },
+  "quote": "Becomes a single-use approval process and the status associated with it updates to match a similar status for the new group.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s6-grpchg-b02",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-grpchg-1",
+  "prompt": "Best step before changing a project's group?",
+  "options": [
+   "Reassign the project owner",
+   "Remove group-level approvals first",
+   "Delete the project's tasks",
+   "Recalculate the timeline"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Removing group-level approvals first avoids status conflicts and errors.",
+  "distractors": {
+   "2": "Tasks don't need to be deleted.",
+   "3": "Timeline recalculation doesn't fix approvals.",
+   "0": "The owner has no effect on approval conflicts."
+  },
+  "quote": "Consider removing the group-level approval processes on the project, or its tasks or issues before updating the group of the project.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s6-grpchg-b03",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-grpchg-2",
+  "prompt": "A group approval is changed to All groups. Effect on items?",
+  "options": [
+   "No change to attached items",
+   "Items get single-use copies",
+   "Approvals are removed",
+   "Items need re-approval"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "It becomes system-wide; projects, tasks and issues using it don't change.",
+  "distractors": {
+   "1": "Single-use copies happen when moving to another group.",
+   "2": "Nothing is removed.",
+   "3": "No new approval round is needed."
+  },
+  "quote": "When someone changes the Group option in a group-specific approval process to \"All groups,\" the approval process becomes system-wide and the following occurs:",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s6-ms-b01",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-ms-1",
+  "prompt": "What is the sum of all predefined milestones called?",
+  "options": [
+   "Baseline",
+   "Project template",
+   "Approval path",
+   "Milestone path"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Predefined milestones together form a milestone path.",
+  "distractors": {
+   "0": "A baseline is a snapshot of the project.",
+   "1": "A template is a reusable project plan.",
+   "2": "Approval paths are part of approval processes."
+  },
+  "quote": "The sum of all the predefined milestones is called a milestone path.",
+  "source": "create-milestone-path"
+ },
+ {
+  "id": "s6-ms-b02",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-ms-1",
+  "prompt": "What happens to projects when a milestone path is deleted?",
+  "options": [
+   "They are moved to a new path",
+   "Nothing, it is just archived",
+   "The path is removed from them",
+   "They keep a copy"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The path is removed from projects and its milestones from tasks; it can't be recovered.",
+  "distractors": {
+   "3": "No copy is kept.",
+   "0": "No replacement path is attached.",
+   "1": "Deleted milestones can't be recovered."
+  },
+  "quote": "The milestone path is removed from any project previously associated with it and all milestones are removed from the tasks associated with them.",
+  "source": "create-milestone-path"
+ },
+ {
+  "id": "s6-rate-b01",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rate-1",
+  "prompt": "A role has system, company and project rates. Which is used?",
+  "options": [
+   "The highest of the three",
+   "The project-level rate",
+   "The system-level rate",
+   "The company-level rate"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Workfront uses the job role's project-level billing rate when all three exist.",
+  "distractors": {
+   "2": "The system rate is used only without overrides.",
+   "3": "The company rate is overridden by the project rate.",
+   "0": "There is no 'highest rate' rule."
+  },
+  "quote": "If a job role is associated with a billing rate at the system level, the Company level, and the project level, Workfront calculates the revenue of the tasks using the billing rate of the job role at the project level, when it uses the job role rates.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-rate-b02",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rate-1",
+  "prompt": "Who can override a job role billing rate on a project?",
+  "options": [
+   "The project manager",
+   "Only the job role owner",
+   "Only the company owner",
+   "Only the billing approver"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Project managers can define a job role's billing rate at the project level.",
+  "distractors": {
+   "1": "Job roles have no owner role for rates.",
+   "2": "Company rates are set by the admin on the company.",
+   "3": "There is no billing approver role."
+  },
+  "quote": "As a project manager, you can define the billing rate for the same job role at the project level.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-rate-b03",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rate-2",
+  "prompt": "A company rate is updated. Does the project rate update?",
+  "options": [
+   "Yes, immediately",
+   "Yes, at the nightly recalc",
+   "Only for new tasks",
+   "No, re-attach the company first"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "You must remove the company, update its rate, then re-attach it to the project.",
+  "distractors": {
+   "0": "The project rate does not update automatically.",
+   "1": "Nightly timeline recalculation doesn't update rates.",
+   "2": "It is not limited to new tasks; it just doesn't update."
+  },
+  "quote": "If you need to update the Company billing rate, the rate on the project will not update automatically.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-bill-b01",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-bill-1",
+  "prompt": "How do you keep old hours at the old rate after an override?",
+  "options": [
+   "Lock the timesheet",
+   "Set the task to Complete",
+   "Add them to a Billed Billing Record",
+   "Create a project baseline"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Hours in a Billing Record marked Billed keep their original rate.",
+  "distractors": {
+   "3": "Baselines snapshot dates and costs, not rates.",
+   "0": "Timesheet status doesn't protect revenue.",
+   "1": "Task status doesn't protect revenue."
+  },
+  "quote": "In the case of Actual Revenue, the billing rates applied to hours that are added to a Billing Record which is marked as Billed, should not be affected by billing rate overrides that occur after the Billing Record has been billed.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-util-b01",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-util-1",
+  "prompt": "Which report compares planned and actual hours, cost and revenue?",
+  "options": [
+   "Resource Pools list",
+   "Utilization report",
+   "Workload Balancer",
+   "Portfolio Optimizer"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Utilization report shows progress, cost or revenue in one report.",
+  "distractors": {
+   "2": "The Workload Balancer manages assignments and allocations.",
+   "3": "Portfolio Optimizer ranks projects in a portfolio.",
+   "0": "Resource pools group resources; they're not a report."
+  },
+  "quote": "The Utilization report allows you to view the progress, cost, or revenue of a project, program, or portfolio in a single report. You can also compare revenue against cost.",
+  "source": "view-utilization-information"
+ },
+ {
+  "id": "s6-util-b02",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-util-1",
+  "prompt": "Where do Budgeted Hours in the Utilization report come from?",
+  "options": [
+   "Business Case or Resource Planner",
+   "Timesheets",
+   "Task Planned Hours",
+   "Billing Records"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Budgeted Hours come from Resource Budgeting in the Business Case or the Resource Planner.",
+  "distractors": {
+   "1": "Timesheets give actual hours.",
+   "2": "Task Planned Hours are Planned Hours, not Budgeted Hours.",
+   "3": "Billing Records group hours for billing."
+  },
+  "quote": "Budgeted Hours are populated from information available in the Resource Budgeting area of the Business Case or the Resource Planner",
+  "source": "view-utilization-information"
+ },
+ {
+  "id": "s6-util-b03",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-util-2",
+  "prompt": "Task revenue $200, project Fixed Revenue $100. Utilization shows?",
+  "options": [
+   "$300",
+   "$100",
+   "$0",
+   "$200"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The Utilization report shows only task revenue; Project Details would show $300.",
+  "distractors": {
+   "0": "$300 is what Project Details shows.",
+   "1": "$100 is only the Fixed Revenue.",
+   "2": "Task revenue is included."
+  },
+  "quote": "The Planned Revenue in the Utilization Report displays Planned Revenue associated only with the tasks in the project.",
+  "source": "view-utilization-information"
+ },
+ {
+  "id": "s6-role-b01",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-role-1",
+  "prompt": "Best practice for creating job roles?",
+  "options": [
+   "Create one per user",
+   "Create one per group",
+   "Base them on skill sets",
+   "Create one per job title"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Job roles represent skill sets, not titles.",
+  "distractors": {
+   "3": "Titles don't always reflect skills.",
+   "0": "That makes roles far too granular.",
+   "1": "Roles are global; use naming conventions instead."
+  },
+  "quote": "Job roles represent the skill set a user possesses to complete a task. Job titles don't always reflect the user's skill set or type of work they do.",
+  "source": "job-roles-bp"
+ },
+ {
+  "id": "s6-role-b02",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-role-1",
+  "prompt": "When is a second similar job role justified?",
+  "options": [
+   "When a user asks for one",
+   "When the billing rate differs",
+   "When the job title differs",
+   "When users are in other groups"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Similar roles are fine with a clear distinction, like a different billing rate.",
+  "distractors": {
+   "2": "Titles are not a reason for new roles.",
+   "3": "Use naming conventions for groups instead.",
+   "0": "A request alone is not a clear distinction."
+  },
+  "quote": "The billing rate is different. For example, a senior graphic designer may be billed at a different rate than a graphic designer.",
+  "source": "job-roles-bp"
+ },
+ {
+  "id": "s6-role-b03",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-role-2",
+  "prompt": "Who should template tasks be assigned to?",
+  "options": [
+   "Job roles",
+   "Named users",
+   "The template owner",
+   "The project sponsor"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Job roles on template tasks avoid staffing issues and help forecast resources.",
+  "distractors": {
+   "1": "Named users cause issues when people leave or change roles.",
+   "2": "The owner is not the right assignee for all tasks.",
+   "3": "Sponsors don't do the task work."
+  },
+  "quote": "Also, having job roles assigned to tasks helps you forecast your resource needs and assign work using Workfront's resource management tools.",
+  "source": "job-roles-bp"
+ },
+ {
+  "id": "s6-gadm-b01",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-1",
+  "prompt": "How many subgroup levels can exist under one group?",
+  "options": [
+   "Up to 5",
+   "Up to 25",
+   "No limit",
+   "Up to 14"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The docs allow up to 14 levels of subgroups under one group.",
+  "distractors": {
+   "0": "More than 5 levels are allowed.",
+   "1": "The limit is 14, not 25.",
+   "2": "There is a limit of 14."
+  },
+  "quote": "Up to 14 levels of subgroups can exist under one group.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-gadm-b02",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-1",
+  "prompt": "Group admins must have what, compared to the users they manage?",
+  "options": [
+   "A Workfront admin license",
+   "A Contribute license",
+   "Higher access",
+   "The same access level"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Group admins need higher access than those they manage to view or change them.",
+  "distractors": {
+   "3": "Same access is not enough.",
+   "0": "They don't need to be Workfront administrators.",
+   "1": "They need a Plan or Standard license."
+  },
+  "quote": "Group admins must have higher access than those they manage; otherwise, they will not be able to view or modify lower access levels.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-gadm-b03",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-2",
+  "prompt": "When can a group admin edit project preferences?",
+  "options": [
+   "Only for subgroups",
+   "After they are unlocked",
+   "Always, for their group",
+   "Never"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Preferences are locked by default; group admins edit them only once unlocked.",
+  "distractors": {
+   "2": "By default the preferences are locked.",
+   "3": "They can, once unlocked.",
+   "0": "Subgroups follow the same rule."
+  },
+  "quote": "When a project preference, task or issue preference, or timesheets and hours preference is unlocked for groups throughout the system, edit that preference for groups you manage.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-prompt-b01",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-prompt-1",
+  "prompt": "How do you edit a custom prompt's condition?",
+  "options": [
+   "Only in text mode",
+   "In the prompt at run time",
+   "In the report view",
+   "In the grouping"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Custom prompt conditions can only be edited in text mode.",
+  "distractors": {
+   "1": "You can't change custom prompt conditions when running.",
+   "2": "Views set columns, not prompts.",
+   "3": "Groupings don't hold prompt conditions."
+  },
+  "quote": "The condition of a custom prompt can only be edited using text mode.",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "s6-prompt-b02",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-prompt-2",
+  "prompt": "Can public link users run a report's prompts?",
+  "options": [
+   "Yes, if logged in",
+   "Yes, always",
+   "Only the default prompt",
+   "No, prompts don't apply"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Through the public share link, nobody can run the prompts, logged in or not.",
+  "distractors": {
+   "0": "Even logged-in users can't via the public link.",
+   "1": "Prompts are not available via the link.",
+   "2": "No prompt applies via the link."
+  },
+  "quote": "When you share a prompted report, both logged in and not logged in users viewing the report using the public share link cannot run the report using its prompts.",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "s6-share-b01",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-share-1",
+  "prompt": "Which option lets people without a license see a report?",
+  "options": [
+   "Only invited people can access",
+   "Share with a job role",
+   "Make this public to external users",
+   "Everyone in the system can view"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Making it public creates a URL anyone can open without a license.",
+  "distractors": {
+   "3": "This only covers Workfront users with report access.",
+   "0": "This limits access to invited users.",
+   "1": "Job roles are still Workfront users."
+  },
+  "quote": "Anyone with the URL can access the report, without having an Adobe Workfront license.",
+  "source": "share-report"
+ },
+ {
+  "id": "s6-share-b02",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-share-1",
+  "prompt": "Besides manual sharing, how else can a report get View rights?",
+  "options": [
+   "From the report owner's group",
+   "Inherited from a shared dashboard",
+   "From the report's grouping",
+   "From a Milestone path"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Reports inherit View permissions from a shared dashboard they are on.",
+  "distractors": {
+   "2": "Groupings don't grant permissions.",
+   "3": "Milestone paths don't grant permissions.",
+   "0": "Groups don't automatically share reports."
+  },
+  "quote": "Automatically by inheriting View permissions from a dashboard that contains the report which has been shared.",
+  "source": "share-report"
+ },
+ {
+  "id": "s7-goal-b01",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-1",
+  "prompt": "What is the recommended first step in a Workfront implementation?",
+  "options": [
+   "Document current processes",
+   "Build all templates",
+   "Create custom forms",
+   "Import users with Kick-Starts"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Start by documenting current processes, structure and workflows, then define objectives.",
+  "distractors": {
+   "1": "Templates come after objectives are known.",
+   "2": "Forms come after objectives are known.",
+   "3": "Data import is a later step."
+  },
+  "quote": "We recommend you start by documenting your current processes, organizational structure, and workflows, and then define your overall objectives for how Workfront fits in your organization.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-goal-b02",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-2",
+  "prompt": "What should success criteria reflect?",
+  "options": [
+   "The number of licenses",
+   "The admin's preferences",
+   "The default layout template",
+   "Why you bought Workfront"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Success criteria should reflect the reasons for buying Workfront.",
+  "distractors": {
+   "0": "License count is not a success measure.",
+   "1": "Personal preferences are not success criteria.",
+   "2": "Layout templates are setup, not goals."
+  },
+  "quote": "The criteria should reflect the reasons you purchased Workfront in the first place.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-goal-b03",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-2",
+  "prompt": "Which is an example success metric?",
+  "options": [
+   "All reports use charts",
+   "Each team has a group",
+   "All requests go through Request Queues",
+   "Every user has a dashboard"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The docs list managing all departmental requests through Request Queues as a metric.",
+  "distractors": {
+   "3": "Not listed as a success metric.",
+   "0": "Charts are not a success measure.",
+   "1": "Group structure is setup, not success."
+  },
+  "quote": "All departmental requests are managed through Workfront Request Queues.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-pref-b01",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-1",
+  "prompt": "A project preference is locked. Who gets the change?",
+  "options": [
+   "Only unlocked groups",
+   "All groups in the system",
+   "Only the admin's home group",
+   "Only new users"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Locked preferences are inherited by every group.",
+  "distractors": {
+   "2": "Locking applies system-wide.",
+   "3": "It affects projects, not just new users.",
+   "0": "Locked means no group can differ."
+  },
+  "quote": "When a project preference is locked, any changes you make to that preference are inherited by all groups in the system.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-pref-b02",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-2",
+  "prompt": "With 'Consider user time off', what changes?",
+  "options": [
+   "The task's planned dates",
+   "The task's Duration",
+   "The task's Planned Hours",
+   "The task's Constraint"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Only the planned dates move; the Duration stays the same.",
+  "distractors": {
+   "1": "The Duration does not change.",
+   "2": "Planned Hours are not changed.",
+   "3": "The Constraint decides which dates move."
+  },
+  "quote": "The Duration of the task does not change when you select this setting. Only the planned dates change, depending on the Task Constraint.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-pref-b03",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-2",
+  "prompt": "Whose time off counts with 'Consider user time off'?",
+  "options": [
+   "All assignees",
+   "The project owner",
+   "The task requester",
+   "The Primary Assignee"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Only the Primary Assignee's time off adjusts the task's dates.",
+  "distractors": {
+   "0": "Other assignees don't count.",
+   "1": "The owner's time off doesn't count.",
+   "2": "Requesters are not assignees."
+  },
+  "quote": "Any time off scheduled for a task's Primary Assignee adjusts the task's planned dates if the time off occurs during the task's duration. This is the default setting.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-pref-b04",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-3",
+  "prompt": "Which setting sets the system FTE value?",
+  "options": [
+   "User Time Off",
+   "Performance Index Method",
+   "Typical work days per week",
+   "Schedule From"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Workfront calculates FTE from Typical work days per week.",
+  "distractors": {
+   "3": "Schedule From picks start or completion date.",
+   "0": "User Time Off is about planned dates.",
+   "1": "PIM is for CPI and EAC."
+  },
+  "quote": "From the Typical work days per week field, Workfront calculates the Full Time Equivalent (FTE) value for your system.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-pref-b05",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-3",
+  "prompt": "What is the default Typical hours per work day?",
+  "options": [
+   "40 hours",
+   "8 hours",
+   "7.5 hours",
+   "10 hours"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The default is 8 hours per work day.",
+  "distractors": {
+   "2": "The default is 8, not 7.5.",
+   "3": "The default is 8, not 10.",
+   "0": "40 is a weekly figure."
+  },
+  "quote": "Set the number of hours in a typical workday for the users who will be working on projects. The default is 8 hours.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-flow-b01",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-1",
+  "prompt": "You change User Time Off. Which projects get it?",
+  "options": [
+   "Only ones created afterwards",
+   "All existing projects",
+   "Only Current projects",
+   "Only projects in your group"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Only projects and templates created after the change inherit it.",
+  "distractors": {
+   "1": "In-flight projects keep the old setting.",
+   "2": "Status doesn't matter here.",
+   "3": "It's about creation date, not group."
+  },
+  "quote": "When you change this setting, only the projects and templates created after the change inherit the updated setting.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-flow-b02",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-2",
+  "prompt": "A schedule changes. When do in-flight projects reflect it?",
+  "options": [
+   "Immediately",
+   "After a new baseline",
+   "After the next status change only",
+   "After timeline recalculation"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Outside changes take effect only once the timeline is recalculated.",
+  "distractors": {
+   "0": "They don't apply immediately.",
+   "1": "Baselines are snapshots; they don't recalculate.",
+   "2": "Recalculation can also run nightly, not only on status change."
+  },
+  "quote": "External influences do not take effect on your project until the recalculation occurs.",
+  "source": "recalculate-project-timeline"
+ }
+]

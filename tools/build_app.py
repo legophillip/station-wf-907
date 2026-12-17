@@ -23,15 +23,15 @@ for line in (root / "objectives.md").read_text().splitlines():
         sections.append(cur)
     elif cur and line.startswith("- "):
         cur["objectives"].append(line[2:].strip())
-questions = []
+questions, learn = [], []
 for f in sorted((root / "questions").glob("*.json")):
     for q in json.load(open(f)):
         q["url"] = docs[q["source"]]
-        questions.append(q)
+        (learn if f.name.startswith("learn-") else questions).append(q)
 version = time.strftime("%Y%m%d-%H%M%S")
-json.dump({"version": version, "sections": sections, "questions": questions}, open(root / "app" / "bank.json", "w"), separators=(",", ":"))
+json.dump({"version": version, "sections": sections, "questions": questions, "learn": learn}, open(root / "app" / "bank.json", "w"), separators=(",", ":"))
 sw = root / "app" / "sw.js"
 sw.write_text(re.sub(r'const VERSION = "[^"]*";', f'const VERSION = "{version}";', sw.read_text()))
-print(f"bank.json: {len(questions)} questions, version {version}")
+print(f"bank.json: {len(questions)} questions, {len(learn)} briefings, version {version}")
 for s in sections:
-    print(f"  S{s['n']} {s['deck']:16} {sum(q['section']==s['n'] for q in questions):4} q, {len(s['objectives'])} objectives")
+    print(f"  S{s['n']} {s['deck']:16} {sum(q['section']==s['n'] for q in questions):4} q ({sum(q['section']==s['n'] and q['difficulty']==1 for q in questions)} short), {sum(c['section']==s['n'] for c in learn):3} briefings")

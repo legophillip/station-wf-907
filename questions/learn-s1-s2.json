@@ -1,0 +1,128 @@
+[
+ {
+  "id": "L1-share-1", "section": 1, "objective": 1,
+  "term": "Share permissions vs Access Level",
+  "plain": "You share an object with View, Contribute or Manage. The Access Level is the ceiling: sharing can never give someone more than it allows.",
+  "fact": "You cannot share an object with a permission level higher than the access level of a user.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-share-2", "section": 1, "objective": 1,
+  "term": "Inherited permissions",
+  "plain": "Permissions flow down. Share a project and the person gets the same permission on its tasks and issues.",
+  "fact": "Permissions in Workfront are inherited hierarchically. This means that if you are granting permissions to a user on a parent object, they gain the same permissions on the children objects associated with it by default.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-status-1", "section": 1, "objective": 2,
+  "term": "Group status",
+  "plain": "A status that a group administrator creates just for their group, instead of adding another status for the whole company.",
+  "fact": "As a group administrator, you can create custom statuses for a group that you manage. This helps to eliminate the need for dozens of company-wide custom statuses and allows more autonomy in your group hierarchies.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "L1-status-2", "section": 1, "objective": 2,
+  "term": "Lock for all groups",
+  "plain": "A locked status is used as-is by the group and all its subgroups. Unlock it if lower group admins should be able to customize it.",
+  "fact": "If you leave this option enabled, the users in your group and its subgroups can see and use the status and group administrators cannot customize it for lower subgroups.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "L1-ks-2", "section": 1, "objective": 3,
+  "term": "Kick-Start template layout",
+  "plain": "Keep the downloaded template as it is: the empty first row, the header names and the sheet names must not change.",
+  "fact": "The file needs to have one empty row before the headers of your data start.",
+  "source": "frequently-asked-questions-about-kick-starts"
+ },
+ {
+  "id": "L1-auto-1", "section": 1, "objective": 4,
+  "term": "Auto-provisioning and the Request license",
+  "plain": "New SSO users are created with a Request license by default. If no Request access level exists, they cannot log in.",
+  "fact": "By default, auto-provisioning uses the Request license type. When no access levels with a Request license exists, the system cannot assign the user an access level.",
+  "source": "error-auto-provisioned-user-cant-log-in"
+ },
+ {
+  "id": "L1-auto-2", "section": 1, "objective": 4,
+  "term": "Map user attributes",
+  "plain": "SSO can copy fields from your identity provider to Workfront users. The mapping runs at every SSO login, so it overwrites manual edits.",
+  "fact": "Attributes that are mapped are applied each time a user signs in via single-sign on.",
+  "source": "map-user-attributes"
+ },
+ {
+  "id": "L1-team-1", "section": 1, "objective": 5,
+  "term": "Permissions through Groups and Teams",
+  "plain": "You can share with a Group, Team, Job Role or Company. A member gets the highest permission from any of these, even if shared lower personally.",
+  "fact": "If you grant Manage permissions to a Group of users on an object, and you grant View permissions to an individual user in that Group on the same object, the user has the highest level of permissions (Manage) granted through the Group membership on the object.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-agile-1", "section": 1, "objective": 6,
+  "term": "Kanban vs Scrum",
+  "plain": "Two Agile team styles. Kanban is a continuous flow with a WIP limit. Scrum works in iterations with start and end dates.",
+  "fact": "There are no start and end dates when using the Kanban Agile methodology.",
+  "source": "create-an-agile-team"
+ },
+ {
+  "id": "L1-gadmin-1", "section": 1, "objective": 7,
+  "term": "Group administrator",
+  "plain": "A user who runs one group and its subgroups for the Workfront administrator: members, layouts, forms, statuses and preferences.",
+  "fact": "A group administrator can manage the needs of a group, such as user membership, layout templates, custom data, statuses, and preferences.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L2-rq-1", "section": 2, "objective": 1,
+  "term": "Request Queue",
+  "plain": "A project set up to collect requests (issues). It only shows in the Requests area while the project status is Current.",
+  "fact": "When you set up a project as a Request Queue, the project status must be Current in order to display in the Requests area of Workfront.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "L2-qt-1", "section": 2, "objective": 1,
+  "term": "Queue Topics and Topic Groups",
+  "plain": "Menus inside one request queue that sort requests by type. Use them instead of building many separate queues.",
+  "fact": "Control the total number of request queues available to users by breaking down a request queue using topic groups and queue topics, rather than creating multiple queues.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "L2-rr-1", "section": 2, "objective": 1,
+  "term": "Routing Rules",
+  "plain": "Rules that send a new request to a user, job role, team or project. They work per queue topic, not on custom form answers.",
+  "fact": "Routing rules cannot be applied to fields of a custom form. So if different types of requests need to be routed to different teams/individuals, then make each type of request its own topic group/queue topic so the work can be routed properly.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "L2-calc-1", "section": 2, "objective": 3,
+  "term": "Recalculate Custom Expressions",
+  "plain": "If you change a calculated field's formula, existing objects keep the old value until you recalculate them.",
+  "fact": "Changes to a reference or formula require a manual recalculation of the field values.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-objcode-1", "section": 2, "objective": 6,
+  "term": "$$OBJCODE",
+  "plain": "A variable that tells a calculated field which object type the form is on (PROJ, TASK, OPTASK), so one form can calculate per type.",
+  "fact": "To ensure the calculated field is showing a correct result for all object types, you must use $$OBJCODE to define a calculation for each object type.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-calc-2", "section": 2, "objective": 5,
+  "term": "Same calculated field on several forms",
+  "plain": "One calculated field can sit on several forms. If those forms end up on the same object, the formula must be the same everywhere.",
+  "fact": "If two or more forms containing the same calculated field are attached to an object, then the formulas must be identical on all of the forms.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-status-1", "section": 2, "objective": 1,
+  "term": "Custom default system-level status",
+  "plain": "When you make a custom status the default at system level, only groups created after that get it. Existing groups do not.",
+  "fact": "When you set a custom status as a default system status, any new groups created in the system inherit that status.",
+  "source": "use-custom-statuses-as-default-statuses"
+ },
+ {
+  "id": "L2-conv-1", "section": 2, "objective": 2,
+  "term": "Convert issue to project: form values",
+  "plain": "When an issue becomes a project from a template, a field on both forms takes the issue's value. Only if it's blank is the template value used.",
+  "fact": "If a custom form attached to the template contains a custom field also found in a custom form attached to the issue, the field value from the issue is used for the new project. However, if the custom field is blank on the issue, the value from the template is used.",
+  "source": "convert-issue-to-project"
+ }
+]

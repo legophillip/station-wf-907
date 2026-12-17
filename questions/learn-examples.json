@@ -1,0 +1,9 @@
+[
+ {
+  "id": "L1-ks-1", "section": 1, "objective": 3,
+  "term": "Kick-Starts",
+  "plain": "Excel templates for bulk-importing data into Workfront. They only create new records. They never update existing ones.",
+  "fact": "isNew must be TRUE because you can only import new data with a Kick-Start. You cannot Modify existing data via Kick-Start.",
+  "source": "frequently-asked-questions-about-kick-starts"
+ }
+]

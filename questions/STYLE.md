@@ -22,3 +22,20 @@ The goal is to train for an Adobe exam that rewards **knowing Adobe's exact term
 
 Look at `questions/s1-examples.json` for the expected format and tone.
 Run `python3 -I tools/check_questions.py questions/<yourfile>.json` and fix any errors before you finish.
+
+## Beginner content: briefing cards + short questions (added 2026-12-17)
+The learner found the scenario questions too long and wants to **learn first**. Beginner content has two parts:
+
+**Briefing cards** go in `questions/learn-<name>.json`. See `questions/learn-examples.json`.
+- `term`: the Adobe term as the docs write it (≤45 characters).
+- `plain`: what it is, in your own simple words (≤160 characters, one or two short sentences). No jargon beyond the term itself.
+- `fact`: one or two sentences copied verbatim from the doc (40–280 characters). This is "the exam wording" the learner should recognise.
+- One card = one idea. Prefer the terms and rules the exam objectives touch.
+
+**Short questions** test a briefing card right after the learner reads it. They are `difficulty: 1`, `type: "duel"`, and have a `"learn": "<card id>"` field.
+- The prompt is one short question (≤140 characters, ideally under 80). No story or scenario.
+- 4 options of 2–8 words each (≤60 characters). Distractors are real Workfront terms or plausible wrong rules.
+- `explain` is 1 sentence. Each `distractors` entry is ≤1 short sentence.
+- Every briefing card gets 1 or 2 short questions, worded differently (e.g. term → meaning, and meaning → term).
+
+See `s1-ks-b01` in `questions/s1-examples.json`.

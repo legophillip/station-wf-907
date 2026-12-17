@@ -6,6 +6,8 @@ const EXAM = { total: 53, pass: 35, minutes: 106 };
 const PASS_RATE = EXAM.pass / EXAM.total;           // 0.66
 const INTERVALS = [0, 1, 2, 4, 8, 16, 32];           // Leitner box -> days until due
 const MISSION_SIZE = 10;
+// Question difficulty unlocked per rank index: short questions first, scenarios later.
+const UNLOCKS = [{ rank: 0, d: 1, label: "Short questions" }, { rank: 2, d: 2, label: "Scenario questions" }, { rank: 4, d: 3, label: "Hard scenarios (★★★)" }];
 const RANKS = [
   [0, "Cadet"], [150, "Requestor"], [400, "Contributor"], [800, "Planner"],
   [1400, "Group Admin"], [2200, "System Admin"], [3200, "Core Developer Expert"],
@@ -35,7 +37,7 @@ function sprite(name, px = 48) {
 const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
 const weekOf = d => Math.floor((d + 3) / 7);
 function freshState() {
-  return { xp: 0, cards: {}, log: [], breaches: [], flags: {}, bosses: {}, sound: true,
+  return { xp: 0, cards: {}, read: {}, log: [], breaches: [], flags: {}, bosses: {}, sound: true,
     streak: { count: 0, last: null, freezes: 1, freezeWeek: weekOf(today()) }, missionDay: null, created: today() };
 }
 let S = load();
@@ -44,7 +46,7 @@ function load() {
 }
 function save() { localStorage.setItem(KEY, JSON.stringify(S)); }
 
-let BANK = null, Q = {}, session = null, timerHandle = null;
+let BANK = null, Q = {}, L = {}, session = null, timerHandle = null;
 
 /* ---------- helpers ---------- */
 const $ = sel => document.querySelector(sel);
@@ -52,7 +54,11 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const pct = x => Math.round(x * 100);
 const section = n => BANK.sections.find(s => s.n === n);
-const qsOf = n => BANK.questions.filter(q => q.section === n);
+const maxDifficulty = () => { const r = rankFor(S.xp).i; return UNLOCKS.filter(u => r >= u.rank).pop().d; };
+const unlocked = q => q.difficulty <= maxDifficulty();
+const nextUnlock = () => UNLOCKS.find(u => u.d > maxDifficulty());
+const qsOf = (n, all = false) => BANK.questions.filter(q => q.section === n && (all || unlocked(q)));
+const learnOf = n => BANK.learn.filter(c => c.section === n);
 function toast(msg) {
   const t = $("#toast"); t.textContent = msg; t.style.display = "block";
   clearTimeout(toast.h); toast.h = setTimeout(() => (t.style.display = "none"), 2200);
@@ -79,10 +85,11 @@ function rankFor(xp) {
 }
 // Estimated chance of answering a section question right: recent accuracy, pulled toward guessing (25%) when there is little data.
 function sectionAcc(n) {
-  const recent = S.log.filter(l => l.s === n).slice(-25);
+  const recent = S.log.filter(l => l.s === n && (Q[l.id]?.difficulty || 2) >= 2).slice(-25);
   const ok = recent.filter(l => l.ok).length, k = 5;
   return (ok + 0.25 * k) / (recent.length + k);
 }
+const examAnswers = () => S.log.filter(l => (Q[l.id]?.difficulty || 2) >= 2).length;
 function predicted() {
   return Math.round(BANK.sections.reduce((sum, s) => sum + EXAM.total * s.weight / 100 * sectionAcc(s.n), 0));
 }
@@ -108,14 +115,15 @@ function bumpStreak() {
   st.last = d; return true;
 }
 const isDue = q => S.cards[q.id] && S.cards[q.id].due <= today();
-const dueCount = () => BANK.questions.filter(isDue).length;
+const dueCount = () => BANK.questions.filter(q => unlocked(q) && isDue(q)).length;
 
 /* ---------- picking questions ---------- */
-function pickMission(pool = BANK.questions, size = MISSION_SIZE) {
+function pickMission(pool = BANK.questions.filter(unlocked), size = MISSION_SIZE) {
   const due = pool.filter(isDue).sort((a, b) => S.cards[a.id].due - S.cards[b.id].due || S.cards[a.id].box - S.cards[b.id].box);
   const picked = due.slice(0, Math.ceil(size * 0.7));
   // New cards: favour sections where the exam weight is high and accuracy is low.
-  const fresh = shuffle(pool.filter(q => !S.cards[q.id]));
+  // Unread briefings first and easy before hard, so new topics are learned before they are tested.
+  const fresh = shuffle(pool.filter(q => !S.cards[q.id])).sort((a, b) => a.difficulty - b.difficulty);
   const need = s => s.weight * (1 - sectionAcc(s.n)) * (0.6 + Math.random() * 0.8);
   while (picked.length < size && fresh.length) {
     const order = BANK.sections.slice().sort((a, b) => need(b) - need(a)).map(s => s.n);
@@ -131,7 +139,7 @@ function pickMission(pool = BANK.questions, size = MISSION_SIZE) {
 function pickMock() {
   const out = [];
   let counts = BANK.sections.map(s => ({ n: s.n, c: Math.round(EXAM.total * s.weight / 100) }));
-  counts.forEach(({ n, c }) => out.push(...shuffle(qsOf(n)).slice(0, c)));
+  counts.forEach(({ n, c }) => out.push(...shuffle(qsOf(n, true).filter(q => q.difficulty >= 2)).slice(0, c)));
   return shuffle(out);
 }
 
@@ -154,7 +162,10 @@ function record(q, ok) {
 function addXp(n) {
   const before = rankFor(S.xp).i; S.xp += n;
   const after = rankFor(S.xp);
-  if (after.i > before) { setTimeout(() => { toast("Rank up: " + after.name + "!"); beep("level"); }, 400); }
+  if (after.i > before) {
+    const u = UNLOCKS.find(x => x.rank === after.i);
+    setTimeout(() => { toast("Rank up: " + after.name + "!" + (u ? " Unlocked: " + u.label : "")); beep("level"); }, 400);
+  }
   save();
 }
 
@@ -163,7 +174,7 @@ function start(mode, opts = {}) {
   let queue, title, timeLimit = null, boss = null;
   if (mode === "mission") { queue = pickMission(); title = S.missionDay === today() ? "Bonus round" : "Daily mission"; }
   else if (mode === "deck") { queue = pickMission(qsOf(opts.n)); title = section(opts.n).deck; }
-  else if (mode === "breach") { queue = shuffle(S.breaches.map(id => Q[id]).filter(Boolean)).slice(0, MISSION_SIZE); title = "Hull breaches"; }
+  else if (mode === "breach") { queue = shuffle(S.breaches.map(id => Q[id]).filter(q => q && unlocked(q))).slice(0, MISSION_SIZE); title = "Hull breaches"; }
   else if (mode === "boss") {
     queue = shuffle(qsOf(opts.n)).slice(0, 10); const s = section(opts.n);
     title = "Boss: " + s.boss; boss = { n: opts.n, hp: queue.length, max: queue.length };
@@ -174,8 +185,26 @@ function start(mode, opts = {}) {
 }
 function current() { return session.queue[session.idx]; }
 
+function briefingHtml(c, i, total) {
+  const s = section(c.section);
+  return `<div class="small dim">📖 Briefing${total ? ` ${i + 1}/${total}` : ""} · ${esc(s.deck)} · S${s.n}</div>
+    <div class="panel pop"><h1 style="text-transform:none">${esc(c.term)}</h1><div class="prompt">${esc(c.plain)}</div>
+    <div class="small dim pixel" style="margin-top:10px">Adobe wording</div>
+    <blockquote>“${esc(c.fact)}”<div class="small"><a href="${esc(c.url)}" target="_blank" rel="noopener">Source: ${esc(c.source)} ↗</a></div></blockquote></div>`;
+}
+function markRead(c) { if (!S.read[c.id]) { S.read[c.id] = today(); addXp(3); } }
 function showQuestion() {
   const q = current();
+  const brief = q.learn && L[q.learn];
+  if (brief && !S.read[brief.id] && !session.briefed) {
+    session.briefed = true;
+    $("#app").innerHTML = `<div class="qhead"><button class="btn ghost" style="width:auto;margin:0" data-act="quit">✕ Quit</button><span>${esc(session.title)}</span><span>${session.idx + 1}/${session.queue.length}</span></div>
+      <p class="small dim">New topic: read this first, then answer a short question about it.</p>${briefingHtml(brief)}
+      <div class="sticky"><button class="btn primary" data-act="gotit">Got it ▶ (+3 XP)</button></div>`;
+    window.scrollTo(0, 0); return;
+  }
+  session.briefed = false;
+  if (brief) markRead(brief);
   session.order = shuffle(q.options.map((_, i) => i));
   session.sel = new Set(); session.answered = false;
   const multi = q.answer.length > 1;
@@ -279,10 +308,25 @@ function finish() {
   session = null;
 }
 
+/* ---------- study mode: read briefings one by one ---------- */
+function study(n, i = 0) {
+  const cards = learnOf(n);
+  if (!cards.length) { toast("No briefings for this deck yet"); return; }
+  i = Math.max(0, Math.min(i, cards.length - 1));
+  markRead(cards[i]);
+  $("#app").innerHTML = `<button class="btn ghost" data-act="deck" data-n="${n}">◀ ${esc(section(n).deck)}</button>
+    ${briefingHtml(cards[i], i, cards.length)}
+    <div class="row sticky"><button class="btn grow" data-act="study" data-n="${n}" data-i="${i - 1}" ${i ? "" : "disabled"}>◀ Prev</button>
+      ${i + 1 < cards.length ? `<button class="btn primary grow" data-act="study" data-n="${n}" data-i="${i + 1}">Next ▶</button>`
+        : `<button class="btn primary grow" data-act="deckplay" data-n="${n}">Quiz me ▶</button>`}</div>`;
+  window.scrollTo(0, 0);
+}
+
 /* ---------- screens ---------- */
 function home() {
   session = null; clearInterval(timerHandle);
-  const rk = rankFor(S.xp), pred = predicted(), st = streakNow();
+  const rk = rankFor(S.xp), st = streakNow(), enough = examAnswers() >= 10, pred = enough ? predicted() : null;
+  const nu = nextUnlock(), unread = BANK.learn.filter(c => !S.read[c.id]).length;
   const missionDone = S.missionDay === today();
   const repaired = BANK.sections.filter(s => (S.bosses[s.n]?.wins || 0) >= 2).length;
   $("#app").innerHTML = `
@@ -293,24 +337,25 @@ function home() {
     </div>
     <div class="stats">
       <div class="stat"><b>${st}🔥</b><span>Streak${S.streak.freezes ? " · ❄" + S.streak.freezes : ""}</span></div>
-      <div class="stat"><b class="${pred >= EXAM.pass ? "pass" : "fail"}">${pred}</b><span>Predicted /${EXAM.total}</span></div>
+      <div class="stat"><b class="${pred == null ? "" : pred >= EXAM.pass ? "pass" : "fail"}">${pred ?? "?"}</b><span>Predicted /${EXAM.total}</span></div>
       <div class="stat"><b>${repaired}/7</b><span>Decks fixed</span></div>
     </div>
-    <div class="panel small">
+    ${nu ? `<div class="panel small">🔒 <b>${esc(nu.label)}</b> unlock at <b>${esc(RANKS[nu.rank][1])}</b> (${RANKS[nu.rank][0]} XP). Until then you learn with briefings and short questions.</div>` : ""}
+    ${enough ? `<div class="panel small">
       <div class="row"><span class="grow dim">Predicted score vs. pass mark (${EXAM.pass})</span></div>
       <div class="bar ${pred >= EXAM.pass ? "green" : ""}"><i style="width:${pct(pred / EXAM.total)}%"></i><span class="mark" style="left:${pct(PASS_RATE)}%"></span></div>
-    </div>
-    <button class="btn ${missionDone ? "" : "primary"}" data-act="mission">${missionDone ? "✔ Daily mission done · bonus round" : "▶ Daily mission"}<span class="sub">${MISSION_SIZE} cards · ${dueCount()} due for review${missionDone ? "" : " · keeps your streak"}</span></button>
-    <button class="btn yellow" data-act="decks">🛰 Decks & bosses<span class="sub">Practise one exam section, beat its boss twice to repair it</span></button>
+    </div>` : ""}
+    <button class="btn ${missionDone ? "" : "primary"}" data-act="mission">${missionDone ? "✔ Daily mission done · bonus round" : "▶ Daily mission"}<span class="sub">${MISSION_SIZE} cards · new topics start with a briefing · ${dueCount()} due${missionDone ? "" : " · keeps your streak"}</span></button>
+    <button class="btn yellow" data-act="decks">🛰 Decks: learn & bosses<span class="sub">📖 ${unread} briefings to read · practise a section · beat its boss twice</span></button>
     <button class="btn pink" data-act="breach" ${S.breaches.length ? "" : "disabled"}>🚨 Hull breaches (${S.breaches.length})<span class="sub">Questions you got wrong · +5 XP bonus for each repair</span></button>
-    <button class="btn" data-act="mock">☠ Final boss: mock exam<span class="sub">${Math.min(EXAM.total, BANK.questions.length)} questions · 2 min each · no hints until the end</span></button>
+    <button class="btn" data-act="mock">☠ Final boss: mock exam<span class="sub">Full exam-length scenarios · 2 min each · best from ${esc(RANKS[4][1])} rank</span></button>
     <button class="btn ghost" data-act="settings">⚙ Settings, backup & flags</button>
     <p class="center small dim">${BANK.questions.length} questions in the bank · v${esc(BANK.version)}</p>`;
 }
 function decks() {
   $("#app").innerHTML = `<button class="btn ghost" data-act="home">◀ Station</button><h1>Decks</h1>
     ${BANK.sections.map(s => {
-      const qs = qsOf(s.n), m = mastery(qs), wins = S.bosses[s.n]?.wins || 0, seen = qs.filter(q => S.cards[q.id]).length;
+      const qs = qsOf(s.n), m = mastery(qsOf(s.n, true)), wins = S.bosses[s.n]?.wins || 0, seen = qs.filter(q => S.cards[q.id]).length;
       return `<button class="btn" data-act="deck" data-n="${s.n}" style="border-color:${wins >= 2 ? "var(--green)" : "var(--line)"}"><div class="deck">${sprite(s.sprite, 44)}<div class="grow">
         <div>${esc(s.deck)} <span class="badge" style="color:${wins >= 2 ? "var(--green)" : "var(--dim)"}">${wins >= 2 ? "repaired" : `boss ${wins}/2`}</span></div>
         <span class="sub">S${s.n} · ${s.weight}% of exam · ${seen}/${qs.length} seen · accuracy ${pct(sectionAcc(s.n))}%</span>
@@ -321,10 +366,11 @@ function deck(n) {
   const s = section(n), qs = qsOf(n), wins = S.bosses[n]?.wins || 0;
   $("#app").innerHTML = `<button class="btn ghost" data-act="decks">◀ Decks</button>
     <div class="row">${sprite(s.sprite, 72)}<div class="grow"><h1>${esc(s.deck)}</h1><div class="small dim">Section ${s.n}: ${esc(s.name)} · ${s.weight}%</div></div></div>
+    <button class="btn yellow" data-act="study" data-n="${n}" data-i="${Math.max(0, learnOf(n).findIndex(c => !S.read[c.id]))}">📖 Learn: briefings<span class="sub">${learnOf(n).filter(c => S.read[c.id]).length}/${learnOf(n).length} read · read at your own pace</span></button>
     <button class="btn primary" data-act="deckplay" data-n="${n}">▶ Practise this deck<span class="sub">${qs.filter(isDue).length} due · ${qs.filter(q => !S.cards[q.id]).length} new</span></button>
     <button class="btn pink" data-act="boss" data-n="${n}">⚔ Fight ${esc(s.boss)}<span class="sub">${Math.min(10, qs.length)} questions · win with ${pct(PASS_RATE)}% · wins ${wins}/2</span></button>
     <h2>Objectives</h2>
-    ${s.objectives.map((o, i) => { const oq = qs.filter(q => q.objective === i + 1); return `<div class="panel small"><div>${i + 1}. ${esc(o)}</div><div class="row" style="margin-top:6px"><div class="bar green grow"><i style="width:${pct(mastery(oq))}%"></i></div><span class="dim">${oq.length} q</span></div></div>`; }).join("")}`;
+    ${s.objectives.map((o, i) => { const oq = qsOf(n, true).filter(q => q.objective === i + 1); return `<div class="panel small"><div>${i + 1}. ${esc(o)}</div><div class="row" style="margin-top:6px"><div class="bar green grow"><i style="width:${pct(mastery(oq))}%"></i></div><span class="dim">${oq.length} q</span></div></div>`; }).join("")}`;
 }
 function settings() {
   const flagged = Object.entries(S.flags);
@@ -352,6 +398,7 @@ document.addEventListener("click", e => {
     mission: () => start("mission"), breach: () => start("breach"), mock: () => start("mock"),
     deck: () => deck(n), deckplay: () => start("deck", { n }), boss: () => start("boss", { n }),
     opt: () => toggleOpt(+el.dataset.i), check,
+    gotit: () => showQuestion(), study: () => study(n, +el.dataset.i),
     quit: () => { if (confirm("Leave this session? Answers so far are kept.")) home(); },
     flag: () => { const q = current(); const why = prompt("What is wrong with this question?", S.flags[q.id] || ""); if (why !== null) { S.flags[q.id] = why || "flagged"; save(); el.textContent = "⚑ Flagged"; } },
     sound: () => { S.sound = !S.sound; save(); settings(); },
@@ -363,7 +410,7 @@ document.addEventListener("click", e => {
 
 /* ---------- boot ---------- */
 fetch("bank.json", { cache: "no-cache" }).then(r => r.json()).then(b => {
-  BANK = b; BANK.questions.forEach(q => (Q[q.id] = q));
+  BANK = b; BANK.learn = BANK.learn || []; BANK.questions.forEach(q => (Q[q.id] = q)); BANK.learn.forEach(c => (L[c.id] = c));
   S.breaches = S.breaches.filter(id => Q[id]);                  // drop removed questions
   home();
 }).catch(() => { $("#app").innerHTML = `<p class="center">Could not load the question bank. Check your connection and reopen the app.</p>`; });

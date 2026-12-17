@@ -1,5 +1,5 @@
 // Offline cache. VERSION is rewritten by tools/build_app.py on every build.
-const VERSION = "20261217-113713";
+const VERSION = "20261217-115815";
 const CACHE = "wf907-" + VERSION;
 const SHELL = ["./", "index.html", "style.css", "app.js", "bank.json", "manifest.webmanifest", "icon-180.png", "icon-512.png"];
 self.addEventListener("install", e => {
