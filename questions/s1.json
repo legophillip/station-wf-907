@@ -1,0 +1,2026 @@
+[
+ {
+  "id": "s1-ks-001",
+  "section": 1,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "An admin imports a Kick-Start file to create 40 new job roles. Workfront responds: \"Your file was correct, but nothing was imported.\" The sheet names are correct and there is an empty row above the headers. What is the most likely cause?",
+  "options": [
+   "The isNew column is not set to TRUE for the rows to import",
+   "The file was saved as .xlsx instead of .csv",
+   "Job roles can only be created through the API, not with a Kick-Start",
+   "The rows contain the GUIDs of existing job roles, so they were updated instead"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "isNew must be TRUE on every row you want to import, because a Kick-Start can only import new data. Rows with isNew = FALSE are skipped without an error.",
+  "distractors": {
+   "1": "Kick-Start templates are Excel workbooks, so .xlsx is the expected format.",
+   "2": "Job roles are a standard Kick-Start object.",
+   "3": "A Kick-Start cannot modify existing data, so nothing is ever updated."
+  },
+  "quote": "isNew must be TRUE because you can only import new data with a Kick-Start. You cannot Modify existing data via Kick-Start.",
+  "source": "frequently-asked-questions-about-kick-starts"
+ },
+ {
+  "id": "s1-gs-001",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "A group admin edits a status that their group passed down to its subgroups. In which case does the edit also change the status in those subgroups?",
+  "options": [
+   "When the status is locked",
+   "When the status is unlocked",
+   "Only when a Workfront administrator makes the edit",
+   "Never: subgroups always keep their own copy"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Edits to a locked status flow down to every subgroup that inherited it. Edits to an unlocked status do not.",
+  "distractors": {
+   "1": "Editing an unlocked status does not affect the subgroups that inherited it.",
+   "2": "Group admins of the higher group can make the change too. Being a Workfront administrator is not the deciding factor; whether the status is locked is.",
+   "3": "Inherited locked statuses stay linked to the group above."
+  },
+  "quote": "When you edit a locked status, your changes affect all subgroups that inherited the status from your group.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "s1-ks-b01",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-1",
+  "prompt": "Can a Kick-Start update records that already exist?",
+  "options": [
+   "No, it can only import new data",
+   "Yes, if the ID column is filled in",
+   "Yes, but only for users",
+   "Only with a System Administrator license"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Kick-Starts only create new records. Every row to import needs isNew = TRUE.",
+  "distractors": {
+   "1": "Even with IDs filled in, a Kick-Start can't modify existing data.",
+   "2": "No object type can be updated through a Kick-Start.",
+   "3": "The license makes no difference; Kick-Starts only import new data."
+  },
+  "quote": "isNew must be TRUE because you can only import new data with a Kick-Start. You cannot Modify existing data via Kick-Start.",
+  "source": "frequently-asked-questions-about-kick-starts"
+ },
+ {
+  "id": "s1-share-b01",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-1",
+  "prompt": "What limits the highest permission you can share with a user?",
+  "options": [
+   "Their Access Level",
+   "Their Job Role",
+   "Their Home Team",
+   "Their Layout Template"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Sharing works inside the Access Level; you cannot share above it.",
+  "distractors": {
+   "1": "Job Roles drive assignments and rates, not the sharing ceiling.",
+   "2": "A Home Team does not cap shared permissions.",
+   "3": "A Layout Template changes what users see in menus, not permissions."
+  },
+  "quote": "You cannot share an object with a permission level higher than the access level of a user.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-share-b02",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-1",
+  "prompt": "A user has View access to Projects. Can you give them Manage on a project?",
+  "options": [
+   "No, the Access Level caps it",
+   "Yes, if you have Manage on it",
+   "Yes, if you share via a Team",
+   "Only a group administrator can"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Shared permissions cannot go above the user's Access Level.",
+  "distractors": {
+   "1": "Your own Manage permission does not lift their Access Level limit.",
+   "2": "Sharing through a Team is still capped by each user's Access Level.",
+   "3": "Group administrators are bound by the same rule."
+  },
+  "quote": "You cannot share an object with a permission level higher than the access level of a user.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-share-b03",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-2",
+  "prompt": "You give a user Contribute on a project. What do they get on its tasks?",
+  "options": [
+   "Contribute, inherited from the project",
+   "No access until shared separately",
+   "View only",
+   "Manage, because tasks are children"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Permissions are inherited from the parent object by default.",
+  "distractors": {
+   "1": "Child objects inherit permissions, so no separate share is needed.",
+   "2": "The inherited level is the same as on the parent, not lower.",
+   "3": "Inheritance gives the same level, not a higher one."
+  },
+  "quote": "Permissions in Workfront are inherited hierarchically. This means that if you are granting permissions to a user on a parent object, they gain the same permissions on the children objects associated with it by default.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-status-b01",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-status-1",
+  "prompt": "Who can create a group status?",
+  "options": [
+   "A group administrator of that group",
+   "Any user with a Plan license",
+   "Only the project owner",
+   "Any member of the group"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Group administrators create custom statuses for the groups they manage.",
+  "distractors": {
+   "1": "A license alone does not let you create statuses for a group.",
+   "2": "Project owners use statuses but do not create group statuses.",
+   "3": "Group members can use group statuses but not create them."
+  },
+  "quote": "As a group administrator, you can create custom statuses for a group that you manage. This helps to eliminate the need for dozens of company-wide custom statuses and allows more autonomy in your group hierarchies.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "s1-status-b02",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-status-1",
+  "prompt": "Why use group statuses instead of system statuses?",
+  "options": [
+   "Avoid dozens of company-wide statuses",
+   "They show in every Agile view",
+   "They can equate with any value later",
+   "They need no Key"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Group statuses keep company-wide status lists short and give groups autonomy.",
+  "distractors": {
+   "1": "Custom group statuses can't be displayed in an Agile view of a project.",
+   "2": "Equates With cannot be changed after the status is created.",
+   "3": "Every status has a unique Key."
+  },
+  "quote": "As a group administrator, you can create custom statuses for a group that you manage. This helps to eliminate the need for dozens of company-wide custom statuses and allows more autonomy in your group hierarchies.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "s1-status-b03",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-status-2",
+  "prompt": "What does Lock for all groups do on a status?",
+  "options": [
+   "Subgroups use it but can't customize it",
+   "Hides it from all subgroups",
+   "Stops anyone from using it",
+   "Makes it the default status"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A locked status is visible and usable in subgroups, but lower group admins cannot customize it.",
+  "distractors": {
+   "1": "Hiding is a separate option called Hide Status.",
+   "2": "Locked statuses can still be used.",
+   "3": "Default statuses are set with Set Default Statuses."
+  },
+  "quote": "If you leave this option enabled, the users in your group and its subgroups can see and use the status and group administrators cannot customize it for lower subgroups.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "s1-ks-b02",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-2",
+  "prompt": "What must stay above the headers in a Kick-Start sheet?",
+  "options": [
+   "One empty row",
+   "A row of field IDs",
+   "The isNew column",
+   "The sheet name"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The file needs one empty row before the headers.",
+  "distractors": {
+   "1": "There is no separate ID row; the headers are the field names.",
+   "2": "isNew is a column, not a row above the headers.",
+   "3": "Sheet names matter, but they are tab names, not a row."
+  },
+  "quote": "The file needs to have one empty row before the headers of your data start.",
+  "source": "frequently-asked-questions-about-kick-starts"
+ },
+ {
+  "id": "s1-auto-b01",
+  "section": 1,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-auto-1",
+  "prompt": "Which license does auto-provisioning use by default?",
+  "options": [
+   "Request",
+   "Plan",
+   "Review",
+   "Standard"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Auto-provisioned users get the Request license type by default.",
+  "distractors": {
+   "1": "Plan is a paid full license, not the auto-provisioning default.",
+   "2": "Review is not the default license type for auto-provisioning.",
+   "3": "Standard is a new-model license, not the documented default."
+  },
+  "quote": "By default, auto-provisioning uses the Request license type. When no access levels with a Request license exists, the system cannot assign the user an access level.",
+  "source": "error-auto-provisioned-user-cant-log-in"
+ },
+ {
+  "id": "s1-auto-b02",
+  "section": 1,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-auto-1",
+  "prompt": "New SSO users get \"Expect one user but found 0\". What is missing?",
+  "options": [
+   "An access level with a Request license",
+   "A Home Group on the user",
+   "A mapped Last Name attribute",
+   "A Kick-Start user import"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Without a Request access level the system cannot assign one to the new user.",
+  "distractors": {
+   "1": "The error is about the access level, not the group.",
+   "2": "Name mapping does not stop the user being created.",
+   "3": "Auto-provisioning creates the user; no import is needed."
+  },
+  "quote": "By default, auto-provisioning uses the Request license type. When no access levels with a Request license exists, the system cannot assign the user an access level.",
+  "source": "error-auto-provisioned-user-cant-log-in"
+ },
+ {
+  "id": "s1-auto-b03",
+  "section": 1,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-auto-2",
+  "prompt": "When are mapped SSO user attributes applied?",
+  "options": [
+   "Each time the user signs in via SSO",
+   "Only at the first login",
+   "Once a night in a batch",
+   "Only when an admin clicks Migrate Mappings"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Mapping runs at every SSO sign-in, so manual edits in Workfront get overwritten.",
+  "distractors": {
+   "1": "It is not only the first login; it repeats every sign-in.",
+   "2": "There is no nightly batch; it happens at sign-in.",
+   "3": "Migrate Mappings copies classic mappings; it does not apply values."
+  },
+  "quote": "Attributes that are mapped are applied each time a user signs in via single-sign on.",
+  "source": "map-user-attributes"
+ },
+ {
+  "id": "s1-team-b01",
+  "section": 1,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-team-1",
+  "prompt": "A Group has Manage, one member has View. What does the member get?",
+  "options": [
+   "Manage",
+   "View",
+   "Contribute",
+   "No access"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The user gets the highest permission from any share, here Manage through the Group.",
+  "distractors": {
+   "1": "The lower personal share does not override the Group share.",
+   "2": "Contribute was not granted by either share.",
+   "3": "Both shares give access, so the user is not blocked."
+  },
+  "quote": "If you grant Manage permissions to a Group of users on an object, and you grant View permissions to an individual user in that Group on the same object, the user has the highest level of permissions (Manage) granted through the Group membership on the object.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-team-b02",
+  "section": 1,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-team-1",
+  "prompt": "How do you give one group member less than the rest of the group?",
+  "options": [
+   "Remove the group share, share users individually",
+   "Share View with that user",
+   "Move the user to a Team",
+   "Lower the group status"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Shares to a Group win over a lower personal share, so remove the group share and add users one by one.",
+  "distractors": {
+   "1": "The higher Group permission still wins.",
+   "2": "If the Team also has the share, the problem is the same.",
+   "3": "Statuses have nothing to do with sharing."
+  },
+  "quote": "If you want to grant lower permissions to a user who is already part of an organizational unit (Group, Team, Job Role, or Company) with a higher permission level, you must remove the permissions from the organizational unit, and add users individually with a lower level of permissions.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-agile-b01",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-agile-1",
+  "prompt": "Which Agile methodology has no start and end dates?",
+  "options": [
+   "Kanban",
+   "Scrum",
+   "Waterfall",
+   "Iteration planning"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Kanban is a continuous flow without start and end dates.",
+  "distractors": {
+   "1": "Scrum uses iterations with start and end dates.",
+   "2": "Waterfall is not an Agile methodology in Workfront.",
+   "3": "Iterations belong to Scrum and have dates."
+  },
+  "quote": "There are no start and end dates when using the Kanban Agile methodology.",
+  "source": "create-an-agile-team"
+ },
+ {
+  "id": "s1-gadmin-b01",
+  "section": 1,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-gadmin-1",
+  "prompt": "Which of these can a group administrator manage?",
+  "options": [
+   "Layout templates for their group",
+   "Every group in the system",
+   "Access level definitions",
+   "System-wide SSO settings"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Group administrators manage group needs like members, layout templates, custom data, statuses and preferences.",
+  "distractors": {
+   "1": "They manage only their group and its subgroups.",
+   "2": "Access levels are set by the Workfront administrator.",
+   "3": "SSO setup is a Workfront administrator task."
+  },
+  "quote": "A group administrator can manage the needs of a group, such as user membership, layout templates, custom data, statuses, and preferences.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s1-ks-b03",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-2",
+  "prompt": "May you rename the column headers in a Kick-Start template?",
+  "options": [
+   "No, never change them",
+   "Yes, if the sheet name stays",
+   "Yes, for custom fields only",
+   "Only in the first row"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Column headers must not be deleted, modified or rearranged.",
+  "distractors": {
+   "1": "Sheet names and headers both must stay as they are.",
+   "2": "Custom field headers must not change either.",
+   "3": "The first row stays empty; headers are not changed anywhere."
+  },
+  "quote": "Do not delete, modify, or rearrange these fields (column headers) in any way.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "s1-share-001",
+  "section": 1,
+  "objective": 1,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "The Brand group has Manage permissions on a campaign project. One Brand group member, a contractor, should only be able to view it, so the project owner also shares the project with her directly at View. She can still delete tasks. What must the owner do so she only has View?",
+  "options": [
+   "Turn off inherited permissions on the project's tasks and issues",
+   "Lower her access level to View access for projects",
+   "Remove the group's permissions and add users individually",
+   "Share the project with her job role at View instead of with her user"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "When a user gets permissions from several places, the highest one wins, so Manage through the Brand group overrides her individual View. To give one member less, the permissions must come off the group and be granted to users one by one.",
+  "distractors": {
+   "0": "Inherited permissions flow from the project to its children. Removing them does not change the Manage permission she gets on the project through the group.",
+   "1": "Changing her access level would limit every project she works on, not just this one, and it is not the sharing fix the docs describe.",
+   "3": "A job role is another organizational unit. Her Manage permission through the group would still be the highest and would still apply."
+  },
+  "quote": "If you want to grant lower permissions to a user who is already part of an organizational unit (Group, Team, Job Role, or Company) with a higher permission level, you must remove the permissions from the organizational unit, and add users individually with a lower level of permissions.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-prov-001",
+  "section": 1,
+  "objective": 4,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A company turns on SSO with auto-provisioning. During cleanup, the admin deleted every access level linked to a Request license, because requesters will get Contributor access later. Now, the first time a new user signs in, they see \"Expect one user but found 0.\" What fixes this?",
+  "options": [
+   "Add an attribute mapping that sets the access level to Contributor",
+   "Create an access level with a Request license",
+   "Create the user manually first, then have them sign in with SSO",
+   "Add the user to a group that has a default access level"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Auto-provisioning uses the Request license type by default. If no access level with a Request license exists, Workfront cannot give the new user an access level, and the login fails with this error.",
+  "distractors": {
+   "0": "Attribute mappings run when a user signs in. They do not fix the missing Request access level that auto-provisioning needs to create the user.",
+   "2": "Creating users by hand skips the problem for one person. It does not fix auto-provisioning for everyone else.",
+   "3": "Groups do not give users a default access level. The access level is chosen from the Request license type."
+  },
+  "quote": "By default, auto-provisioning uses the Request license type. When no access levels with a Request license exists, the system cannot assign the user an access level.",
+  "source": "error-auto-provisioned-user-cant-log-in"
+ },
+ {
+  "id": "s1-team-001",
+  "section": 1,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "A group administrator of the Creative group must manage the Design Studio team, but she is not a member of that team. Which setting makes this possible?",
+  "options": [
+   "The team is assigned to the Creative group or a subgroup",
+   "The team is marked as an Agile team with the Kanban methodology",
+   "The team members all have Creative as their Home Group",
+   "The team is shared with the Creative group at Manage"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "When a team is assigned to a group or subgroup (the team's Group field), the group administrators of that group can manage the team without being on it.",
+  "distractors": {
+   "1": "Being an Agile team or using Kanban does not change who can manage the team.",
+   "2": "Members' Home Group does not link the team to the group. The team's own Group field does.",
+   "3": "Teams are not shared like projects or reports. The link comes from assigning the team to a group."
+  },
+  "quote": "When a team is assigned to a group or subgroup, any group administrators of that group or subgroup can manage the team without being a member of the team.",
+  "source": "create-an-agile-team"
+ },
+ {
+  "id": "s1-gadm-001",
+  "section": 1,
+  "objective": 7,
+  "type": "multi",
+  "difficulty": 2,
+  "prompt": "A Workfront administrator plans to make several department leads Group administrators so the leads can reset passwords and log in as the users in their groups. Which two statements are correct? (Choose two.)",
+  "options": [
+   "Each needs a Plan license, or Standard in the new model",
+   "Every subgroup must have its own Group administrator assigned",
+   "The leads should have Edit access to users in their access level",
+   "Group administrators of a subgroup can manage the group above it",
+   "A group can have at most 10 levels of subgroups below it"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "Every Group administrator needs a Plan license, or a Standard license in the new pricing and packaging model. Adobe recommends Edit access to users so they can log in as other users and reset passwords in the groups they manage.",
+  "distractors": {
+   "1": "Every top-level group needs at least one Group administrator, but assigning them to subgroups is not required.",
+   "3": "Rights flow down, not up. Group administrators higher in the hierarchy manage the subgroups below them.",
+   "4": "Up to 14 levels of subgroups can exist under one group."
+  },
+  "quote": "We recommend that group administrators have Edit access to users so that they can perform the following tasks: Log in as other users in the groups and subgroups they manage. Reset the password of another user in the groups they manage.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s1-share-b04",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-3",
+  "prompt": "Which permission level is offered only for projects, tasks and issues?",
+  "options": [
+   "Manage",
+   "Contribute",
+   "View",
+   "Make this visible system-wide"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Contribute is an extra level you can grant only when you share a project, task or issue.",
+  "distractors": {
+   "0": "Manage can be granted on every shareable object.",
+   "2": "View can be granted on every shareable object.",
+   "3": "System-wide visibility is a sharing option, not a permission level."
+  },
+  "quote": "If you are sharing a project, task, or issue, you can also grant permissions to Contribute to it.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-share-b05",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-3",
+  "prompt": "Which permission level lets a user delete the object?",
+  "options": [
+   "Manage",
+   "Contribute",
+   "View",
+   "Share"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Deleting the object is one of the actions that only Manage adds.",
+  "distractors": {
+   "1": "Contribute adds hours, expenses, assignments and custom form edits, not deleting.",
+   "2": "View only lets you see, add documents and share.",
+   "3": "Share is not one of the three permission levels."
+  },
+  "quote": "All the actions included with the View and Contribute permissions Delete it",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-share-b06",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-4",
+  "prompt": "You have Contribute on a project. What is the highest level you can share?",
+  "options": [
+   "Manage",
+   "View only",
+   "Whatever their Access Level allows",
+   "Contribute"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "You can share only your own permission level or a lower one.",
+  "distractors": {
+   "0": "Manage is higher than what you have yourself.",
+   "1": "View is allowed but is not the highest you can give.",
+   "2": "The other user's Access Level is a ceiling, but your own permission is a ceiling too."
+  },
+  "quote": "You can share only the same level or a lower level of permissions you have on the object.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-share-b07",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-5",
+  "prompt": "To share an object you didn't create, what do you need besides share permission?",
+  "options": [
+   "Group administrator rights",
+   "Manage permission on the parent project",
+   "Share access in your Access Level",
+   "Membership in the object's Group"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "For objects you didn't create, the Access Level must also include Share access.",
+  "distractors": {
+   "0": "You don't need to be a group administrator to share.",
+   "1": "Manage on a parent is not the extra requirement.",
+   "3": "Group membership does not give you the right to share."
+  },
+  "quote": "When you are not the creator of the object, you must have Share access on the object that you want to share in your access level in addition to Share permissions on the object.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-share-b08",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-6",
+  "prompt": "How many entities can one object be shared with at most?",
+  "options": [
+   "50 entities",
+   "100 entities",
+   "250 entities",
+   "No limit at all"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "An object can be shared with up to 100 users, teams, groups, job roles or companies.",
+  "distractors": {
+   "0": "The limit is higher than 50.",
+   "2": "The limit is lower than 250.",
+   "3": "There is a limit of 100."
+  },
+  "quote": "You can share an object with up to 100 entities (users, teams, groups, job roles, companies).",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-share-b09",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-6",
+  "prompt": "What does Adobe recommend sharing with to avoid the share limit?",
+  "options": [
+   "Groups, teams or companies",
+   "Each active user one by one",
+   "A public link for external users",
+   "The system-wide setting only"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Sharing with groups, teams or companies covers many people with one entity.",
+  "distractors": {
+   "1": "Sharing with single users is what hits the 100 limit.",
+   "2": "A public link is for people without a Workfront account.",
+   "3": "System-wide sharing doesn't reach Contributor or Requestor users."
+  },
+  "quote": "We recommend that you share objects with groups, teams, or companies rather than with individual users to avoid this limitation.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-share-b10",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-7",
+  "prompt": "How do you give a user less access on one task than on its project?",
+  "options": [
+   "Lower the user's Access Level",
+   "Share the task again with View",
+   "Hide the task in a Layout Template",
+   "Remove its Inherited Permissions"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Child objects inherit the project permission, so you must remove the Inherited Permissions and set new ones.",
+  "distractors": {
+   "0": "Changing the Access Level affects all objects, not one task.",
+   "1": "The inherited higher permission still applies.",
+   "2": "Layout Templates change the interface, not permissions."
+  },
+  "quote": "If you do not want the user to have Contribute permissions to child objects associated with the project, you must manually remove the Inherited Permissions from the objects",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-share-b11",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-8",
+  "prompt": "Who can't see an object that is visible system-wide?",
+  "options": [
+   "Users outside the object's Group",
+   "Users with a Standard license",
+   "Contributor and Requestor users",
+   "Group administrators in other groups"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Contributor and Requestor users must get the object shared with them one by one.",
+  "distractors": {
+   "0": "Group does not matter for system-wide visibility.",
+   "1": "Standard license users can see system-wide objects.",
+   "3": "Group administrators have accounts that can see system-wide objects."
+  },
+  "quote": "Users with Contributor or Requestor licenses cannot see projects, filters, views, groupings, or any objects that are shared system-wide, even if this setting is enabled.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-share-b12",
+  "section": 1,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-share-9",
+  "prompt": "Can a user without financial access share access to a project's finances?",
+  "options": [
+   "Yes, with Manage on the project",
+   "No, they can't grant it",
+   "Yes, if they created the project",
+   "Only to users in their Home Group"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Without financial access in your access level, you can't give others access to financial data.",
+  "distractors": {
+   "0": "Manage on the project doesn't get around the access level.",
+   "2": "Being the creator doesn't help either.",
+   "3": "Home Group membership is not part of this rule."
+  },
+  "quote": "A user whose access level doesn't allow access to financial data cannot grant access that would allow others to view financial data.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s1-status-b04",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-status-3",
+  "prompt": "Which kind of custom status is used by everyone in the instance?",
+  "options": [
+   "A system-level status",
+   "A group status",
+   "An unlocked subgroup status",
+   "A Team status"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "System-level statuses are for the whole instance, group statuses only for certain groups.",
+  "distractors": {
+   "1": "A group status is used only by certain groups.",
+   "2": "Subgroup statuses only apply inside that subgroup.",
+   "3": "Teams don't own statuses."
+  },
+  "quote": "You can create system-level statuses used by everyone in your Workfront instance, or group-level statuses used only by certain groups.",
+  "source": "statuses-overview"
+ },
+ {
+  "id": "s1-status-b05",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-status-4",
+  "prompt": "When can a project use a group's custom status?",
+  "options": [
+   "When the owner is in that group",
+   "When the project is shared with it",
+   "When the status has Hide Status on",
+   "When it is the project's Group"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The group where the status lives must be associated with the project.",
+  "distractors": {
+   "0": "The owner's group membership doesn't decide it.",
+   "1": "Sharing gives permissions, not statuses.",
+   "2": "Hide Status hides the status instead."
+  },
+  "quote": "Users can use the custom status only if the group where the status resides is associated with the project.",
+  "source": "use-custom-statuses-as-default-statuses-group"
+ },
+ {
+  "id": "s1-status-b06",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-status-5",
+  "prompt": "What can a group admin change on a locked system-level status?",
+  "options": [
+   "Its name and color",
+   "Its Equates With value",
+   "Only its display order",
+   "Whether it can be deleted"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "On a locked system-level status, group administrators can only reorder it.",
+  "distractors": {
+   "0": "Name and color can be changed only when it is unlocked.",
+   "1": "Equates With can never be changed after creation.",
+   "3": "Group admins can't delete a locked status."
+  },
+  "quote": "Though you can edit or delete a status that you lock, group administrators can't do so for their groups; they can change only its display order in the Status list.",
+  "source": "lock-or-unlock-a-custom-system-level-status"
+ },
+ {
+  "id": "s1-status-b07",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-status-6",
+  "prompt": "A parent group gets a new unlocked status. Which subgroups get it?",
+  "options": [
+   "All existing subgroups",
+   "Only subgroups created after it",
+   "No subgroups, ever",
+   "Only subgroups with the same admin"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Existing subgroups don't receive later unlocked statuses unless the status is locked.",
+  "distractors": {
+   "0": "Existing subgroups only get it if it is locked.",
+   "2": "New subgroups do inherit it.",
+   "3": "The admin doesn't decide inheritance."
+  },
+  "quote": "After a subgroup is created, unlocked statuses that are created in the groups above it are not included in the subgroup's status list.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "s1-status-b08",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-status-7",
+  "prompt": "Which status setting decides how a custom status behaves?",
+  "options": [
+   "Equates With",
+   "Key",
+   "Color",
+   "Lock for all groups"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Every status must equate with a built-in option, and that sets how it works.",
+  "distractors": {
+   "1": "The Key is a unique code used for reporting.",
+   "2": "Color only changes how the status looks.",
+   "3": "Locking decides who can customize it, not how it behaves."
+  },
+  "quote": "Every status must equate with one of these options because this determines how the status functions.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "s1-status-b09",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-status-8",
+  "prompt": "Which statuses can't show on a project in an Agile view?",
+  "options": [
+   "Default system statuses",
+   "Custom locked statuses",
+   "Statuses with a hex color",
+   "Custom group statuses"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "An Agile view only shows default and custom locked statuses.",
+  "distractors": {
+   "0": "Default statuses do show in an Agile view.",
+   "1": "Custom locked statuses do show in an Agile view.",
+   "2": "The color has nothing to do with it."
+  },
+  "quote": "Custom group statuses can't be displayed on a project when viewing the project in an Agile view.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "s1-status-b10",
+  "section": 1,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-status-9",
+  "prompt": "Several groups need the same new status. What does Adobe suggest?",
+  "options": [
+   "A separate group status in each group",
+   "A locked status in every subgroup",
+   "One system status, hidden elsewhere",
+   "A new Equates With value for them"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A Workfront administrator creates one system-wide status and hides it from groups that don't need it.",
+  "distractors": {
+   "0": "That creates the duplicates Adobe wants to avoid.",
+   "1": "Locking pushes it to everyone instead of only some groups.",
+   "3": "You can't add new Equates With values."
+  },
+  "quote": "If you are a Workfront administrator, you can create a custom status for multiple groups by creating a system-wide status, then hiding that status from any groups that don't need it.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "s1-ks-b04",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-3",
+  "prompt": "Where do you export a Kick-Start template?",
+  "options": [
+   "Interface > Layout Templates > Export",
+   "System > Import Data (Kick-Starts)",
+   "Reports > New Report > Export to Excel",
+   "Custom Forms > Forms > Import Fields"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Kick-Start templates are exported from System > Import Data (Kick-Starts) in Setup.",
+  "distractors": {
+   "0": "Layout Templates control the interface, not imports.",
+   "2": "Report exports are not Kick-Start templates.",
+   "3": "There is no import option under Custom Forms."
+  },
+  "quote": "Click System > Import Data (Kick-Starts).",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "s1-ks-b05",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-3",
+  "prompt": "Is there a record limit for a Kick-Start import?",
+  "options": [
+   "No, there is no limit",
+   "Yes, 2,000 rows per sheet",
+   "Yes, 100 records per import",
+   "Only for user imports"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Kick-Start imports run in the background without a record limit.",
+  "distractors": {
+   "1": "There is no row limit per sheet.",
+   "2": "100 is a limit for selecting reports or dashboards in an export.",
+   "3": "User imports have no special limit."
+  },
+  "quote": "Kick-Start imports run in the background, and there is no record limit.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "s1-ks-b06",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-4",
+  "prompt": "Which isNew value imports a row?",
+  "options": [
+   "true, in lower case",
+   "YES, in capital letters",
+   "1 for new, 0 for existing",
+   "TRUE, in capital letters"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "isNew is case sensitive and must be TRUE in capital letters.",
+  "distractors": {
+   "0": "Lower case doesn't work because the value is case sensitive.",
+   "1": "The value is TRUE, not YES.",
+   "2": "Numbers are not used in the isNew column."
+  },
+  "quote": "This value is case sensitive and it must always be in all-upper case letters",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "s1-ks-b07",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-5",
+  "prompt": "What ID do you give a new object in a Kick-Start?",
+  "options": [
+   "The GUID from an ID report",
+   "The object's name as text",
+   "A unique number like 1, 2, 3",
+   "Nothing, leave the ID cell empty"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "New objects get any number, as long as it is unique in the spreadsheet.",
+  "distractors": {
+   "0": "GUIDs are for objects that already exist.",
+   "1": "Names are not used in the ID column.",
+   "3": "Every row needs an ID."
+  },
+  "quote": "If the object you are importing is new (and you typed TRUE in the isNew column), type any number for the ID. This number must be unique in the spreadsheet.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "s1-ks-b08",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-6",
+  "prompt": "Which field must every imported project have?",
+  "options": [
+   "The Portfolio ID (setPortfolioID)",
+   "The Group ID (setGroupID)",
+   "The custom form (setCategoryID)",
+   "The Program ID (setProgramID)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Every project in a Kick-Start must have a Group ID.",
+  "distractors": {
+   "0": "A portfolio is optional for a project.",
+   "2": "setCategoryID is only needed for custom data.",
+   "3": "A program is optional for a project."
+  },
+  "quote": "When you import a project, you must indicate a Group ID.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "s1-ks-b09",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-7",
+  "prompt": "How do you name a Kick-Start column for a custom field?",
+  "options": [
+   "DE: plus the field name",
+   "CF: plus the field name",
+   "The custom field's GUID",
+   "set plus the field name"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Custom field columns are named DE: followed by the field name as shown in Workfront.",
+  "distractors": {
+   "1": "CF: is not the prefix Workfront uses.",
+   "2": "The GUID goes in setCategoryID for the form, not the header.",
+   "3": "set is the prefix for built-in fields."
+  },
+  "quote": "Name each new column for its corresponding custom field as follows: DE:[Name of the custom field as it appears in Workfront].",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "s1-ks-b10",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-7",
+  "prompt": "Which character separates several values in one custom field cell?",
+  "options": [
+   "A comma between values",
+   "A semicolon between values",
+   "A forward slash",
+   "The vertical bar |"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The vertical bar is the custom data delimiter, for example A|D.",
+  "distractors": {
+   "0": "Commas are not the custom data delimiter.",
+   "1": "Semicolons are not the custom data delimiter.",
+   "2": "Slashes are not the custom data delimiter."
+  },
+  "quote": "use the vertical bar custom data delimiter \"|\" listed in the Preferences tab to separate the values.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "s1-ks-b11",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-8",
+  "prompt": "When can you use Attribute Name Substitution?",
+  "options": [
+   "Only for objects in the same file",
+   "For any object in the import",
+   "Only for existing records",
+   "Only on the USER User sheet"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Name substitution only works for references to existing records.",
+  "distractors": {
+   "0": "Objects created in the same import need ID numbers.",
+   "1": "It doesn't work for new objects in the import.",
+   "3": "It works on other sheets too, such as projects."
+  },
+  "quote": "The option to use Attribute Name Substitution is limited to references for existing records only.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "s1-ks-b12",
+  "section": 1,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-ks-9",
+  "prompt": "Why might a Kick-Start fail on a date column?",
+  "options": [
+   "The dates use the MM/DD/YYYY format",
+   "The column is formatted as text",
+   "A cell uses the $$TODAY wildcard",
+   "The dates include a time of day"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Date columns must be formatted as dates, not general, number or text.",
+  "distractors": {
+   "0": "MM/DD/YYYY is the most popular format.",
+   "2": "$$TODAY is a supported wildcard on date fields.",
+   "3": "Workfront accepts time values in dates."
+  },
+  "quote": "The import will fail if the column is formatted as general, a number, or text.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "s1-auto-b04",
+  "section": 1,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-auto-3",
+  "prompt": "With SSO, where does Adobe recommend creating Workfront users?",
+  "options": [
+   "In the Adobe Admin Console",
+   "In Setup > Users in Workfront",
+   "With a User Kick-Start",
+   "In a Workfront group"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "With SSO, Adobe recommends creating users and assigning Workfront in the Admin Console.",
+  "distractors": {
+   "1": "It is possible, but there may be issues transferring the data to the Admin Console.",
+   "2": "Kick-Starts are not the recommended path for SSO users.",
+   "3": "Groups don't create users."
+  },
+  "quote": "If your organization uses Single Sign-on (SSO), we recommend creating users and assigning them to Workfront in the Adobe Admin Console.",
+  "source": "admin-console"
+ },
+ {
+  "id": "s1-auto-b05",
+  "section": 1,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-auto-4",
+  "prompt": "What automates giving Adobe products to new users?",
+  "options": [
+   "Mapped user attributes",
+   "A scheduled User Kick-Start",
+   "Public groups in Setup",
+   "Automatic assignment rules"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Admin Console admins set up automatic assignment rules to assign products.",
+  "distractors": {
+   "0": "Attribute mapping fills user fields, it doesn't assign products.",
+   "1": "Kick-Starts import data, they don't assign Adobe products.",
+   "2": "Public groups only control who can add users to a group."
+  },
+  "quote": "Adobe Admin Console administrators can set up automatic assignment rules to automate the process of assigning Adobe products to users in their organization.",
+  "source": "admin-console"
+ },
+ {
+  "id": "s1-auto-b06",
+  "section": 1,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-auto-5",
+  "prompt": "Where should you test new attribute mappings first?",
+  "options": [
+   "In production with one user",
+   "On your own admin account",
+   "In a Preview or CR sandbox",
+   "In the Workfront mobile app"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Adobe says to always test mappings in a Preview or Customer Refresh sandbox.",
+  "distractors": {
+   "0": "Testing in production risks overwriting real users.",
+   "1": "You should test with admin and non-admin accounts, in a sandbox.",
+   "3": "The mobile app is not a test environment."
+  },
+  "quote": "Always test in a Preview sandbox or a Customer Refresh (CR) sandbox.",
+  "source": "map-user-attributes"
+ },
+ {
+  "id": "s1-auto-b07",
+  "section": 1,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-auto-6",
+  "prompt": "Where must an Always rule sit in a mapping?",
+  "options": [
+   "At the top of the rules",
+   "At the bottom of the rules",
+   "In its own mapping card",
+   "Anywhere, order doesn't matter"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Rules below an Always rule are ignored, so it goes last.",
+  "distractors": {
+   "0": "At the top it would hide every other rule.",
+   "2": "It belongs to the same mapping's rule list.",
+   "3": "Order matters because rules below Always are ignored."
+  },
+  "quote": "Any rule below an Always rule will be ignored. If you have an Always rule, you must move it to the bottom of the list of rules.",
+  "source": "map-user-attributes"
+ },
+ {
+  "id": "s1-auto-b08",
+  "section": 1,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-auto-7",
+  "prompt": "What user name does an auto-provisioned user get?",
+  "options": [
+   "A GUID",
+   "Their email address",
+   "Their first and last name",
+   "Their identity provider ID"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Auto-provisioned users get a GUID as their user name.",
+  "distractors": {
+   "1": "Adobe recommends changing it to the email, but that isn't the default.",
+   "2": "Names are not used as the user name.",
+   "3": "The identity provider ID is not used."
+  },
+  "quote": "When you create users through auto provisioning, Adobe Workfront assigns them a GUID (Globally Unique Identifier) for a user name.",
+  "source": "change-pw-auto-provisioned-user"
+ },
+ {
+  "id": "s1-auto-b09",
+  "section": 1,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-auto-8",
+  "prompt": "Where can the System Administrator access level be edited?",
+  "options": [
+   "In Setup > Access Levels",
+   "In the user's Home Group settings",
+   "With a User Kick-Start",
+   "Only in the Adobe Admin Console"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The System Administrator access level can only be edited in the Admin Console.",
+  "distractors": {
+   "0": "Setup can't edit the System Administrator access level.",
+   "1": "Home Groups don't control admin access.",
+   "2": "Kick-Starts can't change admin access."
+  },
+  "quote": "The Workfront System Administrator access level can only be edited from within the Adobe Admin Console.",
+  "source": "admin-console"
+ },
+ {
+  "id": "s1-team-b03",
+  "section": 1,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-team-2",
+  "prompt": "What does Adobe recommend that Groups should match?",
+  "options": [
+   "Day-to-day working units",
+   "The Job Roles used on projects",
+   "Your departmental structure",
+   "Each user's skill set"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Groups match departments, Teams match the working units inside them.",
+  "distractors": {
+   "0": "That is what Teams are for.",
+   "1": "Job Roles describe functions, not groups.",
+   "3": "Skills are tracked in other ways."
+  },
+  "quote": "We recommend that you configure groups to match your departmental structure.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "s1-team-b04",
+  "section": 1,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-team-3",
+  "prompt": "How many Home Groups can one user have?",
+  "options": [
+   "One per subgroup level",
+   "Exactly one Home Group",
+   "Up to 14 Home Groups",
+   "One per Home Team"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A user has one Home Group and one Home Team, and any number of other groups and teams.",
+  "distractors": {
+   "0": "Subgroup levels don't add Home Groups.",
+   "2": "14 is the subgroup level limit, not Home Groups.",
+   "3": "The Home Team doesn't change the count."
+  },
+  "quote": "Although you can designate just one Home Group and one Home Team per user, each user can belong to an unlimited number of teams or groups.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "s1-team-b05",
+  "section": 1,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-team-4",
+  "prompt": "You share a project with a group. Who gets access?",
+  "options": [
+   "Group and subgroup members",
+   "Only direct group members",
+   "Only the group administrators",
+   "Members of the parent group"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Sharing with a group includes the members of its subgroups.",
+  "distractors": {
+   "1": "Subgroup members are included too.",
+   "2": "All members get access, not only admins.",
+   "3": "Sharing flows down, not up to parent groups."
+  },
+  "quote": "When you share an object with a group, all members of that group (including members of any subgroups) have access to the object.",
+  "source": "groups"
+ },
+ {
+  "id": "s1-team-b06",
+  "section": 1,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-team-5",
+  "prompt": "Does setting a project's Group give its members access?",
+  "options": [
+   "Yes, View for all members",
+   "Yes, Manage for group admins",
+   "Only for members' Home Group",
+   "No, it must be shared"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The project's Group shows ownership but grants no rights.",
+  "distractors": {
+   "0": "No permission is granted by the association.",
+   "1": "Group admins don't get Manage from it either.",
+   "2": "The Home Group doesn't change this."
+  },
+  "quote": "This does not implicitly grant each member of the group rights to the project.",
+  "source": "groups"
+ },
+ {
+  "id": "s1-team-b07",
+  "section": 1,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-team-6",
+  "prompt": "A Layout Template is assigned to a group. Who sees it?",
+  "options": [
+   "Every member of the group",
+   "Only the group administrators",
+   "Users with it as Home Group",
+   "Only members of its subgroups"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A Layout Template on a group applies to users whose Home Group it is.",
+  "distractors": {
+   "0": "Being in the group as another group is not enough.",
+   "1": "It applies to members, not only admins.",
+   "3": "Subgroups are not the rule here."
+  },
+  "quote": "If a Layout Template is assigned to a Home Group, it is only visible to users assigned to that Home Group.",
+  "source": "home-groups"
+ },
+ {
+  "id": "s1-team-b08",
+  "section": 1,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-team-7",
+  "prompt": "Which can you assign to a task: a Group or a Team?",
+  "options": [
+   "Only a Group",
+   "Only a Team",
+   "Both a Group and a Team",
+   "Neither, only users"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A Project Manager can assign a whole team to a task. Groups can't be assigned.",
+  "distractors": {
+   "0": "Groups can't be assigned to tasks.",
+   "2": "Only teams can be assigned, not groups.",
+   "3": "Teams and Job Roles can be assigned too."
+  },
+  "quote": "Once a team is created, the Project Manager can assign an entire team to a task instead of deciding on an individual or job role.",
+  "source": "teams-overview"
+ },
+ {
+  "id": "s1-team-b09",
+  "section": 1,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-team-8",
+  "prompt": "Which team's Done button setting applies to a user first?",
+  "options": [
+   "Their Home Team",
+   "The team on the project",
+   "Their newest team",
+   "Their Home Group's team"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The Done button uses the user's Home Team settings.",
+  "distractors": {
+   "1": "Projects don't hold Done button settings.",
+   "2": "Team age doesn't matter.",
+   "3": "Groups don't configure the Done button."
+  },
+  "quote": "If the user has an assigned Home Team, a Workfront administrator or a user with a Standard or Plan license can configure the Done button to reflect certain statuses for team members.",
+  "source": "configure-the-done-button-for-issues"
+ },
+ {
+  "id": "s1-board-b01",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-board-1",
+  "prompt": "What two parts make up a Workfront board?",
+  "options": [
+   "Lanes and stories",
+   "Rows and tasks",
+   "Iterations and backlogs",
+   "Columns and cards"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A board is a shared space with columns and cards.",
+  "distractors": {
+   "0": "Stories belong to Agile teams, not boards.",
+   "1": "Boards use columns, not rows.",
+   "2": "Iterations are an extra tool, not the board's base parts."
+  },
+  "quote": "Adobe Workfront Boards are flexible tools that allow team collaboration by providing access to a shared board that contains columns and cards.",
+  "source": "boards-overview"
+ },
+ {
+  "id": "s1-board-b02",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-board-2",
+  "prompt": "What is the card limit of a dynamic board?",
+  "options": [
+   "300 tasks and 300 issues",
+   "100 cards per column",
+   "700 tasks and 700 issues",
+   "No card limit"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A dynamic board holds up to 700 tasks and 700 issues.",
+  "distractors": {
+   "0": "300 and 300 is the intake column limit.",
+   "1": "There is no per-column limit like this.",
+   "3": "Dynamic boards do have a limit."
+  },
+  "quote": "The card limit for dynamic boards is 700 tasks and 700 issues, for a total of 1,400 cards.",
+  "source": "create-edit-board"
+ },
+ {
+  "id": "s1-board-b03",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-board-3",
+  "prompt": "What do you call a card that isn't linked to a task or issue?",
+  "options": [
+   "A connected card",
+   "An ad hoc card",
+   "A checklist item",
+   "An intake card"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Ad hoc cards live only on the board.",
+  "distractors": {
+   "0": "Connected cards are linked to tasks or issues.",
+   "2": "Checklist items live inside a card.",
+   "3": "Intake cards are pulled in as connected cards."
+  },
+  "quote": "The ad hoc cards on a board are not connected to work items in Adobe Workfront.",
+  "source": "add-card-to-board"
+ },
+ {
+  "id": "s1-board-b04",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-board-4",
+  "prompt": "How often can one task appear on the same board?",
+  "options": [
+   "Only once per board",
+   "Once in each column",
+   "As often as needed",
+   "Once for each assignee"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A task or issue can be on a board once, but on many boards.",
+  "distractors": {
+   "1": "The limit is per board, not per column.",
+   "2": "Duplicates on one board are not allowed.",
+   "3": "Assignees don't change the limit."
+  },
+  "quote": "A single connected task or issue can only be added once per board.",
+  "source": "connected-cards"
+ },
+ {
+  "id": "s1-board-b05",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-board-5",
+  "prompt": "Who can delete a board?",
+  "options": [
+   "Any board member",
+   "Any group administrator",
+   "Anyone with Manage on the project",
+   "Only the board owner"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The board owner is the only person who can delete the board.",
+  "distractors": {
+   "0": "Members can work on the board but not delete it.",
+   "1": "Group admin rights don't apply to boards.",
+   "2": "Project permissions don't control boards."
+  },
+  "quote": "The board owner is the only person who can delete that board or update its filters in the Configure panel.",
+  "source": "add-members-to-board"
+ },
+ {
+  "id": "s1-board-b06",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-board-6",
+  "prompt": "What can set a card's status when it moves to a column?",
+  "options": [
+   "A WIP limit",
+   "The intake column filter",
+   "A column policy",
+   "Card falloff"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Update field values automatically, a column policy, sets the status.",
+  "distractors": {
+   "0": "A WIP limit only warns about card counts.",
+   "1": "Intake filters decide which cards come in.",
+   "3": "Card falloff archives cards on a schedule."
+  },
+  "quote": "When a card is moved to a column with a policy, the card status is updated to the status defined in the policy.",
+  "source": "manage-board-columns"
+ },
+ {
+  "id": "s1-board-b07",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-board-7",
+  "prompt": "What happens when a column goes over its WIP limit?",
+  "options": [
+   "New cards are blocked",
+   "The counter turns red",
+   "Extra cards go to the backlog",
+   "The owner must approve them"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The WIP limit is only a visual warning.",
+  "distractors": {
+   "0": "The limit doesn't block cards.",
+   "2": "Cards are not moved automatically.",
+   "3": "There is no approval step."
+  },
+  "quote": "If the column contains more cards than the limit, the counter turns red.",
+  "source": "manage-wip-limit-on-board"
+ },
+ {
+  "id": "s1-board-b08",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-board-8",
+  "prompt": "How many intake columns can a board have?",
+  "options": [
+   "One, on the far left",
+   "One, on the far right",
+   "One per status",
+   "Up to three"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A board allows one intake column, always the left-most.",
+  "distractors": {
+   "1": "It is always on the left.",
+   "2": "There is only one per board.",
+   "3": "There is only one per board."
+  },
+  "quote": "Only one intake column is permitted on a board, and it always appears as the left-most column.",
+  "source": "add-intake-column-to-board"
+ },
+ {
+  "id": "s1-board-b09",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-board-8",
+  "prompt": "Which board type has no intake column?",
+  "options": [
+   "Kanban board",
+   "Basic board",
+   "Retrospective board",
+   "Dynamic board"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Dynamic boards use filters instead of an intake column.",
+  "distractors": {
+   "0": "Kanban boards use the intake column as a backlog.",
+   "1": "Basic boards can add an intake column.",
+   "2": "Retrospective boards can add an intake column."
+  },
+  "quote": "The intake column is not available on a dynamic board.",
+  "source": "add-intake-column-to-board"
+ },
+ {
+  "id": "s1-board-b10",
+  "section": 1,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-board-9",
+  "prompt": "Can you create a new custom field inside a board?",
+  "options": [
+   "Yes, in the Configure panel",
+   "Yes, if you own the board",
+   "No, only show existing ones",
+   "Only on connected cards"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Boards can show existing custom fields but can't create new ones.",
+  "distractors": {
+   "0": "The Configure panel only shows or hides fields.",
+   "1": "Ownership doesn't add this ability.",
+   "3": "Connected cards can't create custom fields either."
+  },
+  "quote": "You can't design and create new custom fields within a board.",
+  "source": "customize-fields-on-card"
+ },
+ {
+  "id": "s1-gadmin-b02",
+  "section": 1,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-gadmin-2",
+  "prompt": "Which groups must have at least one group administrator?",
+  "options": [
+   "Every subgroup",
+   "Every top-level group",
+   "Only public groups",
+   "Only groups used as Home Groups"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Top-level groups need an admin. Subgroup admins are optional.",
+  "distractors": {
+   "0": "Subgroups can be run by the admins above them.",
+   "2": "Public or private makes no difference.",
+   "3": "Home Group use makes no difference."
+  },
+  "quote": "Every top-level group must have at least one group administrator.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s1-gadmin-b03",
+  "section": 1,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-gadmin-3",
+  "prompt": "How many levels of subgroups can one group have?",
+  "options": [
+   "Up to 14 levels",
+   "Up to 5 levels",
+   "Up to 10 levels",
+   "No level limit"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A group can have up to 14 levels of subgroups.",
+  "distractors": {
+   "1": "The limit is higher than 5.",
+   "2": "The limit is higher than 10.",
+   "3": "There is a limit of 14."
+  },
+  "quote": "Up to 14 levels of subgroups can exist under one group.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s1-gadmin-b04",
+  "section": 1,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-gadmin-3",
+  "prompt": "Who can manage a subgroup without being named its admin?",
+  "options": [
+   "Admins of sibling subgroups",
+   "Any member of the subgroup",
+   "Owners of its projects",
+   "Admins of groups above it"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Every group admin higher in the hierarchy can manage the subgroup.",
+  "distractors": {
+   "0": "Sibling subgroups are not above it.",
+   "1": "Members are not admins.",
+   "2": "Project ownership gives no group rights."
+  },
+  "quote": "All group administrators in the hierarchy above a subgroup have administrative rights to manage that subgroup.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s1-gadmin-b05",
+  "section": 1,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-gadmin-4",
+  "prompt": "Which license must a group administrator have?",
+  "options": [
+   "Work, or Light in the new model",
+   "Review, or Contributor in the new model",
+   "Plan, or Standard in the new model",
+   "Request, or Contributor in the new model"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Every group administrator needs a Plan or Standard license.",
+  "distractors": {
+   "0": "Work and Light are not enough.",
+   "1": "Review and Contributor are not enough.",
+   "3": "Request and Contributor are not enough."
+  },
+  "quote": "Every group administrator is required to have a Plan license in the current pricing and packaging model",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s1-gadmin-b06",
+  "section": 1,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-gadmin-5",
+  "prompt": "Which access lets a group admin log in as group members?",
+  "options": [
+   "View access to Users",
+   "Edit access to Users",
+   "Manage on the group",
+   "Admin access to Timesheets"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Adobe recommends Edit access to Users for log in as and password resets.",
+  "distractors": {
+   "0": "View access isn't enough.",
+   "2": "Groups don't have Manage permission.",
+   "3": "Timesheet access is for timesheet profiles."
+  },
+  "quote": "We recommend that group administrators have Edit access to users so that they can perform the following tasks:",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s1-gadmin-b07",
+  "section": 1,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-gadmin-6",
+  "prompt": "How must a group admin's access level compare to their users'?",
+  "options": [
+   "Higher in all areas",
+   "The same in all areas",
+   "Higher only for Users",
+   "It makes no difference"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Group admins need higher permissions in all areas than those they manage.",
+  "distractors": {
+   "1": "The same level isn't enough.",
+   "2": "It must be higher in every area.",
+   "3": "Lower access blocks them from managing those access levels."
+  },
+  "quote": "Group admins must have higher permissions in all areas in the access level than those they manage.",
+  "source": "group-admin-access-level"
+ },
+ {
+  "id": "s1-gadmin-b08",
+  "section": 1,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-gadmin-7",
+  "prompt": "What should Layout Templates and Schedules be assigned to?",
+  "options": [
+   "Individual users",
+   "Job Roles of the users",
+   "The users' Companies",
+   "Groups or subgroups"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Adobe suggests assigning groups or subgroups instead of users.",
+  "distractors": {
+   "0": "Assigning single users is what Adobe advises against.",
+   "1": "Job Roles are not the recommendation here.",
+   "2": "Companies are not the recommendation here."
+  },
+  "quote": "For better user management, consider assigning groups or subgroups instead of users to the following objects:",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s1-gadmin-b09",
+  "section": 1,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L1-gadmin-8",
+  "prompt": "When can a group admin edit project preferences for their group?",
+  "options": [
+   "Always, for their own groups",
+   "Only for subgroups they made",
+   "When unlocked for groups",
+   "Only through a Kick-Start"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A Workfront administrator must first unlock the preference for groups.",
+  "distractors": {
+   "0": "They can't change it while it is locked.",
+   "1": "Creating the subgroup doesn't unlock it.",
+   "3": "Kick-Starts don't change preferences."
+  },
+  "quote": "When a project preference, task or issue preference, or timesheets and hours preference is unlocked for groups throughout the system, edit that preference for groups you manage.",
+  "source": "group-administrators"
+ }
+]

@@ -1,0 +1,1998 @@
+[
+ {
+  "id": "s3-bl-b01",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-bl-1",
+  "prompt": "What does a project Baseline capture?",
+  "options": [
+   "Name, dates and financial information",
+   "All custom field values",
+   "Every comment and update",
+   "Only the task assignments"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A Baseline is a snapshot of the project's name, dates and finances, without custom fields.",
+  "distractors": {
+   "1": "Custom field values are explicitly not included.",
+   "2": "Updates are not part of a Baseline snapshot.",
+   "3": "Assignments alone are not what a Baseline stores."
+  },
+  "quote": "A baseline takes a snapshot of the name, dates, and financial information of the project. The baseline does not include the values of custom fields on the project.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "s3-bl-b02",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-bl-1",
+  "prompt": "When can Workfront create a Baseline automatically?",
+  "options": [
+   "When a task is completed",
+   "When the project status becomes Current",
+   "When a Change Order is submitted",
+   "When the timeline is recalculated"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "An admin can set the project preference to create a Baseline when a project becomes Current.",
+  "distractors": {
+   "0": "Completing tasks does not create a Baseline.",
+   "2": "A Change Order is an issue type, not a Baseline trigger.",
+   "3": "Timeline recalculation does not create a Baseline."
+  },
+  "quote": "Enabling this setting automatically creates a baseline for a project every time a project's status changes to Current.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "s3-co-b01",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-co-1",
+  "prompt": "Which default issue type tracks work that must be updated or revised?",
+  "options": [
+   "Bug Report",
+   "Request",
+   "Change Order",
+   "Issue"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Change Order is the default issue type for things that need to be updated or revised.",
+  "distractors": {
+   "0": "Bug Report tracks reported bugs in the system.",
+   "1": "Request is the type used in a Request Queue.",
+   "3": "Issue is the general type for unplanned work or problems."
+  },
+  "quote": "Change Order Used to track issues that need to be updated or revised.",
+  "source": "customize-default-issue-types"
+ },
+ {
+  "id": "s3-co-b02",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-co-1",
+  "prompt": "What can an admin do with the Change Order issue type?",
+  "options": [
+   "Rename its label",
+   "Change its function",
+   "Add a fifth issue type",
+   "Delete its New status"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Admins can rename an issue type label, but not change its function or add types.",
+  "distractors": {
+   "1": "You can't change the function of an issue type.",
+   "2": "You can't create additional issue types.",
+   "3": "The New, In Progress and Closed statuses can't be deleted."
+  },
+  "quote": "You can modify the label for an issue type, but you can't change its function.",
+  "source": "customize-default-issue-types"
+ },
+ {
+  "id": "s3-conv-b01",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-conv-1",
+  "prompt": "An issue needs much more work. What can you convert it to?",
+  "options": [
+   "A Baseline or a Risk",
+   "A task or a project",
+   "A portfolio or a program",
+   "A document or a proof"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Issues can be converted to a task or a project.",
+  "distractors": {
+   "0": "Baselines and risks are not conversion targets.",
+   "2": "Portfolios and programs are containers, not conversion targets.",
+   "3": "Documents can't be created by converting an issue."
+  },
+  "quote": "If more work needs to be done to complete an issue after the issue is submitted, you can convert the issue to a project or to a task.",
+  "source": "convert-issues"
+ },
+ {
+  "id": "s3-conv-b02",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-conv-1",
+  "prompt": "What happens to approvals on an issue when you convert it?",
+  "options": [
+   "They move to the new project",
+   "They restart on the new task",
+   "Workfront removes them",
+   "They stay on the issue only"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Workfront removes approvals associated with an issue during conversion.",
+  "distractors": {
+   "0": "Approvals do not transfer to the project.",
+   "1": "Approvals are not restarted; they are removed.",
+   "3": "They are removed, not kept on the issue."
+  },
+  "quote": "Workfront removes any approvals that are associated with issues during conversion.",
+  "source": "convert-issues"
+ },
+ {
+  "id": "s3-bc-b01",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-bc-1",
+  "prompt": "Which Business Case section is enabled by default and always visible?",
+  "options": [
+   "Scorecard",
+   "Project Info",
+   "Custom Forms",
+   "Risks"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Project Info is always on; admins must enable the other sections.",
+  "distractors": {
+   "0": "Scorecard must be enabled and needs a scorecard created first.",
+   "2": "Custom Forms is not enabled by default.",
+   "3": "Risks must be enabled by an admin in Project Preferences."
+  },
+  "quote": "Your Adobe Workfront administrator or group administrator must enable all the sections in the Business Case before they are visible on the project, except for the Project Info section.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "s3-bc-b02",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-bc-1",
+  "prompt": "Which Business Case section is optional for a Portfolio Optimizer Score?",
+  "options": [
+   "Expenses",
+   "Resource Budgeting",
+   "Goals",
+   "Scorecard"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Goals is the only optional section; all others must be completed before scoring.",
+  "distractors": {
+   "0": "Expenses must be completed before scoring.",
+   "1": "Resource Budgeting must be completed before scoring.",
+   "3": "Scorecard must be completed before scoring."
+  },
+  "quote": "This section is the only optional section in the Business Case. All other sections of the Business Case must be completed before the project is scored in the Portfolio Optimizer.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "s3-po-b01",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-po-1",
+  "prompt": "What is the Portfolio Optimizer used for?",
+  "options": [
+   "Evaluating and comparing projects",
+   "Balancing daily user hours",
+   "Budgeting job role hours",
+   "Tracking scope change requests"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The Portfolio Optimizer compares projects in a portfolio using their Business Case values.",
+  "distractors": {
+   "1": "Daily hours are managed in the Workload Balancer.",
+   "2": "Role hours are budgeted in the Resource Planner.",
+   "3": "Scope change requests are tracked with Change Orders."
+  },
+  "quote": "The Portfolio Optimizer is the tool used for project evaluation and comparison.",
+  "source": "portfolio-optimizer-overview"
+ },
+ {
+  "id": "s3-po-b02",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-po-1",
+  "prompt": "In the Portfolio Optimizer, what score does the best project get?",
+  "options": [
+   "Always 10",
+   "Its Alignment percentage",
+   "Always 100",
+   "Its ROI value"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Scores are normalized so the best project always has a score of 100.",
+  "distractors": {
+   "0": "The top of the scale is 100, not 10.",
+   "1": "Alignment is only one of the scoring criteria.",
+   "3": "ROI is one criterion, not the final score."
+  },
+  "quote": "It gives every project in the optimizer a score and normalizes that score so there is always a project with a score of 100.",
+  "source": "portfolio-optimizer-score"
+ },
+ {
+  "id": "s3-align-b01",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-align-1",
+  "prompt": "Where does a project's Alignment Score come from?",
+  "options": [
+   "The Portfolio Optimizer weights",
+   "The completed Scorecard",
+   "The project Baseline",
+   "The Risk Probability"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Alignment Score is based on the points from the completed Scorecard.",
+  "distractors": {
+   "0": "Weights drive the Portfolio Optimizer Score, not Alignment.",
+   "2": "Baselines store snapshots, not alignment.",
+   "3": "Probability belongs to risks."
+  },
+  "quote": "The alignment score of a project is calculated based on the points obtained after completing the scorecard.",
+  "source": "portfolio-optimizer-score"
+ },
+ {
+  "id": "s3-align-b02",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-align-1",
+  "prompt": "How is the Alignment Score displayed?",
+  "options": [
+   "As a ranking icon with a number",
+   "As a percentage",
+   "As a currency amount",
+   "As Low, Medium or High"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Alignment Score is shown as a percentage.",
+  "distractors": {
+   "0": "The icon with a number is the Portfolio Optimizer Score.",
+   "2": "Currency is used for costs and Net Value.",
+   "3": "Alignment is not shown as a level."
+  },
+  "quote": "The alignment score is displayed as a percentage.",
+  "source": "portfolio-optimizer-score"
+ },
+ {
+  "id": "s3-risk-b01",
+  "section": 3,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-risk-1",
+  "prompt": "Which risk field is a quantitative measure?",
+  "options": [
+   "Description",
+   "Mitigation Plan",
+   "Probability",
+   "Risk Type"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Probability is entered as a percentage, so it measures the risk with a number.",
+  "distractors": {
+   "0": "Description is free text, so it is qualitative.",
+   "1": "Mitigation Plan describes the response in words.",
+   "3": "Risk Type is a category, not a measurement."
+  },
+  "quote": "Probability: Enter the probability of the risk occurring as a percentage value.",
+  "source": "create-edit-risks-on-projects"
+ },
+ {
+  "id": "s3-risk-b02",
+  "section": 3,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-risk-1",
+  "prompt": "Which project value does a risk's potential cost affect?",
+  "options": [
+   "Net Value",
+   "Actual Cost",
+   "Planned Hours",
+   "Alignment Score"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The cost of risks affects the project's Net Value.",
+  "distractors": {
+   "1": "Actual Risk Cost does not impact the project's Actual Cost.",
+   "2": "Risks do not change Planned Hours.",
+   "3": "Alignment comes from the Scorecard."
+  },
+  "quote": "You can associate a potential cost with the risks you are defining in case they occur. The cost of the risks affects the Net Value of the project.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "s3-pool-b01",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-pool-1",
+  "prompt": "What is a Resource Pool?",
+  "options": [
+   "A collection of users",
+   "A set of job roles with rates",
+   "A group of portfolios",
+   "A budget for a program"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A Resource Pool is a collection of users needed for a project.",
+  "distractors": {
+   "1": "Job roles and rates are set up separately.",
+   "2": "Portfolios are not grouped into Resource Pools.",
+   "3": "A Resource Pool holds users, not money."
+  },
+  "quote": "A Resource Pool is a collection of users that are needed at the same time for the completion of a project.",
+  "source": "work-with-resource-pools"
+ },
+ {
+  "id": "s3-pool-b02",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-pool-1",
+  "prompt": "What must be done before using Resource Planning?",
+  "options": [
+   "Populate Resource Pools and attach them",
+   "Create a Baseline for every project",
+   "Complete every Scorecard",
+   "Turn on Automated Workflows"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Filled Resource Pools attached to projects are a prerequisite for Resource Planning.",
+  "distractors": {
+   "1": "Baselines are not a resource prerequisite.",
+   "2": "Scorecards affect alignment, not resource planning.",
+   "3": "Automated Workflows are for proofs."
+  },
+  "quote": "Efficient resource management cannot happen without populating your Resource Pools with users and attaching them to projects. This is a prerequisite for using the Resource Planning functionality.",
+  "source": "work-with-resource-pools"
+ },
+ {
+  "id": "s3-rp-b01",
+  "section": 3,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-rp-1",
+  "prompt": "In which Resource Planner views can you budget resources?",
+  "options": [
+   "View by User and View by Role",
+   "View by Project and View by Role",
+   "Only View by User",
+   "Only View by Project"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Budgeting works only in View by Project or View by Role.",
+  "distractors": {
+   "0": "View by User does not allow budgeting.",
+   "2": "View by User shows availability, not budgets.",
+   "3": "View by Role also allows budgeting."
+  },
+  "quote": "You can budget your resources only if you apply the View by Project or View by Role views to the Resource Planner.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "s3-rp-b02",
+  "section": 3,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-rp-1",
+  "prompt": "Where do hours budgeted in the Resource Planner also show up?",
+  "options": [
+   "In the project Baseline",
+   "In the Business Case",
+   "In the Workload Balancer",
+   "In the issue Change Order"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Budgeted Hours and their cost are listed in each project's Business Case.",
+  "distractors": {
+   "0": "Baselines are snapshots, not budget targets.",
+   "2": "The Workload Balancer shows allocations, not budgets.",
+   "3": "Change Orders are issues, not budget records."
+  },
+  "quote": "After you budget your resources in the Resource Planner, the Budgeted Hours for your resources and any cost associated with them are listed in the Business Case of every project.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "s3-fte-b01",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-fte-1",
+  "prompt": "A user's role has 0% FTE Availability. What are their Available Hours for it?",
+  "options": [
+   "Zero",
+   "Their full schedule",
+   "Half their schedule",
+   "Equal to Planned Hours"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A 0% Percentage of FTE Availability makes Available Hours zero for that role.",
+  "distractors": {
+   "1": "The schedule is not used for a role at 0%.",
+   "2": "There is no default half split.",
+   "3": "Available Hours are not copied from Planned Hours."
+  },
+  "quote": "If a user is associated with a role with a 0% Percentage of FTE Availability, the Available Hours value is zero for that job role.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "s3-wb-b01",
+  "section": 3,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-wb-1",
+  "prompt": "In the Workload Balancer, how does an overallocated user look?",
+  "options": [
+   "Hours on a red background",
+   "Hours on a blue background",
+   "A key symbol on the name",
+   "Hours struck through"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Overallocated hours show with a red background.",
+  "distractors": {
+   "1": "Blue means under or exactly allocated.",
+   "2": "A key symbol marks private proof stages.",
+   "3": "Struck-through hours are for work completed early."
+  },
+  "quote": "When a user is overallocated, their allocated hours display with a red background in the user field.",
+  "source": "manage-user-allocations-workload-balancer"
+ },
+ {
+  "id": "s3-wb-b02",
+  "section": 3,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-wb-1",
+  "prompt": "Which tool lets you change a user's daily hours on a task?",
+  "options": [
+   "Resource Planner",
+   "Portfolio Optimizer",
+   "Workload Balancer",
+   "Business Case"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The Workload Balancer manages daily, weekly or monthly user allocations.",
+  "distractors": {
+   "0": "The Resource Planner budgets hours for projects and roles.",
+   "1": "The Portfolio Optimizer compares projects.",
+   "3": "The Business Case holds project-level budgets."
+  },
+  "quote": "As a Resource Manager, you can assign work to users and manage their daily, weekly, or monthly allocations from the Workload Balancer to ensure they are allocated an amount of hours that fits in their available schedules.",
+  "source": "manage-user-allocations-workload-balancer"
+ },
+ {
+  "id": "s3-recalc-b01",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-recalc-1",
+  "prompt": "When does new user time off change a project's dates?",
+  "options": [
+   "Right away",
+   "After the timeline is recalculated",
+   "Only after a new Baseline",
+   "Only when the project is Complete"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Outside changes only affect the project once the timeline is recalculated.",
+  "distractors": {
+   "0": "Outside changes do not apply immediately.",
+   "2": "A Baseline only takes a snapshot.",
+   "3": "Project status Complete is not the trigger."
+  },
+  "quote": "The project timeline is impacted when the timeline is recalculated. External influences do not take effect on your project until the recalculation occurs.",
+  "source": "recalculate-project-timeline"
+ },
+ {
+  "id": "s3-recalc-b02",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-recalc-1",
+  "prompt": "Who can manually recalculate one project's timeline?",
+  "options": [
+   "Users with View permissions",
+   "Users with Manage permissions",
+   "Only Workfront administrators",
+   "Only the Project Sponsor"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Users with Manage permissions to the project can recalculate it manually.",
+  "distractors": {
+   "0": "View permissions are not enough.",
+   "2": "Admins can, but so can users with Manage permissions.",
+   "3": "The sponsor role does not grant this by itself."
+  },
+  "quote": "Only users with Manage permissions to the project can manually recalculate the timeline.",
+  "source": "recalculate-project-timeline"
+ },
+ {
+  "id": "s3-scope-001",
+  "section": 3,
+  "objective": 1,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "Halfway through a website redesign, a steering committee asks the project owner to show how far the current plan has drifted from the plan that was approved at kickoff. They want to see changes in dates and finances so they can spot scope creep. What should the project owner use?",
+  "options": [
+   "A Change Order issue logged against the project",
+   "Baselines, compared in a Baseline report",
+   "A Recalculate Timeline run on the project",
+   "The Resource Planner in the View by Project view"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A Baseline is a snapshot of the project's name, dates and financial information at a point in time. Comparing it with the current plan shows scope creep and other trends.",
+  "distractors": {
+   "0": "A Change Order records one requested change. It does not keep a snapshot of the original plan to compare against.",
+   "2": "Recalculating updates the planned and projected dates. It does not keep the original values for comparison.",
+   "3": "The Resource Planner budgets hours by project and role. It does not compare the plan with an earlier snapshot."
+  },
+  "quote": "You can use baseline to compare those pieces of information from the current plan to the original plan or any other point in time, to identify problem tasks, scope creep, and other trends over time.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "s3-scope-002",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "A client asks for two extra landing pages on a project whose scope is already agreed. The project manager wants to log the request on the project as an issue so it can be tracked and approved. Which default issue type fits best?",
+  "options": [
+   "Bug Report",
+   "Request",
+   "Change Order",
+   "Issue"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Change Order is the default issue type for work that has to be updated or revised, such as a change to the agreed scope.",
+  "distractors": {
+   "0": "Bug Report is for bugs reported in a system, not for scope changes.",
+   "1": "Request is the issue type used with a Request Queue for incoming requests.",
+   "3": "Issue is the general type for unplanned work or problems. It does not mark the item as a scope change."
+  },
+  "quote": "Used to track issues that need to be updated or revised.",
+  "source": "customize-default-issue-types"
+ },
+ {
+  "id": "s3-po-001",
+  "section": 3,
+  "objective": 2,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "A PMO lead opens the Portfolio Optimizer and sees that one project has no Score. Its Business Case has Project Info, Expenses, Resource Budgeting, Scorecard and Custom Forms filled in. The Goals and Risks sections are empty. What must be done before the project can be scored?",
+  "options": [
+   "Add at least one goal in the Goals section",
+   "Complete both the Goals and the Risks sections",
+   "Set the project status to Current",
+   "Complete the Business Case Risks section"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A project is scored only when its Business Case is complete. Goals is the only optional section, so the empty Risks section is what blocks the Score.",
+  "distractors": {
+   "0": "Goals are optional for a Score, so adding a goal does not fix the problem.",
+   "1": "Only Risks is required here. Goals is the one optional section.",
+   "2": "The Score depends on a completed Business Case, not on the project being Current."
+  },
+  "quote": "Defining the goals is optional for the project to receive a Score in the Portfolio Optimizer. This section is the only optional section in the Business Case.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "s3-po-002",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 3,
+  "prompt": "A portfolio manager wants one number that shows how well the projects in a portfolio meet the scorecard criteria on average. Which value should they look at?",
+  "options": [
+   "The Portfolio Optimizer Score in the Score column",
+   "The Alignment Score in the portfolio header",
+   "The portfolio ROI in the portfolio header",
+   "The Net Value of the portfolio"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Each project's Alignment Score comes from its scorecard. The portfolio alignment score is built from those project scores, so it shows how well the portfolio meets the criteria on average.",
+  "distractors": {
+   "0": "The Portfolio Optimizer Score is a ranking for each project, normalized so the best project gets 100. It is not an average.",
+   "2": "ROI compares the total Benefit with the Budgeted Costs. It does not use the scorecard.",
+   "3": "Net Value is a sum of the projects' financial values, not a scorecard measure."
+  },
+  "quote": "The alignment score of a project is calculated based on the points obtained after completing the scorecard. This score is then used to determine the portfolio alignment score.",
+  "source": "portfolio-optimizer-score"
+ },
+ {
+  "id": "s3-rp-001",
+  "section": 3,
+  "objective": 4,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A portfolio manager has ranked projects in the Portfolio Optimizer. Before any tasks are assigned, the resource manager wants to reserve hours by job role for the three highest priority projects, so that those hours show in each project's Business Case. Which tool and view should they use?",
+  "options": [
+   "The Workload Balancer, adjusting daily allocations",
+   "The Resource Planner in the User view",
+   "The Resource Planner in the View by Project view",
+   "The Resource Budgeting area of the Portfolio header"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Budgeting is the main function of the Resource Planner and is only possible in the View by Project or View by Role view. Budgeted hours then appear in the Business Case of each project.",
+  "distractors": {
+   "0": "The Workload Balancer assigns work and changes allocations of users. It does not budget role hours for projects.",
+   "1": "Budgeted Hours are not visible in the User view, and you cannot budget there.",
+   "3": "Resource Budgeting is an area of a project's Business Case, not of the portfolio header."
+  },
+  "quote": "You can budget your resources only if you apply the View by Project or View by Role views to the Resource Planner.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "s3-pool-001",
+  "section": 3,
+  "objective": 5,
+  "type": "multi",
+  "difficulty": 2,
+  "prompt": "A resource manager is setting up Resource Pools so that projects can be fully staffed. The company has 900 users and runs about 200 projects at a time. Which two ways of structuring the pools does Adobe recommend? (Choose two.)",
+  "options": [
+   "One pool per team, such as a Marketing team pool",
+   "One pool with all users, attached to every project",
+   "One pool per task, so each task has its own staff",
+   "One pool for a high-demand role like Consultants",
+   "One pool per project, as pools cannot be shared"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explain": "Adobe recommends pools of users from the same team, or pools of users with similar roles that are in high demand, as well as pools by department or cost center.",
+  "distractors": {
+   "1": "Adobe does not recommend one pool with all users when there are many users or many projects.",
+   "2": "Resource Pools are associated with projects, templates and users, not with tasks.",
+   "4": "A Resource Pool can be shared across multiple projects, programs and portfolios."
+  },
+  "quote": "You can have all the users in the same Resource Pool fulfill similar roles, especially if the roles are in high demand and must be budgeted separately.",
+  "source": "work-with-resource-pools"
+ },
+ {
+  "id": "s3-rp-002",
+  "section": 3,
+  "objective": 5,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "A user has Designer as Primary Role and Copywriter as an Other Role. In the Resource Planner, the Copywriter role shows 0 Available Hours and a negative Net Value, although the user has free time in their schedule. What is the most likely cause?",
+  "options": [
+   "Users can only be budgeted for their Primary Role",
+   "The Copywriter role has a 0% Percentage of FTE Availability",
+   "The user is not in a Resource Pool attached to the projects",
+   "The Copywriter role has no Cost per Hour rate"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Available Hours for a job role are only shown when the user's Percentage of FTE Availability for that role is above 0%. At 0% the role has zero Available Hours and can show a negative Net Value.",
+  "distractors": {
+   "0": "Users can be budgeted for both Primary and Other (secondary) Roles.",
+   "2": "Missing pool membership affects which users appear for a project, not the Available Hours of one of the user's roles.",
+   "3": "A Cost per Hour rate affects Budgeted Labor Cost, not Available Hours."
+  },
+  "quote": "If a user is associated with a role with a 0% Percentage of FTE Availability, the Available Hours value is zero for that job role.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "s3-wb-001",
+  "section": 3,
+  "objective": 6,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "In the Workload Balancer, a designer shows red allocated hours on Friday. Friday is grey with an airplane icon because the designer entered time off before being assigned the task. The allocations were never edited by hand. Why does the designer show as overallocated?",
+  "options": [
+   "The User Time Off setting in Setup is disabled",
+   "The task has more than 1000 days of duration",
+   "The project timeline has not been recalculated yet",
+   "The resource manager edited the weekly allocation"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "When the User Time Off setting is disabled, hours stay on the time-off day and the user shows as overallocated. When it is enabled, the hours move to the next available day.",
+  "distractors": {
+   "1": "The 1000 day limit makes allocations show as zero after that point. It does not cause overallocation on one day.",
+   "2": "Recalculation is needed when time off was entered after the assignment. Here it was entered before.",
+   "3": "The scenario says the allocations were never edited by hand."
+  },
+  "quote": "If the setting is disabled, the allocated hours remain on the day marked for time off and the user displays as overallocated.",
+  "source": "manage-user-allocations-workload-balancer"
+ },
+ {
+  "id": "s3-wb-002",
+  "section": 3,
+  "objective": 6,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "The User Time Off setting is enabled. A developer is assigned to a task, then adds a week of time off in that period. Next morning the Workload Balancer still shows their hours on the time-off days, and they are overallocated. The project update type is Automatic and On Change. What should the project owner do first?",
+  "options": [
+   "Ask the Workfront administrator to enable User Time Off",
+   "Move the hours by hand in the Workload Balancer Week view",
+   "Remove and re-add the developer on the task",
+   "Run Recalculate Timeline on the project"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Time off is outside the project's scope, so it only affects the timeline when the timeline is recalculated. A manual recalculation moves the allocations.",
+  "distractors": {
+   "0": "The setting is already enabled in the scenario.",
+   "1": "Manual allocations are not redistributed after time off, so this creates extra upkeep instead of fixing the cause.",
+   "2": "Changing assignees resets allocations but is a workaround, not the intended way to apply the time off."
+  },
+  "quote": "Making changes to schedules, personnel time off, and other items outside the scope of a project do not impact the project timeline immediately.",
+  "source": "recalculate-project-timeline"
+ },
+ {
+  "id": "s3-risk-001",
+  "section": 3,
+  "objective": 3,
+  "type": "multi",
+  "difficulty": 2,
+  "prompt": "A PMO wants project risks to be measured in numbers, not only described, so the risks feed the project's Net Value. Which two risk fields support this quantitative approach? (Choose two.)",
+  "options": [
+   "Mitigation Plan",
+   "Potential Cost",
+   "Risk Type",
+   "Probability",
+   "Status"
+  ],
+  "answer": [
+   1,
+   3
+  ],
+  "explain": "Potential Cost is the estimated cost if the risk occurs and Probability is the chance as a percentage. Together they put a number on the risk, and risk cost affects Net Value.",
+  "distractors": {
+   "0": "Mitigation Plan is a text description of how to prevent the risk, which is qualitative.",
+   "2": "Risk Type is a category set up by the Workfront administrator, which is qualitative.",
+   "4": "Status (default Identified) tracks where the risk stands, not how large it is."
+  },
+  "quote": "Potential Cost: Enter the estimated cost if the risk should occur.",
+  "source": "create-edit-risks-on-projects"
+ },
+ {
+  "id": "s3-bl-b03",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-bl-2",
+  "prompt": "Which baseline becomes the default when baselines are created automatically?",
+  "options": [
+   "The most recent baseline",
+   "The first created baseline",
+   "The one with the latest Planned Completion",
+   "The one the sponsor approves"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The first baseline created automatically when the project becomes Current is the default one.",
+  "distractors": {
+   "0": "Later baselines do not become the default automatically.",
+   "2": "Dates do not decide the default baseline.",
+   "3": "There is no sponsor approval for baselines."
+  },
+  "quote": "Enabling this setting automatically creates a baseline for a project every time a project's status changes to Current. The first created baseline is the default one.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "s3-bl-b04",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-bl-3",
+  "prompt": "In one report, which baselines can you compare?",
+  "options": [
+   "Any two baselines you choose",
+   "Only the two newest baselines",
+   "A given baseline and the Default baseline",
+   "All baselines of the project at once"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A report can only show a given baseline together with the Default baseline.",
+  "distractors": {
+   "0": "You cannot view any two baselines in the same view.",
+   "1": "Age does not decide which baselines you can compare.",
+   "3": "Only a given baseline and the Default fit in one view."
+  },
+  "quote": "You can only view information from a given baseline and the Default baseline in the same report. You can modify which baseline you consider to be the Default baseline any time during the life of the project.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "s3-bl-b05",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-bl-3",
+  "prompt": "Can you change the Default baseline after it is set?",
+  "options": [
+   "No, it is fixed once created",
+   "Yes, at any time in the project",
+   "Only before the project is Current",
+   "Only a Workfront administrator can"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You can modify which baseline is the Default at any time during the project.",
+  "distractors": {
+   "0": "The Default baseline can be changed.",
+   "2": "There is no status limit on changing it.",
+   "3": "It is not restricted to administrators."
+  },
+  "quote": "You can only view information from a given baseline and the Default baseline in the same report. You can modify which baseline you consider to be the Default baseline any time during the life of the project.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "s3-bl-b06",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-bl-4",
+  "prompt": "Which report compares task values captured in a baseline?",
+  "options": [
+   "Baseline Task report",
+   "Task Variance report",
+   "Change Order report",
+   "Timeline report"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Baseline tasks are captured with each baseline and shown in a Baseline Task report.",
+  "distractors": {
+   "1": "There is no Task Variance report object.",
+   "2": "Change Order is an issue type, not a baseline report.",
+   "3": "Timeline is not a report object."
+  },
+  "quote": "You can view the information of the baseline tasks by building a Baseline Task report.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "s3-itype-b01",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-itype-1",
+  "prompt": "What can an administrator change on a default issue type?",
+  "options": [
+   "Its function",
+   "Its label",
+   "Add a new issue type",
+   "Delete its default statuses"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You can rename an issue type, but not change its function or add new types.",
+  "distractors": {
+   "0": "The function of an issue type cannot be changed.",
+   "2": "You cannot create additional issue types.",
+   "3": "New, In Progress and Closed cannot be deleted."
+  },
+  "quote": "You can modify the label for an issue type, but you can't change its function.",
+  "source": "customize-default-issue-types"
+ },
+ {
+  "id": "s3-itype-b02",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-itype-1",
+  "prompt": "How many default issue types does Workfront have?",
+  "options": [
+   "Three",
+   "Five",
+   "Four",
+   "Six"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The four default issue types are Bug Report, Change Order, Issue and Request.",
+  "distractors": {
+   "0": "There are four, not three.",
+   "1": "There are four, and you cannot add more.",
+   "3": "There are four, and you cannot add more."
+  },
+  "quote": "If you have Adobe Workfront administrator access, there are four default issue types that you can configure and rename:",
+  "source": "customize-default-issue-types"
+ },
+ {
+  "id": "s3-conv-b03",
+  "section": 3,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-conv-2",
+  "prompt": "After conversion, what becomes the issue's Resolving Object?",
+  "options": [
+   "The new task or project",
+   "The issue's Primary Contact",
+   "The Request Queue",
+   "The project's Default Baseline"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Workfront overwrites the Resolving Object with the task or project created from the issue.",
+  "distractors": {
+   "1": "A contact is a user, not a Resolving Object.",
+   "2": "The Request Queue is where the issue came from.",
+   "3": "Baselines are not linked to issue resolution."
+  },
+  "quote": "Workfront overwrites the Resolving Object of the issue when you convert it to a task or an project.",
+  "source": "convert-issues"
+ },
+ {
+  "id": "s3-bc-b03",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-bc-2",
+  "prompt": "Which Business Case area is optional for a Portfolio Optimizer Score?",
+  "options": [
+   "Risks",
+   "Scorecard",
+   "Expenses",
+   "Goals"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Goals is the only optional section; all others must be completed before scoring.",
+  "distractors": {
+   "0": "Risks must be completed for a Score.",
+   "1": "Scorecard must be completed for a Score.",
+   "2": "Expenses must be completed for a Score."
+  },
+  "quote": "Defining the goals is optional for the project to receive a Score in the Portfolio Optimizer. This section is the only optional section in the Business Case.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "s3-sc-b01",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-sc-1",
+  "prompt": "What does a Scorecard measure?",
+  "options": [
+   "How well a project fits portfolio criteria",
+   "How many hours a role needs",
+   "How far dates moved from the plan",
+   "How likely a risk is to happen"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A Scorecard measures how well a project aligns with the portfolio's established criteria.",
+  "distractors": {
+   "1": "Role hours are budgeted in the Resource Planner.",
+   "2": "Date drift is shown by a Baseline.",
+   "3": "Probability is a field on a risk."
+  },
+  "quote": "A scorecard measures how well a project aligns with the previously established criteria of a portfolio. A scorecard often reflects an organization's mission, values, and strategic goals.",
+  "source": "create-scorecard"
+ },
+ {
+  "id": "s3-sc-b02",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-sc-1",
+  "prompt": "Who creates Scorecards in Setup?",
+  "options": [
+   "The project owner",
+   "The Workfront administrator",
+   "The Project Sponsor",
+   "Any user with Plan license"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A Workfront administrator creates Scorecards, based on portfolio managers' recommendations.",
+  "distractors": {
+   "0": "Project owners apply Scorecards, they do not create them.",
+   "2": "The sponsor receives Business Case approval, not Setup.",
+   "3": "A Plan license alone does not give Setup access."
+  },
+  "quote": "As a Adobe Workfront administrator, you can create scorecards based on the recommendations from portfolio managers.",
+  "source": "create-scorecard"
+ },
+ {
+  "id": "s3-sc-b03",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-sc-2",
+  "prompt": "A 10-point question has an answer worth 50%. How many points?",
+  "options": [
+   "10 points",
+   "2 points",
+   "5 points",
+   "50 points"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The answer value is a percentage of the question's points, so 50% of 10 is 5.",
+  "distractors": {
+   "0": "That would need a 100% answer.",
+   "1": "The answer gives half of 10, not 2.",
+   "3": "Points cannot exceed the question's maximum."
+  },
+  "quote": "For example, if your question is valued at 10 points, and you want this answer to carry 5 of those points, choose 50% for your value.",
+  "source": "create-scorecard"
+ },
+ {
+  "id": "s3-align-b03",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-align-2",
+  "prompt": "How is the Portfolio Alignment Score calculated?",
+  "options": [
+   "Highest project Alignment Score",
+   "Sum of all Alignment Scores",
+   "Average of project Alignment Scores",
+   "Normalized so the best is 100"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The portfolio alignment score is the average of all projects' Alignment Scores.",
+  "distractors": {
+   "0": "It uses all projects, not only the best.",
+   "1": "The sum is divided by the number of projects.",
+   "3": "Normalizing to 100 is how the Portfolio Optimizer Score works."
+  },
+  "quote": "The alignment score of the portfolio is an average of the alignment scores of all the projects in the portfolio.",
+  "source": "apply-scorecard-to-project-to-generate-alignment-score"
+ },
+ {
+  "id": "s3-align-b04",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-align-2",
+  "prompt": "Where do you see the portfolio's average alignment?",
+  "options": [
+   "Aligned in the portfolio header",
+   "Score column of each project",
+   "Priority field on Project Details",
+   "Net Value in the Business Case"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The Aligned or Alignment Score in the portfolio header is the average of project alignment.",
+  "distractors": {
+   "1": "The Score column is the Portfolio Optimizer Score.",
+   "2": "Priority is a visual flag, not alignment.",
+   "3": "Net Value is a financial value."
+  },
+  "quote": "The alignment score of the portfolio is an average of the alignment scores of all the projects in the portfolio.",
+  "source": "apply-scorecard-to-project-to-generate-alignment-score"
+ },
+ {
+  "id": "s3-align-b05",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-align-3",
+  "prompt": "A project has no scorecard. How does it count in the portfolio?",
+  "options": [
+   "It is left out of the average",
+   "It counts as 0% alignment",
+   "It gets the portfolio average",
+   "It counts as 100% alignment"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A project without a scorecard counts as 0% and still counts in the number of projects.",
+  "distractors": {
+   "0": "It is still counted in the number of projects.",
+   "2": "Workfront does not fill in an average.",
+   "3": "No scorecard means no points."
+  },
+  "quote": "If a project does not have a scorecard associated with it, and therefore it does not have an alignment score, it is considered to have a 0% alignment in the portfolio.",
+  "source": "apply-scorecard-to-project-to-generate-alignment-score"
+ },
+ {
+  "id": "s3-po-b03",
+  "section": 3,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-po-0",
+  "prompt": "Which tool compares Business Case values of a portfolio's projects?",
+  "options": [
+   "Resource Planner",
+   "Workload Balancer",
+   "Portfolio Optimizer",
+   "Scenario Planner"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The Portfolio Optimizer is the tool for project evaluation and comparison.",
+  "distractors": {
+   "0": "The Resource Planner budgets resources.",
+   "1": "The Workload Balancer assigns work to users.",
+   "3": "The Scenario Planner models initiatives, not portfolio comparison."
+  },
+  "quote": "The Portfolio Optimizer is the tool used for project evaluation and comparison.",
+  "source": "portfolio-optimizer-overview"
+ },
+ {
+  "id": "s3-risk-b03",
+  "section": 3,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-risk-0",
+  "prompt": "On which objects can you create risks?",
+  "options": [
+   "Tasks and issues",
+   "Projects and templates",
+   "Portfolios and programs",
+   "Issues only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Risks can be created only on projects or templates.",
+  "distractors": {
+   "0": "Risks cannot be associated with tasks or issues.",
+   "2": "Portfolios and programs do not hold risks.",
+   "3": "Risks cannot be associated with issues."
+  },
+  "quote": "You can create risks only on projects or templates. You cannot associate risks with tasks or issues.",
+  "source": "create-edit-risks-on-projects"
+ },
+ {
+  "id": "s3-risk-b04",
+  "section": 3,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-risk-2",
+  "prompt": "What are Risk Types used for?",
+  "options": [
+   "Categorizing risks for reporting",
+   "Setting the risk Probability",
+   "Calculating Net Value",
+   "Routing risks to a queue"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Risk Types are labels that categorize risks for reporting.",
+  "distractors": {
+   "1": "Probability is entered on each risk.",
+   "2": "Net Value uses risk cost, not the type.",
+   "3": "Risks are not routed through Request Queues."
+  },
+  "quote": "Risk types are labels you can use for your risks to categorize them for reporting purposes.",
+  "source": "edit-create-risk-types"
+ },
+ {
+  "id": "s3-risk-b05",
+  "section": 3,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-risk-7",
+  "prompt": "What is the default Status of a new risk?",
+  "options": [
+   "New",
+   "Open",
+   "Identified",
+   "Planning"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "By default, the Status of a risk is Identified.",
+  "distractors": {
+   "0": "New is a default issue status, not a risk status.",
+   "1": "Open is not the default risk status.",
+   "3": "Planning is a project status."
+  },
+  "quote": "By default, the Status of a risk is Identified.",
+  "source": "create-edit-risks-on-projects"
+ },
+ {
+  "id": "s3-risk-b06",
+  "section": 3,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-risk-3",
+  "prompt": "How is Potential Risk Cost calculated?",
+  "options": [
+   "Sum of Potential Cost times Probability",
+   "Sum of Mitigation Costs",
+   "Potential Cost plus Actual Cost",
+   "Highest single Potential Cost"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Potential Risk Cost is the sum of each Potential Cost times its Probability.",
+  "distractors": {
+   "1": "Mitigation Cost is not part of this formula.",
+   "2": "Actual Cost is not used for Potential Risk Cost.",
+   "3": "All risks are summed, weighted by probability."
+  },
+  "quote": "The Potential Risk Cost of a project takes into account the Potential Costs of the project risks and their probability of occurring.",
+  "source": "potential-risk-cost"
+ },
+ {
+  "id": "s3-risk-b07",
+  "section": 3,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-risk-4",
+  "prompt": "Which project value does Potential Risk Cost affect?",
+  "options": [
+   "Planned Cost",
+   "Actual Cost",
+   "Budgeted Hours",
+   "Net Value"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Potential Risk Cost is not part of Planned Cost; it is used for Net Value.",
+  "distractors": {
+   "0": "It is not incorporated into the Planned Cost.",
+   "1": "Risk costs do not change the Actual Cost.",
+   "2": "Budgeted Hours come from the Resource Planner."
+  },
+  "quote": "The Potential Risk Cost is not incorporated into the Planned Cost of a project. It is instead used to determine its Net Value.",
+  "source": "potential-risk-cost"
+ },
+ {
+  "id": "s3-risk-b08",
+  "section": 3,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-risk-5",
+  "prompt": "Does Actual Risk Cost raise the project's Actual Cost?",
+  "options": [
+   "Yes, it is added directly",
+   "No, it does not affect it",
+   "Only for Current projects",
+   "Only if Probability is 100%"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Actual Risk Cost does not impact the Actual Cost of the project.",
+  "distractors": {
+   "0": "It is not added to Actual Cost.",
+   "2": "Project status does not change this rule.",
+   "3": "Probability does not change this rule."
+  },
+  "quote": "Risks can be associated with cost, but Actual Risk Cost does not impact the Actual Cost of the Project.",
+  "source": "create-edit-risks-on-projects"
+ },
+ {
+  "id": "s3-risk-b09",
+  "section": 3,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-risk-6",
+  "prompt": "Which projects feed the Risk to Net Value indicator?",
+  "options": [
+   "All projects in the portfolio",
+   "Only Current projects",
+   "Projects shown in the Portfolio Optimizer",
+   "Projects with a Change Order"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "It is calculated from the projects displayed in the Portfolio Optimizer, not all projects.",
+  "distractors": {
+   "0": "Hidden projects are not included.",
+   "1": "Status alone does not decide this.",
+   "3": "Change Orders have no role here."
+  },
+  "quote": "In the Portfolio Optimizer, the Risk to Net Value indicator measures the Potential Risk taking into account the Net Value provided by all projects displayed in the Portfolio Optimizer.",
+  "source": "calculate-risk-to-net-value-in-portfolio"
+ },
+ {
+  "id": "s3-prio-b01",
+  "section": 3,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-prio-1",
+  "prompt": "Which button saves a new project order in the Portfolio Optimizer?",
+  "options": [
+   "Set Priority",
+   "Optimize",
+   "Recalculate Timeline",
+   "Display Portfolio Priorities"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "After dragging projects into order you click Set Priority and then Save.",
+  "distractors": {
+   "1": "Optimize changes the scoring weights.",
+   "2": "Recalculate Timeline updates project dates.",
+   "3": "That setting is in the Resource Planner."
+  },
+  "quote": "Click Set Priority in the project optimization area when you finish re-arranging your projects.",
+  "source": "prioritize-projects-in-portfolio-optimizer"
+ },
+ {
+  "id": "s3-prio-b02",
+  "section": 3,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-prio-2",
+  "prompt": "Is the Project Details Priority field the portfolio priority?",
+  "options": [
+   "Yes, they are the same field",
+   "Yes, if the project is Current",
+   "No, it is unrelated",
+   "No, it is the Alignment Score"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The Priority field is a manual visual flag, unrelated to the Portfolio Optimizer priority.",
+  "distractors": {
+   "0": "They are separate values.",
+   "1": "Status does not link the two.",
+   "3": "Alignment comes from the Scorecard."
+  },
+  "quote": "The priority of projects in the Portfolio Optimizer is unrelated to the Priority field located on the Project Details tab of a project.",
+  "source": "prioritize-projects-in-portfolio-optimizer"
+ },
+ {
+  "id": "s3-budget-b01",
+  "section": 3,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-budget-1",
+  "prompt": "Which tool assigns real users after roles are budgeted?",
+  "options": [
+   "Portfolio Optimizer",
+   "Workload Balancer",
+   "Resource Planner",
+   "Business Case"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Budgeting estimates roles; scheduling users happens in the Workload Balancer.",
+  "distractors": {
+   "0": "The Portfolio Optimizer ranks projects.",
+   "2": "The Resource Planner budgets, it does not assign tasks.",
+   "3": "The Business Case holds the budget, not assignments."
+  },
+  "quote": "For actually scheduling or assigning users to the work on a project, see Manage user allocations in the Workload Balancer",
+  "source": "budget-resources-in-business-case"
+ },
+ {
+  "id": "s3-rpprio-b01",
+  "section": 3,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-rpprio-1",
+  "prompt": "Which order decides who gets resources first in the Resource Planner?",
+  "options": [
+   "Portfolio Priority",
+   "Priority field",
+   "Resource Planner priority",
+   "Planned Start Date only"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Projects receive resources in the order of their Resource Planner priority.",
+  "distractors": {
+   "0": "Portfolio Priority can be displayed but does not drive allocation.",
+   "1": "The Priority field is only a visual flag.",
+   "3": "Start date is only a default tie-breaker."
+  },
+  "quote": "In the Resource Planner, projects receive resources in the order of their Resource Planner priority, and not that of the Portfolio Priority.",
+  "source": "prioritize-projects-in-portfolio-optimizer"
+ },
+ {
+  "id": "s3-budget-b02",
+  "section": 3,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-budget-2",
+  "prompt": "What happens to Available Hours when you budget a user?",
+  "options": [
+   "They increase by the budget",
+   "They stay the same",
+   "They decrease by the budget",
+   "They reset to the schedule"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Budgeting reduces the resource's Available Hours, so later projects see less.",
+  "distractors": {
+   "0": "Budgeting uses up availability.",
+   "1": "Availability changes after budgeting.",
+   "3": "Availability is not reset by budgeting."
+  },
+  "quote": "When you budget time or cost for a resource, the Available Hours, FTE, or Cost for the resource decreases by the amount budgeted.",
+  "source": "overview-of-planner-hour-fte-cost-information-in-role-project-views"
+ },
+ {
+  "id": "s3-rpprio-b02",
+  "section": 3,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-rpprio-2",
+  "prompt": "Who sees your custom project order in the Resource Planner?",
+  "options": [
+   "Only you",
+   "Everyone in your group",
+   "All users of the portfolio",
+   "Workfront administrators"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The Resource Planner order is unique to you; others may see a different order.",
+  "distractors": {
+   "1": "Group members do not share your order.",
+   "2": "Portfolio users do not share your order.",
+   "3": "The order is personal, not shared with admins."
+  },
+  "quote": "The order of the projects in the Resource Planner is unique to you. Other users can view the same projects in the Resource Planner, but in a different order.",
+  "source": "prioritize-projects-resource-planner"
+ },
+ {
+  "id": "s3-rpprio-b03",
+  "section": 3,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-rpprio-3",
+  "prompt": "Which setting shows Portfolio Optimizer ranks in the Resource Planner?",
+  "options": [
+   "Set Priority",
+   "Show Role Assignments",
+   "User Time Off",
+   "Display Portfolio Priorities"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Enabling Display Portfolio Priorities shows the Portfolio Optimizer priority in the Resource Planner.",
+  "distractors": {
+   "0": "Set Priority saves the order in the Portfolio Optimizer.",
+   "1": "Show Role Assignments is a Workload Balancer setting.",
+   "2": "User Time Off affects allocations."
+  },
+  "quote": "You can see the priority of the project as it appears in the Portfolio Optimizer in the Resource Planner, by enabling the Display Portfolio Priorities setting in the Resource Planner.",
+  "source": "prioritize-projects-in-portfolio-optimizer"
+ },
+ {
+  "id": "s3-pool-b03",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-pool-2",
+  "prompt": "Which Resource Pool setup does Adobe not recommend?",
+  "options": [
+   "Pools by team",
+   "Pools by similar role",
+   "All users in one pool",
+   "Pools by cost center"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Adobe does not recommend one pool with all users when there are many users or projects.",
+  "distractors": {
+   "0": "Pools by team are recommended.",
+   "1": "Pools by similar role are recommended.",
+   "3": "Pools by department or cost center are recommended."
+  },
+  "quote": "We do not recommend adding all users in the system to one Resource Pools if you have a large number of users, or if you manage resources for a large number of projects at a time.",
+  "source": "work-with-resource-pools"
+ },
+ {
+  "id": "s3-pool-b04",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-pool-3",
+  "prompt": "A user joins a team after it was added to a pool. What happens?",
+  "options": [
+   "They join the pool automatically",
+   "They are not added automatically",
+   "They replace an inactive user",
+   "They need admin approval"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "New team members are not automatically added to the Resource Pool.",
+  "distractors": {
+   "0": "Adding a team copies only the current members.",
+   "2": "There is no replacement logic.",
+   "3": "No approval step exists; they are simply not added."
+  },
+  "quote": "If a user becomes a member of a group, team, company or is associated with a job role after the group, team, company or job role have been added to the Resource Pool, the new member is not automatically added to the Resource Pool.",
+  "source": "create-resource-pools"
+ },
+ {
+  "id": "s3-pool-b05",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-pool-4",
+  "prompt": "When does Adobe recommend associating pools and budgeting?",
+  "options": [
+   "After the project completes",
+   "Before the project starts",
+   "Only after tasks are assigned",
+   "When the timeline is recalculated"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Create pools in advance, associate them and budget before the project starts.",
+  "distractors": {
+   "0": "Budgeting after completion has no planning value.",
+   "2": "Budgeting comes before assignment.",
+   "3": "Timeline recalculation is unrelated."
+  },
+  "quote": "We recommend that you create your resource pools in advance, associate them with projects, and budget your resources before the project starts.",
+  "source": "associate-resource-pools-with-projects-and-templates"
+ },
+ {
+  "id": "s3-pool-b06",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-pool-4",
+  "prompt": "Where do you attach Resource Pools to a project?",
+  "options": [
+   "Project Settings when editing",
+   "Business Case Goals",
+   "Workload Balancer filters",
+   "Project Preferences in Setup"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "You add Resource Pools in the Resource Pools field under Project Settings.",
+  "distractors": {
+   "1": "Goals define project objectives.",
+   "2": "Filters only change what you see.",
+   "3": "Project Preferences are system settings, not per project."
+  },
+  "quote": "We recommend that you create your resource pools in advance, associate them with projects, and budget your resources before the project starts.",
+  "source": "associate-resource-pools-with-projects-and-templates"
+ },
+ {
+  "id": "s3-rpuser-b01",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-rpuser-1",
+  "prompt": "Which Resource Planner view shows user overallocation?",
+  "options": [
+   "View by Project",
+   "View by User",
+   "View by Role",
+   "View by Portfolio"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The User view compares Available and Planned Hours for each user.",
+  "distractors": {
+   "0": "The Project view is for budgeting.",
+   "2": "The Role view is for budgeting.",
+   "3": "There is no View by Portfolio."
+  },
+  "quote": "Select the User view to notice any user overallocations or underutilization between the Available and the Planned Hours for each user.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "s3-rpuser-b02",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-rpuser-1",
+  "prompt": "Which value is not visible in the Resource Planner User view?",
+  "options": [
+   "Planned Hours",
+   "Actual Hours",
+   "Budgeted Hours",
+   "Available Hours"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Budgeted Hours are not visible in the User view.",
+  "distractors": {
+   "0": "Planned Hours show in the User view.",
+   "1": "Actual Hours show only in the User view.",
+   "3": "Available Hours show in every view."
+  },
+  "quote": "Budgeted Hours are not visible in the User view.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "s3-wb-b03",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-wb-2",
+  "prompt": "Which tool estimates job role allocations at a high level?",
+  "options": [
+   "Workload Balancer",
+   "Resource Planner",
+   "Portfolio Optimizer",
+   "Utilization report"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Use the Resource Planner, not the Workload Balancer, for high-level role estimates.",
+  "distractors": {
+   "0": "The Workload Balancer assigns actual work.",
+   "2": "The Portfolio Optimizer ranks projects.",
+   "3": "Utilization reports measure, they do not budget."
+  },
+  "quote": "You must use the Resource Planner and not the Workload Balancer to estimate job role allocations for your projects, at a high level.",
+  "source": "overview-workload-balancer"
+ },
+ {
+  "id": "s3-wb-b04",
+  "section": 3,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-wb-3",
+  "prompt": "Where does a task assigned only to a job role show?",
+  "options": [
+   "Assigned Work",
+   "Unassigned Work",
+   "Time Off calendar",
+   "Business Case Summary"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Items assigned to a role or team but no user show in Unassigned Work.",
+  "distractors": {
+   "0": "Assigned Work lists items with a user assignee.",
+   "2": "Time off is not a work area.",
+   "3": "The Business Case does not list tasks."
+  },
+  "quote": "Unassigned Work: Displays items that are not assigned to users.",
+  "source": "assign-work-in-workload-balancer"
+ },
+ {
+  "id": "s3-ov-b01",
+  "section": 3,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-ov-1",
+  "prompt": "When is a user overallocated?",
+  "options": [
+   "Planned Hours exceed Available Hours",
+   "Budgeted Hours exceed Planned Hours",
+   "Actual Hours exceed Budgeted Hours",
+   "Available Hours exceed Planned Hours"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Overallocation happens when Planned Hours are higher than Available Hours.",
+  "distractors": {
+   "1": "That compares budget with plan, not capacity.",
+   "2": "Actuals versus budget is not overallocation.",
+   "3": "That is underutilization."
+  },
+  "quote": "An overallocation happens when the Planned Hours are higher than the Available Hours.",
+  "source": "resource-availability-allocation-resource-planner"
+ },
+ {
+  "id": "s3-alloc-b01",
+  "section": 3,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-alloc-1",
+  "prompt": "A 5-day task has 10 Planned Hours. What is the daily allocation?",
+  "options": [
+   "10 hours",
+   "5 hours",
+   "2 hours",
+   "1 hour"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Planned Hours are spread evenly over the Duration: 10 / 5 = 2 hours a day.",
+  "distractors": {
+   "0": "Hours are not all put on one day.",
+   "1": "That would be a 2-day task.",
+   "3": "That would be a 10-day task."
+  },
+  "quote": "For example, if a task has a Duration of 5 days and a total of 10 Planned Hours, the number of daily allocations for the task is 2 hours.",
+  "source": "manage-user-allocations-workload-balancer"
+ },
+ {
+  "id": "s3-rmpref-b01",
+  "section": 3,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-rmpref-1",
+  "prompt": "A user has no schedule. What sets their Available Hours?",
+  "options": [
+   "The project schedule",
+   "The Default Schedule",
+   "Their Work Time only",
+   "Their manager's schedule"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Users without a schedule are calculated using the Default Schedule.",
+  "distractors": {
+   "0": "Project schedules do not set user availability here.",
+   "2": "Work Time adjusts capacity but is not a schedule.",
+   "3": "A manager's schedule is never used."
+  },
+  "quote": "If the user is not associated with a schedule, the Available Hours for the user are calculated using the Default Schedule.",
+  "source": "calculate-hours-fte-for-users-roles-resource-planner"
+ },
+ {
+  "id": "s3-worktime-b01",
+  "section": 3,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-worktime-1",
+  "prompt": "Which Work Time value means full time on project work?",
+  "options": [
+   "0",
+   "100",
+   "1",
+   "0.5"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A Work Time of 1 means the user's entire FTE is free for project-related work.",
+  "distractors": {
+   "0": "0 would mean no project time.",
+   "1": "Work Time is not a 0-100 value.",
+   "3": "0.5 means only half the FTE."
+  },
+  "quote": "Set the Work Time value to 1 to indicate that the user is available for project-related work their entire full-time equivalent.",
+  "source": "assign-work-in-workload-balancer"
+ },
+ {
+  "id": "s3-to-b01",
+  "section": 3,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-to-1",
+  "prompt": "User Time Off is disabled. What happens to hours on time off days?",
+  "options": [
+   "They move to the next day",
+   "They are deleted",
+   "They stay and show overallocated",
+   "They go to a backup user"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "With the setting disabled, hours stay on the time off day and the user shows overallocated.",
+  "distractors": {
+   "0": "That happens only when the setting is enabled.",
+   "1": "Hours are not deleted.",
+   "3": "Workfront does not reassign work automatically."
+  },
+  "quote": "If the setting is disabled, the allocated hours remain on the day marked for time off and the user displays as overallocated.",
+  "source": "manage-user-allocations-workload-balancer"
+ },
+ {
+  "id": "s3-to-b02",
+  "section": 3,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-to-2",
+  "prompt": "Time off was added after assignment. How do you move the hours?",
+  "options": [
+   "Recalculate the project's timeline",
+   "Create a new Baseline",
+   "Reapply the Resource Pool",
+   "Set Priority again"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "You must recalculate the project's timeline to display the moved allocation.",
+  "distractors": {
+   "1": "A Baseline is only a snapshot.",
+   "2": "Resource Pools do not move allocations.",
+   "3": "Priority does not move hours."
+  },
+  "quote": "If the time off was marked after the user was assigned to a work item, you must recalculate the project's timeline to display the moved allocation.",
+  "source": "manage-user-allocations-workload-balancer"
+ },
+ {
+  "id": "s3-man-b01",
+  "section": 3,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L3-man-1",
+  "prompt": "Are manual allocations moved when time off is added later?",
+  "options": [
+   "Yes, to the next free day",
+   "No, they are not reallocated",
+   "Only if dates are fixed",
+   "Only for the primary assignee"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Manually made allocations are not reallocated after time off.",
+  "distractors": {
+   "0": "Only automatic allocations can move.",
+   "2": "Fixed dates do not trigger reallocation of manual edits.",
+   "3": "The primary assignee rule is about task shifting, not manual edits."
+  },
+  "quote": "If allocations are made manually, the planned hours are not reallocated after the time off.",
+  "source": "manage-user-allocations-workload-balancer"
+ }
+]

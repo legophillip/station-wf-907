@@ -322,5 +322,773 @@
   "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/customize-default-issue-types.md",
   "section": 3,
   "file": "docs/customize-default-issue-types.md"
+ },
+ {
+  "id": "manage-document-versions",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/documents/managing-documents/manage-document-versions.md",
+  "section": 4,
+  "file": "docs/manage-document-versions.md"
+ },
+ {
+  "id": "upload-new-document-version",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/documents/managing-documents/upload-new-document-version.md",
+  "section": 4,
+  "file": "docs/upload-new-document-version.md"
+ },
+ {
+  "id": "document-permissions",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/workfront-basics/grant-and-request-access-to-objects/document-permissions.md",
+  "section": 4,
+  "file": "docs/document-permissions.md"
+ },
+ {
+  "id": "share-a-document-folder",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/workfront-basics/grant-and-request-access-to-objects/share-a-document-folder.md",
+  "section": 4,
+  "file": "docs/share-a-document-folder.md"
+ },
+ {
+  "id": "configure-document-integrations",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/configure-integrations/configure-document-integrations.md",
+  "section": 4,
+  "file": "docs/configure-document-integrations.md"
+ },
+ {
+  "id": "check-out-documents",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/documents/managing-documents/check-out-documents.md",
+  "section": 4,
+  "file": "docs/check-out-documents.md"
+ },
+ {
+  "id": "document-approvals-and-proofing",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/documents/managing-documents/document-approvals-and-proofing.md",
+  "section": 4,
+  "file": "docs/document-approvals-and-proofing.md"
+ },
+ {
+  "id": "set-proof-defaults",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/creating-proofs-within-workfront/set-proof-defaults.md",
+  "section": 4,
+  "file": "docs/set-proof-defaults.md"
+ },
+ {
+  "id": "edit-proof-settings",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/managing-proofs-within-workfront/edit-proof-settings.md",
+  "section": 4,
+  "file": "docs/edit-proof-settings.md"
+ },
+ {
+  "id": "proof-roles",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/proofing-overview/proof-roles.md",
+  "section": 4,
+  "file": "docs/proof-roles.md"
+ },
+ {
+  "id": "setup-asset-essentials",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/setup-asset-essentials.md",
+  "section": 4,
+  "file": "docs/setup-asset-essentials.md"
+ },
+ {
+  "id": "link-to-aem",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/link-to-aem.md",
+  "section": 4,
+  "file": "docs/link-to-aem.md"
+ },
+ {
+  "id": "workfront-for-aem-asset-essentials",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/workfront-for-aem-asset-essentials.md",
+  "section": 4,
+  "file": "docs/workfront-for-aem-asset-essentials.md"
+ },
+ {
+  "id": "aem-asset-integrations",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/aem-asset-integrations.md",
+  "section": 4,
+  "file": "docs/aem-asset-integrations.md"
+ },
+ {
+  "id": "comment-on-proof",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/reviewing-proofs-within-workfront/comment-on-a-proof/comment-on-proof.md",
+  "section": 4,
+  "file": "docs/comment-on-proof.md"
+ },
+ {
+  "id": "resolve-proof-comments",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/reviewing-proofs-within-workfront/comment-on-a-proof/resolve-proof-comments.md",
+  "section": 4,
+  "file": "docs/resolve-proof-comments.md"
+ },
+ {
+  "id": "compare-proofs",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/reviewing-proofs-within-workfront/review-a-proof/compare-proofs.md",
+  "section": 4,
+  "file": "docs/compare-proofs.md"
+ },
+ {
+  "id": "make-decision-on-proof",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/reviewing-proofs-within-workfront/make-a-decision-on-a-proof/make-decision-on-proof.md",
+  "section": 4,
+  "file": "docs/make-decision-on-proof.md"
+ },
+ {
+  "id": "create-new-proof-version",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/managing-proofs-within-workfront/create-new-proof-version.md",
+  "section": 4,
+  "file": "docs/create-new-proof-version.md"
+ },
+ {
+  "id": "create-queue-topics",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/requests/create-and-manage-request-queues/create-queue-topics.md",
+  "section": 2,
+  "file": "docs/create-queue-topics.md"
+ },
+ {
+  "id": "create-routing-rules",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/requests/create-and-manage-request-queues/create-routing-rules.md",
+  "section": 2,
+  "file": "docs/create-routing-rules.md"
+ },
+ {
+  "id": "create-topic-groups",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/requests/create-and-manage-request-queues/create-topic-groups.md",
+  "section": 2,
+  "file": "docs/create-topic-groups.md"
+ },
+ {
+  "id": "create-project-intake-form",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/requests/create-and-manage-request-queues/create-project-intake-form.md",
+  "section": 2,
+  "file": "docs/create-project-intake-form.md"
+ },
+ {
+  "id": "attach-template-to-project-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/create-and-manage-templates/attach-template-to-project-overview.md",
+  "section": 2,
+  "file": "docs/attach-template-to-project-overview.md"
+ },
+ {
+  "id": "calculated-data-expressions",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md",
+  "section": 2,
+  "file": "docs/calculated-data-expressions.md"
+ },
+ {
+  "id": "project-template-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/create-and-manage-templates/project-template-overview.md",
+  "section": 2,
+  "file": "docs/project-template-overview.md"
+ },
+ {
+  "id": "create-template",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/create-and-manage-templates/create-template.md",
+  "section": 2,
+  "file": "docs/create-template.md"
+ },
+ {
+  "id": "edit-templates",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/create-and-manage-templates/edit-templates.md",
+  "section": 2,
+  "file": "docs/edit-templates.md"
+ },
+ {
+  "id": "edit-template-task",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/create-and-manage-templates/edit-template-task.md",
+  "section": 2,
+  "file": "docs/edit-template-task.md"
+ },
+ {
+  "id": "display-skip-logic-form-designer",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md",
+  "section": 2,
+  "file": "docs/display-skip-logic-form-designer.md"
+ },
+ {
+  "id": "share-access-to-a-custom-form",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/share-access-to-a-custom-form.md",
+  "section": 2,
+  "file": "docs/share-access-to-a-custom-form.md"
+ },
+ {
+  "id": "custom-forms-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/custom-forms-overview.md",
+  "section": 2,
+  "file": "docs/custom-forms-overview.md"
+ },
+ {
+  "id": "add-or-remove-objects-from-a-form",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/manage-a-form/add-or-remove-objects-from-a-form.md",
+  "section": 2,
+  "file": "docs/add-or-remove-objects-from-a-form.md"
+ },
+ {
+  "id": "restrict-access-to-financial-data",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/restrict-access-to-financial-data.md",
+  "section": 2,
+  "file": "docs/restrict-access-to-financial-data.md"
+ },
+ {
+  "id": "how-groups-inherit-statuses",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/manage-group-statuses/how-groups-inherit-statuses.md",
+  "section": 1,
+  "file": "docs/how-groups-inherit-statuses.md"
+ },
+ {
+  "id": "lock-or-unlock-a-custom-group-status",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/manage-group-statuses/lock-or-unlock-a-custom-group-status.md",
+  "section": 1,
+  "file": "docs/lock-or-unlock-a-custom-group-status.md"
+ },
+ {
+  "id": "statuses-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/statuses-overview.md",
+  "section": 1,
+  "file": "docs/statuses-overview.md"
+ },
+ {
+  "id": "lock-or-unlock-a-custom-system-level-status",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/lock-or-unlock-a-custom-system-level-status.md",
+  "section": 1,
+  "file": "docs/lock-or-unlock-a-custom-system-level-status.md"
+ },
+ {
+  "id": "use-custom-statuses-as-default-statuses-group",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/manage-group-statuses/use-custom-statuses-as-default-statuses-group.md",
+  "section": 1,
+  "file": "docs/use-custom-statuses-as-default-statuses-group.md"
+ },
+ {
+  "id": "understanding-differences-and-similarities-between-groups-and-teams",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/people-teams-and-groups/work-with-groups-and-teams/understanding-differences-and-similarities-between-groups-and-teams.md",
+  "section": 1,
+  "file": "docs/understanding-differences-and-similarities-between-groups-and-teams.md"
+ },
+ {
+  "id": "groups",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/groups-overview/groups.md",
+  "section": 1,
+  "file": "docs/groups.md"
+ },
+ {
+  "id": "home-groups",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/groups-overview/home-groups.md",
+  "section": 1,
+  "file": "docs/home-groups.md"
+ },
+ {
+  "id": "subgroups",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/groups-overview/subgroups.md",
+  "section": 1,
+  "file": "docs/subgroups.md"
+ },
+ {
+  "id": "group-actions-allowed-different-types-admins",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/group-roles/group-actions-allowed-different-types-admins.md",
+  "section": 1,
+  "file": "docs/group-actions-allowed-different-types-admins.md"
+ },
+ {
+  "id": "assign-user-as-group-administrator",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/group-roles/assign-user-as-group-administrator.md",
+  "section": 1,
+  "file": "docs/assign-user-as-group-administrator.md"
+ },
+ {
+  "id": "group-admin-access-level",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/tips-tricks-and-troubleshooting/group-admin-access-level.md",
+  "section": 1,
+  "file": "docs/group-admin-access-level.md"
+ },
+ {
+  "id": "create-scorecard",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/create-scorecard.md",
+  "section": 3,
+  "file": "docs/create-scorecard.md"
+ },
+ {
+  "id": "apply-scorecard-to-project-to-generate-alignment-score",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/define-a-business-case/apply-scorecard-to-project-to-generate-alignment-score.md",
+  "section": 3,
+  "file": "docs/apply-scorecard-to-project-to-generate-alignment-score.md"
+ },
+ {
+  "id": "edit-create-risk-types",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/edit-create-risk-types.md",
+  "section": 3,
+  "file": "docs/edit-create-risk-types.md"
+ },
+ {
+  "id": "potential-risk-cost",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/project-finances/potential-risk-cost.md",
+  "section": 3,
+  "file": "docs/potential-risk-cost.md"
+ },
+ {
+  "id": "calculate-risk-to-net-value-in-portfolio",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/portfolios/portfolio-optimizer/calculate-risk-to-net-value-in-portfolio.md",
+  "section": 3,
+  "file": "docs/calculate-risk-to-net-value-in-portfolio.md"
+ },
+ {
+  "id": "prioritize-projects-in-portfolio-optimizer",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/portfolios/portfolio-optimizer/prioritize-projects-in-portfolio-optimizer.md",
+  "section": 3,
+  "file": "docs/prioritize-projects-in-portfolio-optimizer.md"
+ },
+ {
+  "id": "prioritize-projects-resource-planner",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/resource-planning/prioritize-projects-resource-planner.md",
+  "section": 3,
+  "file": "docs/prioritize-projects-resource-planner.md"
+ },
+ {
+  "id": "optimize-projects-in-portfolio-optimizer",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/portfolios/portfolio-optimizer/optimize-projects-in-portfolio-optimizer.md",
+  "section": 3,
+  "file": "docs/optimize-projects-in-portfolio-optimizer.md"
+ },
+ {
+  "id": "budget-resources-in-business-case",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/define-a-business-case/budget-resources-in-business-case.md",
+  "section": 3,
+  "file": "docs/budget-resources-in-business-case.md"
+ },
+ {
+  "id": "view-hours-fte-user-view-resource-planner",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/resource-planning/view-hours-fte-user-view-resource-planner.md",
+  "section": 3,
+  "file": "docs/view-hours-fte-user-view-resource-planner.md"
+ },
+ {
+  "id": "resource-availability-allocation-resource-planner",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/resource-planning/resource-availability-allocation-resource-planner.md",
+  "section": 3,
+  "file": "docs/resource-availability-allocation-resource-planner.md"
+ },
+ {
+  "id": "calculate-hours-fte-for-users-roles-resource-planner",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/resource-planning/calculate-hours-fte-for-users-roles-resource-planner.md",
+  "section": 3,
+  "file": "docs/calculate-hours-fte-for-users-roles-resource-planner.md"
+ },
+ {
+  "id": "create-resource-pools",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/resource-planning/resource-pools/create-resource-pools.md",
+  "section": 3,
+  "file": "docs/create-resource-pools.md"
+ },
+ {
+  "id": "associate-resource-pools-with-projects-and-templates",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/resource-planning/resource-pools/associate-resource-pools-with-projects-and-templates.md",
+  "section": 3,
+  "file": "docs/associate-resource-pools-with-projects-and-templates.md"
+ },
+ {
+  "id": "assign-work-in-workload-balancer",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/workload-balancer/assign-work-in-workload-balancer.md",
+  "section": 3,
+  "file": "docs/assign-work-in-workload-balancer.md"
+ },
+ {
+  "id": "overview-workload-balancer",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/workload-balancer/overview-workload-balancer.md",
+  "section": 3,
+  "file": "docs/overview-workload-balancer.md"
+ },
+ {
+  "id": "navigate-the-workload-balancer",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/workload-balancer/navigate-the-workload-balancer.md",
+  "section": 3,
+  "file": "docs/navigate-the-workload-balancer.md"
+ },
+ {
+  "id": "project-finances-included-in-project-baselines",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/project-finances/project-finances-included-in-project-baselines.md",
+  "section": 3,
+  "file": "docs/project-finances-included-in-project-baselines.md"
+ },
+ {
+  "id": "manage-projects-in-portfolio-optimizer",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/portfolios/portfolio-optimizer/manage-projects-in-portfolio-optimizer.md",
+  "section": 3,
+  "file": "docs/manage-projects-in-portfolio-optimizer.md"
+ },
+ {
+  "id": "approve-business-case",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/projects/define-a-business-case/approve-business-case.md",
+  "section": 3,
+  "file": "docs/approve-business-case.md"
+ },
+ {
+  "id": "overview-of-planner-hour-fte-cost-information-in-role-project-views",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/resource-mgmt/resource-planning/overview-of-planner-hour-fte-cost-information-in-role-project-views.md",
+  "section": 3,
+  "file": "docs/overview-of-planner-hour-fte-cost-information-in-role-project-views.md"
+ },
+ {
+  "id": "grant-access-documents",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-documents.md",
+  "section": 4,
+  "file": "docs/grant-access-documents.md"
+ },
+ {
+  "id": "disable-document-integrations",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/configure-integrations/disable-document-integrations.md",
+  "section": 4,
+  "file": "docs/disable-document-integrations.md"
+ },
+ {
+  "id": "configure-workfront-aem",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/configure-integrations/configure-workfront-aem.md",
+  "section": 4,
+  "file": "docs/configure-workfront-aem.md"
+ },
+ {
+  "id": "create-linked-folder",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/create-linked-folder.md",
+  "section": 4,
+  "file": "docs/create-linked-folder.md"
+ },
+ {
+  "id": "send-to-aem",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/send-to-aem.md",
+  "section": 4,
+  "file": "docs/send-to-aem.md"
+ },
+ {
+  "id": "portfolio-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/portfolios/portfolios-overview/portfolio-overview.md",
+  "section": 6,
+  "file": "docs/portfolio-overview.md"
+ },
+ {
+  "id": "programs-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/manage-work/portfolios/create-and-manage-programs/programs-overview.md",
+  "section": 6,
+  "file": "docs/programs-overview.md"
+ },
+ {
+  "id": "wf-testing-environments",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-testing-environments.md",
+  "section": 6,
+  "file": "docs/wf-testing-environments.md"
+ },
+ {
+  "id": "environment-promotion-in-wf",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md",
+  "section": 6,
+  "file": "docs/environment-promotion-in-wf.md"
+ },
+ {
+  "id": "create-and-manage-layout-templates",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md",
+  "section": 6,
+  "file": "docs/create-and-manage-layout-templates.md"
+ },
+ {
+  "id": "groups-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/groups-overview/groups-overview.md",
+  "section": 6,
+  "file": "docs/groups-overview.md"
+ },
+ {
+  "id": "business-leader-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/group-roles/business-leader-overview.md",
+  "section": 6,
+  "file": "docs/business-leader-overview.md"
+ },
+ {
+  "id": "lock-or-unlock-a-group-preference",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/manage-groups/create-and-manage-groups/lock-or-unlock-a-group-preference.md",
+  "section": 6,
+  "file": "docs/lock-or-unlock-a-group-preference.md"
+ },
+ {
+  "id": "teams-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/people-teams-and-groups/create-and-manage-teams/teams-overview.md",
+  "section": 6,
+  "file": "docs/teams-overview.md"
+ },
+ {
+  "id": "boards-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/boards-overview.md",
+  "section": 6,
+  "file": "docs/boards-overview.md"
+ },
+ {
+  "id": "manage-board-columns",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/get-started-with-boards/manage-board-columns.md",
+  "section": 6,
+  "file": "docs/manage-board-columns.md"
+ },
+ {
+  "id": "customize-fields-on-card",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/get-started-with-boards/customize-fields-on-card.md",
+  "section": 6,
+  "file": "docs/customize-fields-on-card.md"
+ },
+ {
+  "id": "manage-subtasks-on-boards",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/get-started-with-boards/manage-subtasks-on-boards.md",
+  "section": 6,
+  "file": "docs/manage-subtasks-on-boards.md"
+ },
+ {
+  "id": "manage-checklist-items",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/get-started-with-boards/manage-checklist-items.md",
+  "section": 6,
+  "file": "docs/manage-checklist-items.md"
+ },
+ {
+  "id": "connected-cards",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/get-started-with-boards/connected-cards.md",
+  "section": 6,
+  "file": "docs/connected-cards.md"
+ },
+ {
+  "id": "get-started-with-wf-administration",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/get-started-wf-administration/get-started-with-wf-administration.md",
+  "section": 6,
+  "file": "docs/get-started-with-wf-administration.md"
+ },
+ {
+  "id": "configure-aacs-integration",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/configure-integrations/configure-aacs-integration.md",
+  "section": 4,
+  "file": "docs/configure-aacs-integration.md"
+ },
+ {
+  "id": "comment-on-proof-1",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/reviewing-proofs-within-workfront/comment-on-a-proof/comment-on-proof-1.md",
+  "section": 4,
+  "file": "docs/comment-on-proof-1.md"
+ },
+ {
+  "id": "make-decisions-on-proof",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/reviewing-proofs-within-workfront/make-a-decision-on-a-proof/make-decisions-on-proof.md",
+  "section": 4,
+  "file": "docs/make-decisions-on-proof.md"
+ },
+ {
+  "id": "change-pw-auto-provisioned-user",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/change-pw-auto-provisioned-user.md",
+  "section": 1,
+  "file": "docs/change-pw-auto-provisioned-user.md"
+ },
+ {
+  "id": "organize-a-form",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/organize-a-form.md",
+  "section": 2,
+  "file": "docs/organize-a-form.md"
+ },
+ {
+  "id": "proofing-basics",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/proofing-overview/proofing-basics.md",
+  "section": 4,
+  "file": "docs/proofing-basics.md"
+ },
+ {
+  "id": "request-document-approvals",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/manage-approvals/request-document-approvals.md",
+  "section": 4,
+  "file": "docs/request-document-approvals.md"
+ },
+ {
+  "id": "stages",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/proofing-overview/stages.md",
+  "section": 4,
+  "file": "docs/stages.md"
+ },
+ {
+  "id": "supported-proofing-file-types",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/proofing-overview/supported-proofing-file-types.md",
+  "section": 4,
+  "file": "docs/supported-proofing-file-types.md"
+ },
+ {
+  "id": "proof-security-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/review-and-approve-work/proofing/proofing-overview/proof-security-overview.md",
+  "section": 4,
+  "file": "docs/proof-security-overview.md"
+ },
+ {
+  "id": "wf-preview-sandbox-environment",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md",
+  "section": 6,
+  "file": "docs/wf-preview-sandbox-environment.md"
+ },
+ {
+  "id": "wf-custom-refresh-sandbox-environment",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-custom-refresh-sandbox-environment.md",
+  "section": 6,
+  "file": "docs/wf-custom-refresh-sandbox-environment.md"
+ },
+ {
+  "id": "admin-console",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md",
+  "section": 1,
+  "file": "docs/admin-console.md"
+ },
+ {
+  "id": "work-on-it-button-to-start-button",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/people-teams-and-groups/create-and-manage-teams/work-on-it-button-to-start-button.md",
+  "section": 1,
+  "file": "docs/work-on-it-button-to-start-button.md"
+ },
+ {
+  "id": "reference-collections-report",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/text-mode/reference-collections-report.md",
+  "section": 5,
+  "file": "docs/reference-collections-report.md"
+ },
+ {
+  "id": "text-mode-syntax-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/text-mode/text-mode-syntax-overview.md",
+  "section": 5,
+  "file": "docs/text-mode-syntax-overview.md"
+ },
+ {
+  "id": "filters-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/reporting-elements/filters-overview.md",
+  "section": 5,
+  "file": "docs/filters-overview.md"
+ },
+ {
+  "id": "groupings-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/reporting-elements/groupings-overview.md",
+  "section": 5,
+  "file": "docs/groupings-overview.md"
+ },
+ {
+  "id": "view-user-login-info",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/view-user-login-info.md",
+  "section": 5,
+  "file": "docs/view-user-login-info.md"
+ },
+ {
+  "id": "view-report-usage",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/report-usage/view-report-usage.md",
+  "section": 5,
+  "file": "docs/view-report-usage.md"
+ },
+ {
+  "id": "create-report-reporting-activities",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/report-usage/create-report-reporting-activities.md",
+  "section": 5,
+  "file": "docs/create-report-reporting-activities.md"
+ },
+ {
+  "id": "audit-logs",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/audit-logs.md",
+  "section": 5,
+  "file": "docs/audit-logs.md"
+ },
+ {
+  "id": "set-up-report-deliveries",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md",
+  "section": 5,
+  "file": "docs/set-up-report-deliveries.md"
+ },
+ {
+  "id": "run-deliver-report-access-rights-another-user",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md",
+  "section": 5,
+  "file": "docs/run-deliver-report-access-rights-another-user.md"
+ },
+ {
+  "id": "view-display-image-in-view",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/custom-view-filter-grouping-samples/view-display-image-in-view.md",
+  "section": 5,
+  "file": "docs/view-display-image-in-view.md"
+ },
+ {
+  "id": "grouping-by-multi-select-custom-field",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/custom-view-filter-grouping-samples/grouping-by-multi-select-custom-field.md",
+  "section": 5,
+  "file": "docs/grouping-by-multi-select-custom-field.md"
+ },
+ {
+  "id": "chart-report-by-multi-select-custom-field",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/reports-and-dashboards/reports/custom-view-filter-grouping-samples/chart-report-by-multi-select-custom-field.md",
+  "section": 5,
+  "file": "docs/chart-report-by-multi-select-custom-field.md"
+ },
+ {
+  "id": "rich-text-field-storage-in-the-api",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/rich-text-field-storage-in-the-api.md",
+  "section": 5,
+  "file": "docs/rich-text-field-storage-in-the-api.md"
+ },
+ {
+  "id": "grant-users-admin-access-certain-areas",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-users-admin-access-certain-areas.md",
+  "section": 6,
+  "file": "docs/grant-users-admin-access-certain-areas.md"
+ },
+ {
+  "id": "create-edit-board",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/get-started-with-boards/create-edit-board.md",
+  "section": 1,
+  "file": "docs/create-edit-board.md"
+ },
+ {
+  "id": "add-card-to-board",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/get-started-with-boards/add-card-to-board.md",
+  "section": 1,
+  "file": "docs/add-card-to-board.md"
+ },
+ {
+  "id": "add-intake-column-to-board",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/use-boards-agile-planning-tools/add-intake-column-to-board.md",
+  "section": 1,
+  "file": "docs/add-intake-column-to-board.md"
+ },
+ {
+  "id": "manage-wip-limit-on-board",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/use-boards-agile-planning-tools/manage-wip-limit-on-board.md",
+  "section": 1,
+  "file": "docs/manage-wip-limit-on-board.md"
+ },
+ {
+  "id": "add-members-to-board",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/get-started-with-boards/add-members-to-board.md",
+  "section": 1,
+  "file": "docs/add-members-to-board.md"
+ },
+ {
+  "id": "group-cards-on-board",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/use-boards-agile-planning-tools/group-cards-on-board.md",
+  "section": 1,
+  "file": "docs/group-cards-on-board.md"
+ },
+ {
+  "id": "review-iteration-metrics",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/use-boards-agile-planning-tools/review-iteration-metrics.md",
+  "section": 6,
+  "file": "docs/review-iteration-metrics.md"
+ },
+ {
+  "id": "30-day-launchpad",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/planning/best-practices.md/30-day-launchpad.md",
+  "section": 7,
+  "file": "docs/30-day-launchpad.md"
+ },
+ {
+  "id": "playbook-how-to-scale",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/planning/best-practices.md/playbook-how-to-scale.md",
+  "section": 7,
+  "file": "docs/playbook-how-to-scale.md"
+ },
+ {
+  "id": "create-or-edit-a-status",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-or-edit-a-status.md",
+  "section": 7,
+  "file": "docs/create-or-edit-a-status.md"
+ },
+ {
+  "id": "agile-planning-tools-overview",
+  "url": "https://github.com/AdobeDocs/workfront.en/blob/main/help/quicksilver/agile/use-boards-agile-planning-tools/agile-planning-tools-overview.md",
+  "section": 1,
+  "file": "docs/agile-planning-tools-overview.md"
  }
 ]

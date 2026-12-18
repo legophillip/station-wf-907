@@ -1,0 +1,506 @@
+[
+ {
+  "id": "L2-rq-1",
+  "section": 2,
+  "objective": 1,
+  "term": "Request Queue",
+  "plain": "A Request Queue is a normal project that you publish so users can submit requests to it, and each request becomes an issue on that project. The queue only shows in the Requests area while the project status is Current, or a custom status that equates with Current. A best practice is a status like Request Queue or Operational so queue projects are easy to tell apart in reports.",
+  "fact": "When you set up a project as a Request Queue, the project status must be Current in order to display in the Requests area of Workfront.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "L2-rq-2",
+  "section": 2,
+  "objective": 1,
+  "term": "Queue Details",
+  "plain": "Any project or template becomes a request queue in its Queue Details area, where you select Publish as Help Request Queue. Here you also set who can add requests, the request types, the default duration, the default approval, the default route and the issue custom forms. If you set this on a template, every project created from it becomes a request queue too.",
+  "fact": "To set up a project or a template as a request queue, you must edit the Queue Details area of the project or the template.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "L2-rq-3",
+  "section": 2,
+  "objective": 1,
+  "term": "Who can add requests to this queue?",
+  "plain": "This Queue Details setting controls who sees the queue in their Requests area: anyone, people with view access to the project, people in the project's company, or people in the project's group. Adobe's best practice is to avoid sharing queues with everyone. Show users only the queues that are relevant to their work.",
+  "fact": "Avoid sharing request queues with \"everyone.\" Set up the queue details settings so users only see the queues relevant to their needs.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "L2-tg-1",
+  "section": 2,
+  "objective": 1,
+  "term": "Topic Groups",
+  "plain": "Topic Groups are the first layer of menus in a request queue and classify requests by common features, for example On-site and Remote. You can nest them up to 10 tiers deep, and a topic group can hold any number of queue topics. Topic groups cannot be moved to another project, and the best practice is to use them once a queue has more than 10 queue topics.",
+  "fact": "You can create up to 10 tiers of Topic Groups within a Request Queue.",
+  "source": "create-topic-groups"
+ },
+ {
+  "id": "L2-qt-1",
+  "section": 2,
+  "objective": 1,
+  "term": "Queue Topics and Topic Groups",
+  "plain": "Topic Groups and Queue Topics are drop-down menus inside one request queue that sort requests by type. Each Queue Topic can have its own custom forms, approval process, default duration and routing rule. Adobe's best practice is to split one queue this way instead of building many separate queues, so users find the right place faster.",
+  "fact": "Control the total number of request queues available to users by breaking down a request queue using topic groups and queue topics, rather than creating multiple queues.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "L2-qt-2",
+  "section": 2,
+  "objective": 1,
+  "term": "Request Types",
+  "plain": "Request Types are the kinds of issue a queue accepts: Bug Report, Change Order, Issue and Request, and the Workfront administrator can rename them. You select them on the Queue Details and again on each Queue Topic. A type only appears to the requester when it is selected in both places, which is a common reason a type seems to be missing.",
+  "fact": "When users access the request queue from the Requests area, the Request Types display as a selection only if the Request Type is selected in both the Queue Details and the Queue Topic pages.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "L2-qt-3",
+  "section": 2,
+  "objective": 1,
+  "term": "Queue topic defaults",
+  "plain": "Queue Details has a Default Approval, a Default Route and custom forms that apply to the whole queue. When a queue has several queue topics, Adobe recommends setting the approval process, the routing rule and the custom forms on each queue topic instead. Only issue approval processes and issue custom forms can be selected.",
+  "fact": "If you have multiple queue topics associated with a request queue, we recommend that you associate approval processes with the queue topics instead.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "L2-rr-2",
+  "section": 2,
+  "objective": 1,
+  "term": "Default Route",
+  "plain": "A routing rule sets a Default Assignee (one user or job role), a Default Team and optionally a Route to Project. Creating the rule alone does nothing. You must select it as the Default Route on the Queue Details tab or on a queue topic before incoming requests are routed.",
+  "fact": "This process only defines the Routing Rule. To ensure that the issue is routed when it is submitted to the request queue, you must select the routing rule on the Queue Details tab under Default Route.",
+  "source": "create-routing-rules"
+ },
+ {
+  "id": "L2-rr-3",
+  "section": 2,
+  "objective": 1,
+  "term": "Multiple routing rules",
+  "plain": "A request queue has only one Default Route on its Queue Details. To use several routing rules in one queue, you create several queue topics and give each its own routing rule. Adobe also recommends a routing rule on every queue topic, at minimum a default one, and routing to a team rather than one person.",
+  "fact": "If you want to associate multiple routing rules with the request queue, you must create multiple queue topics and associate each one with a separate routing rule.",
+  "source": "create-routing-rules"
+ },
+ {
+  "id": "L2-rr-1",
+  "section": 2,
+  "objective": 1,
+  "term": "Routing Rules",
+  "plain": "Routing rules decide where a request goes, but Workfront picks them by queue topic, not by answers on a custom form. If different kinds of requests must go to different teams, make each kind its own queue topic or topic group with its own routing rule. A common trap is a routing rule based on a custom field value, which is not possible.",
+  "fact": "Routing rules cannot be applied to fields of a custom form. So if different types of requests need to be routed to different teams/individuals, then make each type of request its own topic group/queue topic so the work can be routed properly.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "L2-rr-4",
+  "section": 2,
+  "objective": 1,
+  "term": "Deactivated routing assignees",
+  "plain": "Routing rules do not notice when people leave. If a user, job role or team is deactivated after it was added to a routing rule, requests keep being routed to it. Review your routing rules regularly and replace deactivated assignments with active ones.",
+  "fact": "If a user, job role, or team are deactivated after they are associated with a routing rule, the requests continue to be routed to them.",
+  "source": "create-routing-rules"
+ },
+ {
+  "id": "L2-status-1",
+  "section": 2,
+  "objective": 1,
+  "term": "Custom default system-level status",
+  "plain": "A Workfront administrator can make a custom status the default status at system level. Only groups created after that change inherit it as a default, while existing groups keep their own status setup. Keep this in mind when you plan statuses for work across several groups.",
+  "fact": "When you set a custom status as a default system status, any new groups created in the system inherit that status.",
+  "source": "use-custom-statuses-as-default-statuses"
+ },
+ {
+  "id": "L2-form-1",
+  "section": 2,
+  "objective": 2,
+  "term": "Custom form object types",
+  "plain": "A custom form is built in Setup and can be set to work with one or more object types, such as Project, Task and Issue. A form that works with more than one object type is called a multi-object custom form. This matters when values move between objects, because a form only carries over to a project if it is also a project form.",
+  "fact": "As you are building a custom form, you can configure it to work with more than one object type.",
+  "source": "custom-forms-overview"
+ },
+ {
+  "id": "L2-conv-2",
+  "section": 2,
+  "objective": 2,
+  "term": "Convert issue: which forms transfer",
+  "plain": "When you convert an issue to a project, Workfront shows the issue's custom forms in the Convert to Project box. Only forms that are also set up for projects move to the new project. You can add more forms, remove forms with the x icon and must fill in required fields before you convert.",
+  "fact": "Review the custom forms attached to the issue. They will transfer to the new project, if they are also project custom forms.",
+  "source": "convert-issue-to-project"
+ },
+ {
+  "id": "L2-conv-3",
+  "section": 2,
+  "objective": 2,
+  "term": "Multi-object form on conversion",
+  "plain": "The cleanest way to pass request data to a project is one multi-object form set up for both issues and projects. When the issue is converted, all saved values on that form are kept, as long as the fields exist on both the issue and the project forms. This is why request forms are often built as issue and project forms at the same time.",
+  "fact": "If a multi-object custom form attached to the issue is configured for use with both issues and projects, all information saved in the form is retained when you make the conversion if the fields exist both on the issue as well as the project's custom forms.",
+  "source": "convert-issue-to-project"
+ },
+ {
+  "id": "L2-conv-1",
+  "section": 2,
+  "objective": 2,
+  "term": "Convert issue to project: form values",
+  "plain": "When you convert an issue to a project with a template, both the issue forms and the template forms can bring values. If the same custom field is on both, the issue's value is used. Only when that field is blank on the issue does the new project get the template's value.",
+  "fact": "If a custom form attached to the template contains a custom field also found in a custom form attached to the issue, the field value from the issue is used for the new project. However, if the custom field is blank on the issue, the value from the template is used.",
+  "source": "convert-issue-to-project"
+ },
+ {
+  "id": "L2-tmplform-1",
+  "section": 2,
+  "objective": 2,
+  "term": "Template custom form values",
+  "plain": "You can attach up to ten custom forms to a project template and fill in field values on them. Those values transfer to every project created from the template. This is a simple way to give each new project the same starting values without anyone typing them in.",
+  "fact": "Update information in any of the fields on the custom forms. The information will transfer to the projects that will be created from the template.",
+  "source": "edit-templates"
+ },
+ {
+  "id": "L2-attach-1",
+  "section": 2,
+  "objective": 2,
+  "term": "Attach template vs create from it",
+  "plain": "When you create a project from a template, all template fields transfer to the new project, including custom form values. Attaching a template to an existing project is different: the template's custom forms are added next to the forms already on the project, and some project fields stay unchanged. So do not expect attaching to behave like creating.",
+  "fact": "Attaching a template to a project is not the same as creating a project from a template. When you create a project from a template, all template fields transfer to the new project.",
+  "source": "attach-template-to-project-overview"
+ },
+ {
+  "id": "L2-calcref-1",
+  "section": 2,
+  "objective": 2,
+  "term": "Reference the parent object",
+  "plain": "A calculated field can pull a value from a related object instead of asking users to retype it. On a task form you start the field with the parent object type, for example {project}.{DE:Profit} or {project}.{actualRevenue}. The form designer does not suggest fields from the parent object, so you type them yourself.",
+  "fact": "If you want the calculation to reference a field that will pull data from  the *parent* object when the custom form is attached to an object, you must precede the field name with the object type of the parent object, also in curly brackets.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-intake-1",
+  "section": 2,
+  "objective": 2,
+  "term": "Project intake forms",
+  "plain": "A project intake form is a request form in the new requesting experience that creates a project directly, with no issue to convert. Only a Workfront administrator can build one, using fields from project custom forms. On its Automations tab you can pick a project template, attach custom forms, set a project owner and add the project to a portfolio or program.",
+  "fact": "Project intake forms are a type of request form that allows users to request projects. The projects are created from the form, without needing to create a project from a submitted issue.",
+  "source": "create-project-intake-form"
+ },
+ {
+  "id": "L2-calc-0",
+  "section": 2,
+  "objective": 3,
+  "term": "Calculated custom field",
+  "plain": "A calculated custom field uses existing data to build a new value when its form is attached to an object. It can point to one built-in field, or use an expression with custom fields, other calculated fields and built-in fields. Users cannot type into it, because Workfront fills in the result.",
+  "fact": "You can add a calculated custom field that uses existing data to generate new data when the custom form is attached to an object.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-calc-syn",
+  "section": 2,
+  "objective": 3,
+  "term": "DE: and curly brackets",
+  "plain": "In a calculated field every field name goes in curly brackets. Built-in fields use their API name, such as {actualRevenue}, and custom fields add DE: in front, such as {DE:Profit}. A missing DE: or missing brackets is one of the most common reasons a formula shows an error and the form cannot be saved.",
+  "fact": "If you want the calculation to reference a custom field, the name of the field must be surrounded by curly brackets, and preceded by DE: within the brackets.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-calc-case",
+  "section": 2,
+  "objective": 3,
+  "term": "Case-sensitive field names",
+  "plain": "Field names in a calculation must match Workfront exactly, including upper and lower case. Built-in names come from the API Explorer, and custom fields use the name shown in the interface. A small spelling or case difference gives a calculation error or an empty result.",
+  "fact": "Field names are case-sensitive and must appear in the calculation exactly how they appear in the Workfront system.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-calc-fmt",
+  "section": 2,
+  "objective": 3,
+  "term": "Number or Currency format",
+  "plain": "Each calculated field has a Format, such as Text, Number, Currency or Date. If the result will be used in math or totals, choose Number or Currency. A number stored as Text cannot be summed or averaged correctly in reports.",
+  "fact": "If the field will be used in mathematical calculations, always use a  Number  or a  Currency  format.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-calc-fmt2",
+  "section": 2,
+  "objective": 3,
+  "term": "Format cannot change later",
+  "plain": "You must choose the format carefully, because it is locked once the custom form is saved. A wrong format can break later calculations and the aggregate values in report and list groupings. The fix for a wrong format is a new field, not an edit.",
+  "fact": "The format field can't be edited after the custom form is saved. And selecting the wrong format could impact future calculations and aggregate values in report and list groupings.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-calc-auto",
+  "section": 2,
+  "objective": 3,
+  "term": "Automatic recalculation",
+  "plain": "Calculated fields update by themselves when a direct field they use changes, or when something on the object changes, such as the daily timeline calculation. Direct fields are fields in the API Explorer or custom fields on a form attached to the object. A change to the formula itself is the case that does not update automatically.",
+  "fact": "Changes to a direct field automatically trigger an update of the calculated field's value.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-calc-1",
+  "section": 2,
+  "objective": 3,
+  "term": "Recalculate Custom Expressions",
+  "plain": "A calculated field does not update on existing objects when you change its formula or reference. Those objects keep the old value until you recalculate them, for example with Recalculate Custom Expressions on the object or in a bulk edit, or with Update previous calculations on the field. Edits to the fields the formula uses do update it automatically.",
+  "fact": "Changes to a reference or formula require a manual recalculation of the field values.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-calc-utc",
+  "section": 2,
+  "objective": 3,
+  "term": "Dates calculate in UTC",
+  "plain": "Date calculations without a time portion, or with $$TODAY or $$NOW, use the UTC time zone, not your local or company time zone. This can make a date look one day off for users far from UTC. Know this when a user reports a wrong date in a calculated field.",
+  "fact": "If you create a date and time calculation that doesn't include a time portion, or that uses the date wildcards $$TODAY or $$NOW, the system uses the date according to the Coordinated Universal Time (UTC) zone, not according your local timezone.",
+  "source": "calculated-data-expressions"
+ },
+ {
+  "id": "L2-calc-col",
+  "section": 2,
+  "objective": 3,
+  "term": "Calculated field vs column syntax",
+  "plain": "The same functions work in a calculated custom field on a form and in a calculated column in text mode, but the syntax differs. A form field uses curly brackets and periods, such as {project}.{name}. A text mode valuefield uses colons and no brackets, such as valuefield=project:name, while valueexpression uses the form-field style.",
+  "fact": "Although the functions that you use are the same, the syntax for building an expression in a calculated custom field can be different from it is for  building a calculated custom column.",
+  "source": "calculated-data-expressions"
+ },
+ {
+  "id": "L2-tmpl-1",
+  "section": 2,
+  "objective": 4,
+  "term": "Project template",
+  "plain": "A project template captures the repeatable processes, information and settings of similar projects. Everything on the template transfers to projects created from it, and you can also attach it to an existing project. Templates save time, keep similar projects consistent and make it easy to report on projects that share a template.",
+  "fact": "You can use project templates to capture most of the repeatable processes, information, and settings associated with the projects in your organization.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "L2-tmpl-2",
+  "section": 2,
+  "objective": 4,
+  "term": "What a template can hold",
+  "plain": "Besides tasks, a template can hold documents, approvals, queue details, queue topics, topic groups, routing rules, custom forms, and company and group information. You can also add risks, billing rates and expenses. Anything you want every new project to start with belongs on the template.",
+  "fact": "You can define tasks, queue topics, custom forms, attach documents in your template.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "L2-tmpl-rq",
+  "section": 2,
+  "objective": 4,
+  "term": "Template as request queue",
+  "plain": "You can set up Queue Details, topic groups, queue topics and routing rules on a template, not only on a project. Every project created from that template becomes a request queue with the same setup. Queue topics cannot be moved between projects or templates later, so building them into the template saves rework.",
+  "fact": "Projects created from templates set up as request queues will become request queues.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "L2-tmpl-days",
+  "section": 2,
+  "objective": 4,
+  "term": "Start Day and Completion Day",
+  "plain": "A template and its tasks have no real dates. They use a Start Day and a Completion Day, counted from when the future project starts. The project gets real dates only when it is created from the template.",
+  "fact": "A template and its tasks do not have actual dates, but rather an indication of which day (from when the future project might start) a task might start and on which day the task might need to complete.",
+  "source": "create-template"
+ },
+ {
+  "id": "L2-tmpl-roles",
+  "section": 2,
+  "objective": 4,
+  "term": "Job roles on template tasks",
+  "plain": "Template tasks should be assigned to job roles, not to named users. The role shows what kind of person the task needs, and the real user is picked once the project exists. This also lets resource management tools plan by role.",
+  "fact": "Don't assign users to template tasks. Although you can leave the tasks unassigned, we recommend that you assign job roles to tasks.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "L2-tmpl-dur",
+  "section": 2,
+  "objective": 4,
+  "term": "Duration and Planned Hours",
+  "plain": "Give every template task both a Duration, how long it stays open, and Planned Hours, how much work it takes. Without these values the tasks cannot be budgeted properly in the resource management tools. This is a common best-practice answer for template questions.",
+  "fact": "Always give your template tasks a Duration and Planned Hours value.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "L2-tmpl-pred",
+  "section": 2,
+  "objective": 4,
+  "term": "Template predecessors",
+  "plain": "Predecessors link template tasks so the timeline follows the right order. Adobe recommends adding them at the very end of building the template, once the whole plan is clear. You also cannot add recurring tasks to a template.",
+  "fact": "Add the predecessor relationships between the tasks at the very end, when you have a clear understanding of the future project plan in its entirety.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "L2-tmpl-task",
+  "section": 2,
+  "objective": 4,
+  "term": "Template Task Settings",
+  "plain": "Task Settings on a template set defaults for new tasks added later to projects built from it. You can choose a Task Default Approval Process and Task Default Custom Forms, and turn on Work Effort for Planned Hours. Issue Settings can also stop users from adding issues inline, so they must use the full new issue form.",
+  "fact": "You can define the defaults that will be associated with all the new tasks when you add them to a project that is created from the template.",
+  "source": "edit-templates"
+ },
+ {
+  "id": "L2-tmpl-access",
+  "section": 2,
+  "objective": 4,
+  "term": "Template Access settings",
+  "plain": "The Access section of a template sets which permissions users get when they are assigned to a task or issue, or when they submit a request. Those settings become the project's access rules when the template is used to create a project. Use global approval processes on templates and template tasks where you can, to save setup time.",
+  "fact": "The Access you specify for your template will become the Access of users associated with the project when the template is used to create a project.",
+  "source": "edit-templates"
+ },
+ {
+  "id": "L2-share-1",
+  "section": 2,
+  "objective": 5,
+  "term": "Default custom form access",
+  "plain": "By default, once a custom form is attached to an object, any user assigned to that object can view and fill it out. That includes Contributor and Request license users and external users. Attaching the form to another object is a separate right that users do not get by default.",
+  "fact": "By default, when you create a new custom form and someone attaches it to an object, any user assigned to the object can view and fill out the form.",
+  "source": "share-access-to-a-custom-form"
+ },
+ {
+  "id": "L2-share-2",
+  "section": 2,
+  "objective": 5,
+  "term": "Attach to custom data",
+  "plain": "Sharing a form as Everyone in the system can view only lets users see and fill it out where it is already attached. To let people add the form to objects, share it with View plus the Attach to custom data advanced setting, or choose Everyone in the system can view and attach. Only Standard or Plan license users can get Manage on a form.",
+  "fact": "When you make a custom form visible system-wide, you allow users only to see and fill it out on objects they are assigned to, not to attach it to other objects.",
+  "source": "share-access-to-a-custom-form"
+ },
+ {
+  "id": "L2-sect-1",
+  "section": 2,
+  "objective": 5,
+  "term": "Section break access",
+  "plain": "To hide sensitive fields from some users, put them under a section break and set who can view and who can edit that section. The options follow the user's permissions on the object: View, Limited Edit, Edit, or Admin only. Users without access cannot see these fields on the form, in reports or in text mode calculations.",
+  "fact": "Also, if you need to limit access to certain custom fields and widgets to certain users, you can place them in a section and then grant access to the section to only those users.",
+  "source": "organize-a-form"
+ },
+ {
+  "id": "L2-sect-2",
+  "section": 2,
+  "objective": 5,
+  "term": "Limited Edit on section breaks",
+  "plain": "Limited Edit lets users who contribute to the object edit the section. It only exists for the Project, Task, Issue and User object types. If you add an object type such as Portfolio or Program to the form, Workfront asks you to switch the section to Edit.",
+  "fact": "The Limited Edit permission for custom form section breaks is available for only the Project, Task, Issue, and User object types.",
+  "source": "organize-a-form"
+ },
+ {
+  "id": "L2-fin-1",
+  "section": 2,
+  "objective": 5,
+  "term": "Finance permission type",
+  "plain": "A custom field can be hidden from users without financial access by setting a Finance permission type: General, Bill or Cost. Normal fields must use the Currency format for this setting to be available, while calculated fields can use any format. A calculated field can also take its permission automatically from the fields in its formula.",
+  "fact": "For calculated fields, any format is allowed. All other field types must use the Currency format, or the Finance permission type field will be unavailable.",
+  "source": "restrict-access-to-financial-data"
+ },
+ {
+  "id": "L2-logic-1",
+  "section": 2,
+  "objective": 5,
+  "term": "Logic stays within one form",
+  "plain": "Logic rules show, skip, validate, format or lock fields based on choices on the form. They only work inside one form. A field on form A cannot show or hide a field on form B, even when both forms are on the same object.",
+  "fact": "Logic only applies within one form and can't be based on selections from a different form.",
+  "source": "display-skip-logic-form-designer"
+ },
+ {
+  "id": "L2-logic-2",
+  "section": 2,
+  "objective": 5,
+  "term": "Display logic",
+  "plain": "Display logic is set on the target field and shows it only when a chosen value is selected in an earlier field. In basic mode that earlier field must be a multiple choice field: radio buttons, dropdown or check boxes. Fields with no display rule always show, and you cannot use logic to hide single choices inside a dropdown.",
+  "fact": "To add display logic on a custom field, widget, or section break, at least one multiple choice field (radio buttons, dropdown, or check boxes) must be positioned prior to it on the form.",
+  "source": "display-skip-logic-form-designer"
+ },
+ {
+  "id": "L2-logic-3",
+  "section": 2,
+  "objective": 5,
+  "term": "Skip logic",
+  "plain": "Skip logic jumps over fields when a certain value is picked, hiding the fields in between. Unlike display logic, you set it on the defining multiple choice field, not on the fields that get skipped. You cannot add skip logic to a widget or a section break.",
+  "fact": "The logic is applied to the defining field where the selection is made, not to the fields that are skipped.",
+  "source": "display-skip-logic-form-designer"
+ },
+ {
+  "id": "L2-logic-4",
+  "section": 2,
+  "objective": 5,
+  "term": "Hidden fields keep values",
+  "plain": "Hiding a field with display logic does not clear it. The field keeps its value, and calculations such as CONCAT still use it. If every field under a section break is hidden, the whole section is hidden too.",
+  "fact": "Fields hidden by display logic keep their values, and they are still included in expressions such as CONCAT.",
+  "source": "display-skip-logic-form-designer"
+ },
+ {
+  "id": "L2-calc-2",
+  "section": 2,
+  "objective": 5,
+  "term": "Same calculated field on several forms",
+  "plain": "You can reuse one calculated field on several custom forms. If two or more of those forms are attached to the same object, the formula must be identical on all of them. Use Check for conflicts before you change it, because Workfront blocks a formula edit that would cause a conflict.",
+  "fact": "If two or more forms containing the same calculated field are attached to an object, then the formulas must be identical on all of the forms.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-multi-1",
+  "section": 2,
+  "objective": 6,
+  "term": "Multi-object custom form",
+  "plain": "You can add object types to an existing form in the form designer under Object Types, so one form works on projects, tasks and issues. One shared form means fewer forms to maintain and consistent reporting. A form must always keep at least one object type.",
+  "fact": "You can add additional object types to the form so that it can be attached to multiple objects.",
+  "source": "add-or-remove-objects-from-a-form"
+ },
+ {
+  "id": "L2-multi-na",
+  "section": 2,
+  "objective": 6,
+  "term": "N/A on incompatible fields",
+  "plain": "On a multi-object form, a calculated field can reference fields that do not exist on every object type. Each object type must work with at least one field in the formula. Where a referenced field does not exist on that object, the calculated field shows N/A.",
+  "fact": "In a multi-object custom form, the selected object types must be compatible with at least one field referenced in the form's calculated custom fields. Fields not compatible with the object will display N/A on the form.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-objcode-1",
+  "section": 2,
+  "objective": 6,
+  "term": "$$OBJCODE",
+  "plain": "$$OBJCODE is a wildcard that returns the object type the form is attached to, such as PROJ, TASK or OPTASK (issue). On a multi-object form you wrap the formula in IF($$OBJCODE=...) so each object type gets its own calculation. Without it, fields that do not exist on an object type show N/A there.",
+  "fact": "To ensure the calculated field is showing a correct result for all object types, you must use $$OBJCODE to define a calculation for each object type.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-objcode-2",
+  "section": 2,
+  "objective": 6,
+  "term": "$$OBJCODE example",
+  "plain": "Projects have an Owner field, while tasks have Assigned To. A shared In Charge field can use IF($$OBJCODE=\"PROJ\",{owner}.{name},{assignedTo}.{name}) to pick the right one. The same pattern, with nested IFs, handles a third type such as OPTASK for issues.",
+  "fact": "So, in your custom In Charge field, you could use $$OBJCODE as shown below to reference the Owner field when the custom form is attached to a project, and the Assigned To: Name field when the form is attached to a task:",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-path-1",
+  "section": 2,
+  "objective": 6,
+  "term": "Related objects use periods",
+  "plain": "To reach a related object in a calculated field, chain the objects with periods. On a task form, {project}.{portfolio}.{owner} goes from the task to its project, then to the portfolio and its owner. Each step must exist for the object type the form is on.",
+  "fact": "When you reference a related object in a calculated custom field, you must separate object names and attributes with periods.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-reuse-1",
+  "section": 2,
+  "objective": 6,
+  "term": "Reusing a calculated field",
+  "plain": "You can drag an existing calculated field from the Field library onto another form, but its calculation does not come with it. You must add the calculation again on the new form, and it can even differ there. Keeping the same field name keeps your naming consistent.",
+  "fact": "When using an existing calculated custom field, the calculation doesn't transfer to the new form. You must add the calculation again on the same field on the new custom form.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "L2-conv-calc",
+  "section": 2,
+  "objective": 6,
+  "term": "Calculated fields on conversion",
+  "plain": "When an issue with a multi-object form is converted to a project, the calculated fields must work on both objects. The issue and the project must be compatible with every field the formulas reference. If not, Workfront shows a message and you must adjust before converting.",
+  "fact": "If a multi-object custom form with a calculated field is attached to the issue as well as to the project, the issue and the project must be compatible with all fields referenced in the form's calculated custom fields.",
+  "source": "convert-issue-to-project"
+ },
+ {
+  "id": "L2-multi-del",
+  "section": 2,
+  "objective": 6,
+  "term": "Removing an object type",
+  "plain": "You can also remove an object type from a form. If people already used the form on that object type, the data they entered is permanently deleted. Adobe recommends editing forms that are in use as little as possible, because users get no notice of changes.",
+  "fact": "If people have already attached the custom form to objects of the type you want to delete and added data to it, that data is permanently deleted when you delete that object type on the form.",
+  "source": "add-or-remove-objects-from-a-form"
+ }
+]

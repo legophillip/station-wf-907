@@ -1,0 +1,1662 @@
+[
+ {
+  "id": "s5-merge-b03",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-0",
+  "prompt": "What does Adobe call one column that shows values from several columns?",
+  "options": [
+   "Shared column",
+   "Calculated column",
+   "Collection column",
+   "Grouping column"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Merged columns are displayed in one shared column.",
+  "distractors": {
+   "1": "A calculated column computes one value with an expression.",
+   "2": "A collection column lists linked objects.",
+   "3": "Groupings sort rows, they are not columns."
+  },
+  "quote": "You can merge the information that displays in multiple separate columns and display it in one shared column.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-merge-b01",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-1",
+  "prompt": "Which text mode line merges two columns into one?",
+  "options": [
+   "sharecol=true",
+   "viewalias=true",
+   "textmode=true",
+   "valueformat=HTML"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Adding sharecol=true to the first column merges it with the next one.",
+  "distractors": {
+   "1": "viewalias can even limit how many columns you can merge.",
+   "2": "textmode=true marks a text mode column; it doesn't merge.",
+   "3": "valueformat sets the format of a value, not merging."
+  },
+  "quote": "Add the following text to the first column you want to merge: sharecol=true",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-merge-b02",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-1",
+  "prompt": "When is merging without a line break recommended?",
+  "options": [
+   "When both columns are dates",
+   "When the columns use conditional formatting",
+   "When you export the view to Excel",
+   "When both values never appear together"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Without a break the values run together, so it fits columns that never both have a value, like Task Name and Issue Name.",
+  "distractors": {
+   "0": "Two dates on one row would run together with no break.",
+   "1": "Conditional formatting may not be supported in merged columns.",
+   "2": "In Excel exports merged columns are split out again anyway."
+  },
+  "quote": "This approach is recommended when you merge two columns that can never show a value for the same record at the same time.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-merge-b04",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-2",
+  "prompt": "In text mode, how is the leftmost column of a view numbered?",
+  "options": [
+   "column.1.",
+   "column.0.",
+   "column.A.",
+   "column.first."
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Column counting always starts at column.0. on the left.",
+  "distractors": {
+   "0": "column.1. is the second column from the left.",
+   "2": "Columns are numbered, not lettered.",
+   "3": "There is no column.first. prefix."
+  },
+  "quote": "Column counting always starts with the leftmost column of the list or report labeled as column.0.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-merge-b05",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-3",
+  "prompt": "What do you add to merge two columns with a line break?",
+  "options": [
+   "A grouping on the first column",
+   "listdelimiter=<p> on both",
+   "A third column between them",
+   "A tile type field"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A middle column with value=, width=1 and sharecol=true creates the break.",
+  "distractors": {
+   "0": "A grouping does not change how columns merge.",
+   "1": "listdelimiter belongs to collection columns.",
+   "3": "Tile fields force a break but are not the method."
+  },
+  "quote": "Add a third column between the two columns you want to merge.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-merge-b06",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-4",
+  "prompt": "Which text mode function joins two values into one calculated column?",
+  "options": [
+   "SUB",
+   "IF",
+   "ISBLANK",
+   "CONCAT"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "CONCAT joins strings, for example project name and task name.",
+  "distractors": {
+   "0": "SUB subtracts numbers.",
+   "1": "IF chooses a value based on a condition.",
+   "2": "ISBLANK checks if a field is empty."
+  },
+  "quote": "To display the name of a project concatenated with the name of the task in a task report, use the following lines:",
+  "source": "text-mode-syntax-overview"
+ },
+ {
+  "id": "s5-merge-b07",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-5",
+  "prompt": "Merged columns have different formatting. What shows in Workfront?",
+  "options": [
+   "The formatting of the first column",
+   "The formatting of the last column",
+   "No formatting at all",
+   "Each column keeps its own"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Workfront keeps the first column's formatting and ignores the others.",
+  "distractors": {
+   "1": "The last column's formatting is ignored.",
+   "2": "Formatting is kept, just from the first column.",
+   "3": "That only happens in an Excel export."
+  },
+  "quote": "the formatting of the first column is kept and the formatting for all other columns is ignored",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-merge-b08",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-6",
+  "prompt": "Where should a viewalias line go in a merged column?",
+  "options": [
+   "First in the column",
+   "Last in the column",
+   "Right after sharecol=true",
+   "In the middle break column"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "If you must use viewalias, list it last so it does not limit merging.",
+  "distractors": {
+   "0": "First is the wrong place; it must be last.",
+   "2": "Its place is the end of the column, not next to sharecol.",
+   "3": "The break column only holds the spacer lines."
+  },
+  "quote": "If you must include the viewalias attribute in a column, make sure that it is the last item listed in the column.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-merge-b09",
+  "section": 5,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-merge-7",
+  "prompt": "A view with merged columns is exported to Excel. What happens?",
+  "options": [
+   "The merge is kept as is",
+   "The export fails",
+   "The columns are split apart",
+   "Only the first column exports"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Excel and Tab Delimited exports separate shared columns again.",
+  "distractors": {
+   "0": "Merges are not kept in Excel or Tab Delimited files.",
+   "1": "The export works, it just splits the columns.",
+   "3": "All columns export, each on its own."
+  },
+  "quote": "If you export a list with shared columns to an Excel or Tab Delimited format, these columns are separated out in the exported file.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-wild-b05",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-0",
+  "prompt": "What do wildcard filter variables reference?",
+  "options": [
+   "A fixed user ID",
+   "A saved filter name",
+   "A custom form field",
+   "A generic user or date"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Wildcards stand for a generic user or date, so results stay dynamic.",
+  "distractors": {
+   "0": "A fixed ID is the opposite of a wildcard.",
+   "1": "Saved filters are reporting elements, not variables.",
+   "2": "Custom fields use DE: references, not wildcards."
+  },
+  "quote": "Using wildcards, you can reference a generic user or date instead of a specific user or date.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b01",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-1",
+  "prompt": "A report filters on $$USER.ID. Two users open it. What do they see?",
+  "options": [
+   "Both see all users' results",
+   "The report shows an error",
+   "Each sees their own results",
+   "Both see the creator's results"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "User-based wildcards filter by whoever is logged in and looking at the report.",
+  "distractors": {
+   "3": "The wildcard is not tied to the report creator.",
+   "0": "The filter still applies, just per viewer.",
+   "1": "Sharing reports with wildcards is the normal use."
+  },
+  "quote": "When you share such a filter or report with another user, the wildcard retrieves information for the user looking at the report. The two users see different results.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b02",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-1",
+  "prompt": "Which wildcard returns the ID of the logged-in user?",
+  "options": [
+   "$$USER.accessLevelID",
+   "$$USER.ID",
+   "$$USER.homeGroupID",
+   "$$NOW"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "$$USER.ID is the most common user-based variable and returns the logged-in user's ID.",
+  "distractors": {
+   "2": "This returns the ID of the user's Home Group.",
+   "3": "$$NOW is a date wildcard for the current date and time.",
+   "0": "This returns the ID of the user's access level."
+  },
+  "quote": "The most common user-based variable is $$USER.ID. This always returns the ID of the logged in user.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b06",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-3",
+  "prompt": "Which wildcard shows a group admin only the work of their Home Group?",
+  "options": [
+   "$$USER.homeGroupID",
+   "$$USER.homeTeamID",
+   "$$USER.companyID",
+   "$$USER.accessLevelID"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "$$USER.homeGroupID is the Home Group of the logged-in user.",
+  "distractors": {
+   "1": "homeTeamID is for team managers and the Home Team.",
+   "2": "companyID is the user's company.",
+   "3": "accessLevelID is the user's access level."
+  },
+  "quote": "As a Group Administrator, you can use this variable to filter only for items that belong to the users in your Home Group.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b07",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-3",
+  "prompt": "Which wildcard covers all groups of the user, Home Group included?",
+  "options": [
+   "$$USER.teamIDs",
+   "$$USER.otherGroupIDs",
+   "$$USER.roleIDs",
+   "$$USER.homeGroupID"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "$$USER.otherGroupIDs returns every group on the user's profile.",
+  "distractors": {
+   "0": "teamIDs returns teams, not groups.",
+   "2": "roleIDs returns job roles.",
+   "3": "homeGroupID returns only the Home Group."
+  },
+  "quote": "The $$USER.otherGroupIDs variable refers to all groups (including the Home Group) associated with the logged in user's profile.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b03",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-2",
+  "prompt": "What time does $$TODAY stand for?",
+  "options": [
+   "Midnight of the current day",
+   "The current date and time",
+   "The start of this week",
+   "Noon of the current day"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "$$TODAY is midnight today. $$NOW includes the current time.",
+  "distractors": {
+   "1": "That is $$NOW.",
+   "2": "That would be $$TODAYb (beginning of week).",
+   "3": "No wildcard means noon."
+  },
+  "quote": "$$TODAY is always equal to midnight for the current day.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b04",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-2",
+  "prompt": "Which wildcard means two weeks from the start of this week?",
+  "options": [
+   "$$TODAY+2w",
+   "$$NOWe+2w",
+   "$$TODAYb-2w",
+   "$$TODAYb+2w"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "b means beginning of the period, +2w adds two weeks.",
+  "distractors": {
+   "0": "Without b it counts two weeks from today, not from the week start.",
+   "1": "e means the end of the period.",
+   "2": "The minus sign subtracts two weeks."
+  },
+  "quote": "For example, the wildcard $$TODAYb+2w refers to \"2 weeks from the beginning of this week.\"",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b08",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-4",
+  "prompt": "Which date wildcard is not supported in the Resource Planner?",
+  "options": [
+   "$$TODAY",
+   "$$USER.ID",
+   "$$NOW",
+   "$$TODAYb"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "$$NOW includes the time and is not supported in the Resource Planner.",
+  "distractors": {
+   "0": "$$TODAY works in the Resource Planner.",
+   "1": "$$USER.ID is a user wildcard, not a date one.",
+   "3": "$$TODAYb is a $$TODAY variant, which is supported."
+  },
+  "quote": "Note: This wildcard is not supported in the Resource Planner.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b09",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-5",
+  "prompt": "What does $$TODAYb+2w mean?",
+  "options": [
+   "2 weeks before today",
+   "End of week in 2 weeks",
+   "2 business days from today",
+   "2 weeks from start of this week"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "b is the beginning of the period and +2w adds two weeks.",
+  "distractors": {
+   "0": "+ adds time; it does not go back.",
+   "1": "e, not b, means the end of the period.",
+   "2": "w stands for week, not day."
+  },
+  "quote": "For example, the wildcard $$TODAYb+2w refers to \"2 weeks from the beginning of this week.\"",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b10",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-6",
+  "prompt": "Which time zone do $$TODAY and $$NOW calculations use?",
+  "options": [
+   "UTC",
+   "The user's local time zone",
+   "The project time zone",
+   "The server time of the group"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "These date calculations use Coordinated Universal Time (UTC).",
+  "distractors": {
+   "1": "The doc says not your local time zone.",
+   "2": "Projects have no time zone for wildcards.",
+   "3": "Groups have no time zone setting."
+  },
+  "quote": "If you create a date and time calculation that doesn't include a time portion, or that uses the date wildcards $$TODAY or $$NOW, the system uses the date according to the Coordinated Universal Time (UTC) zone, not according your local timezone.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-wild-b11",
+  "section": 5,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-wild-7",
+  "prompt": "A $$USER.ID report runs with another user's access rights. Whose data shows?",
+  "options": [
+   "The logged-in viewer",
+   "The user set in Run as",
+   "The report owner always",
+   "The last editor"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Run this report with the Access Rights of value overrides the wildcard.",
+  "distractors": {
+   "0": "The wildcard no longer follows the viewer in this case.",
+   "2": "Only if the owner is the user in that field.",
+   "3": "Editing has no effect on the wildcard."
+  },
+  "quote": "The report displays according to the value specified in the Run this report with the Access Rights of: field rather than what is defined in the wildcard filter.",
+  "source": "run-deliver-report-access-rights-another-user"
+ },
+ {
+  "id": "s5-parent-b01",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-parent-1",
+  "prompt": "Which filter shows only working tasks (no children)?",
+  "options": [
+   "parentID_Mod=isblank",
+   "numberOfChildren_Mod=gt",
+   "numberOfChildren=0",
+   "parentID_Mod=notblank"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Tasks with zero children are working tasks, not parent tasks.",
+  "distractors": {
+   "3": "This finds child tasks, which may still be parents.",
+   "0": "This finds tasks with no parent, which can still have children.",
+   "1": "Greater than would find parent tasks."
+  },
+  "quote": "This pulls a report for all tasks which are working tasks in your system. Some of these tasks could have a parent, but they are not parent tasks themselves.",
+  "source": "filter-parent-task-filter"
+ },
+ {
+  "id": "s5-parent-b02",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-parent-1",
+  "prompt": "What does Parent ID Is Not Blank return?",
+  "options": [
+   "Tasks without any subtasks",
+   "Tasks that are children of a parent",
+   "Only standalone tasks",
+   "Only parent tasks"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A task with a Parent ID is a child task; it could still have children of its own.",
+  "distractors": {
+   "2": "Standalone tasks have no parent.",
+   "3": "It returns children, not parents.",
+   "0": "That is Number of Children = 0."
+  },
+  "quote": "This pulls a report for all tasks in your system that have parents and are children tasks of those parents.",
+  "source": "filter-parent-task-filter"
+ },
+ {
+  "id": "s5-parent-b03",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-coll-1",
+  "prompt": "What is a list of objects linked to another object called?",
+  "options": [
+   "A grouping",
+   "A reference field",
+   "A collection",
+   "A prompt"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A collection is the many side of a one-to-many link, like tasks on a project.",
+  "distractors": {
+   "0": "A grouping sorts report rows.",
+   "1": "A reference field links to a single object.",
+   "3": "A prompt is an open filter."
+  },
+  "quote": "A collection is a list of objects that are linked to another object.",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "s5-parent-b04",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-coll-2",
+  "prompt": "How do you show task names inside a project report?",
+  "options": [
+   "Standard Add Column",
+   "A grouping by Task Name",
+   "A chart on tasks",
+   "Text mode collection column"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "One-to-many relationships can only be built in text mode.",
+  "distractors": {
+   "0": "The standard builder only handles one-to-one links.",
+   "1": "You cannot group a project report by its tasks.",
+   "2": "Charts cannot reference collections."
+  },
+  "quote": "However, you can only build a report showing the one-to-many relationship between objects by using the text mode interface in the report builder.",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "s5-parent-b05",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-coll-3",
+  "prompt": "Where do you check which collections a report object has?",
+  "options": [
+   "API Explorer collections tab",
+   "Setup > Interface",
+   "Custom form designer",
+   "Report Settings"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Only objects on the API Explorer collections tab can be used as a collection.",
+  "distractors": {
+   "1": "Setup does not list collections.",
+   "2": "Forms define custom fields, not collections.",
+   "3": "Report Settings hold prompts and access rights."
+  },
+  "quote": "Only the objects listed on this tab can be represented as a collection in a report for the object you selected.",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "s5-parent-b06",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-coll-4",
+  "prompt": "Which listmethod line lists the issues on a project?",
+  "options": [
+   "listmethod=nested(opTasks).lists",
+   "listmethod=nested(issues).lists",
+   "listmethod=issue:name",
+   "listmethod=nested(optask)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "In a collection you use issues, not the database name opTasks.",
+  "distractors": {
+   "0": "opTasks is the database name, which collections do not use here.",
+   "2": "That is a field chain, not a listmethod.",
+   "3": "The syntax needs the plural issues and .lists."
+  },
+  "quote": "Notice that in a collection you must use issues for the listmethod line, instead of opTasks which is the database name for Issues.",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "s5-parent-b07",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-coll-5",
+  "prompt": "Where can you NOT reference a collection?",
+  "options": [
+   "Views",
+   "Filters",
+   "Groupings",
+   "Custom prompts"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Collections work in views, filters and custom prompts, but not in groupings or charts.",
+  "distractors": {
+   "0": "Views support collection columns.",
+   "1": "Filters support collection references.",
+   "3": "Custom prompts support collection conditions."
+  },
+  "quote": "You cannot reference objects from a collection in the following reporting elements:",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "s5-parent-b08",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-coll-6",
+  "prompt": "What is a limit of a collection view?",
+  "options": [
+   "Only 5 values per row",
+   "Only for task reports",
+   "Needs a grouping first",
+   "No collection inside a collection"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "You cannot build a collection view of another collection.",
+  "distractors": {
+   "0": "There is no five-value limit.",
+   "1": "Project reports, for example, use collections too.",
+   "2": "Collections need no grouping; charts do."
+  },
+  "quote": "You cannot build a collection view of another collection.",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "s5-parent-b09",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-ref-1",
+  "prompt": "How far away can an object be to show it in a view?",
+  "options": [
+   "Three objects away",
+   "Two objects away",
+   "Five objects away",
+   "One object away"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Views reach three objects away; filters and groupings only two.",
+  "distractors": {
+   "1": "Two is the limit for groupings, filters and prompts.",
+   "2": "Five is the number of objects a filter can reference.",
+   "3": "Views can go further than one."
+  },
+  "quote": "You can display an object that is three objects away from the report or list object in a view.",
+  "source": "text-mode-syntax-overview"
+ },
+ {
+  "id": "s5-parent-b10",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-ref-1",
+  "prompt": "How far away can a filter or grouping reach in text mode?",
+  "options": [
+   "Three objects",
+   "Two objects",
+   "Four objects",
+   "No limit"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Groupings, filters and custom prompts cannot go more than 2 objects away.",
+  "distractors": {
+   "0": "Three objects away works only in a view.",
+   "2": "Four is not a documented limit.",
+   "3": "There is a limit of two."
+  },
+  "quote": "You cannot reference objects that are more than 2 objects away from the main object in a grouping, filter, or custom prompt.",
+  "source": "text-mode-syntax-overview"
+ },
+ {
+  "id": "s5-parent-b11",
+  "section": 5,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-ref-2",
+  "prompt": "How many objects can one filter reference, besides the report object?",
+  "options": [
+   "Three",
+   "Two",
+   "Five",
+   "Ten"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A filter can reference only five objects, excluding the report object.",
+  "distractors": {
+   "0": "Three is the view reach, not the filter count.",
+   "1": "Two is the reach for filters, not the count.",
+   "3": "Ten is too many."
+  },
+  "quote": "You can reference only five objects, excluding the object of the report, when you build a filter in Workfront.",
+  "source": "filters-overview"
+ },
+ {
+  "id": "s5-dash-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-dash-1",
+  "prompt": "You share a dashboard. What happens to its reports?",
+  "options": [
+   "They are shared too by default",
+   "They stay private",
+   "They are copied to each user",
+   "Only charts are shared"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Sharing a dashboard also shares its reports, calendars and external pages.",
+  "distractors": {
+   "1": "Reports inherit the dashboard's sharing by default.",
+   "2": "No copies are made; the same reports are shared.",
+   "3": "The whole report is shared, not only its chart."
+  },
+  "quote": "When you share a dashboard with users, all the reports, calendars, and external pages that are on the dashboard are also shared with the same users by default.",
+  "source": "get-started-dashboards"
+ },
+ {
+  "id": "s5-dash-b02",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-dash-1",
+  "prompt": "How many items can a dashboard hold?",
+  "options": [
+   "Up to 10",
+   "Up to 50",
+   "No limit",
+   "Up to 25"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A dashboard holds up to 25 reports, calendars or external pages.",
+  "distractors": {
+   "0": "The limit is higher than 10.",
+   "1": "The limit is lower than 50.",
+   "2": "There is a limit of 25."
+  },
+  "quote": "You can populate a dashboard with up to 25 of the following items in Adobe Workfront:",
+  "source": "get-started-dashboards"
+ },
+ {
+  "id": "s5-chart-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-chart-1",
+  "prompt": "What must a report have before you add most charts?",
+  "options": [
+   "A Grouping",
+   "A Prompt",
+   "A calculated column",
+   "A dashboard"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Charts need grouped results; only a gauge chart works without one.",
+  "distractors": {
+   "1": "Prompts are optional filters, not needed for charts.",
+   "2": "A calculated column is not required.",
+   "3": "Charts live on the report itself."
+  },
+  "quote": "You cannot add charts to most reports unless you first group the information in the report. The only chart that can be added without a grouping is a gauge chart.",
+  "source": "add-chart-report"
+ },
+ {
+  "id": "s5-chart-b02",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-chart-1",
+  "prompt": "Which chart can be added without a grouping?",
+  "options": [
+   "Pie chart",
+   "Bar chart",
+   "Line chart",
+   "Gauge chart"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The gauge chart is the only chart that doesn't need a grouping.",
+  "distractors": {
+   "0": "Pie wedges come from a grouping.",
+   "1": "Bars come from a grouping.",
+   "2": "The line chart's X axis uses a grouping."
+  },
+  "quote": "You cannot add charts to most reports unless you first group the information in the report. The only chart that can be added without a grouping is a gauge chart.",
+  "source": "add-chart-report"
+ },
+ {
+  "id": "s5-prompt-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-prompt-1",
+  "prompt": "How is a prompt different from a filter?",
+  "options": [
+   "It only works in text mode",
+   "It replaces the report view",
+   "It can change on each run",
+   "It is hard coded in the report"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Filters are hard coded; prompts let you pick criteria each time you run the report.",
+  "distractors": {
+   "3": "Being hard coded describes a filter.",
+   "0": "Prompts are built in Report Settings, not only text mode.",
+   "1": "Prompts filter results; they don't change the view."
+  },
+  "quote": "Prompts are open filters that can be customized and applied differently every time you run a report.",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "s5-cal-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-cal-1",
+  "prompt": "Which objects can a calendar report show?",
+  "options": [
+   "Hours and expenses",
+   "Documents and proofs",
+   "Tasks, issues and projects",
+   "Only projects"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Calendar reports display date information for tasks, issues and projects.",
+  "distractors": {
+   "3": "Tasks and issues are also supported.",
+   "0": "Hours and expenses are not calendar objects.",
+   "1": "Documents and proofs are not calendar objects."
+  },
+  "quote": "You can display date information in a calendar report for the following objects: Tasks Issues Projects",
+  "source": "calendar-reports-overview"
+ },
+ {
+  "id": "s5-cal-b02",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-cal-1",
+  "prompt": "A calendar report gives a 504 error. Likely cause?",
+  "options": [
+   "Missing chart",
+   "Too many filters",
+   "Too many shared users",
+   "No grouping added"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The docs say a 504 error usually means too many filters in the calendar.",
+  "distractors": {
+   "2": "Sharing does not cause a 504 error.",
+   "3": "Groupings are optional in calendars.",
+   "0": "Calendars do not need a chart."
+  },
+  "quote": "If you see a 504 error when running a calendar report, you probably have too many filters in the report.",
+  "source": "calendar-reports-overview"
+ },
+ {
+  "id": "s5-share-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-share-1",
+  "prompt": "Which report permission lets someone only see and run it?",
+  "options": [
+   "Edit Access",
+   "View",
+   "Manage",
+   "Contribute"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "View lets the recipient see and run the report.",
+  "distractors": {
+   "2": "Manage gives full edit access.",
+   "3": "Contribute is not a report sharing option.",
+   "0": "Edit is set in the access level, not here."
+  },
+  "quote": "Allows your recipient access to see the report in the  Reports  area and run it.",
+  "source": "share-report"
+ },
+ {
+  "id": "s5-share-b02",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-share-1",
+  "prompt": "Which report permission gives full edit access?",
+  "options": [
+   "Manage",
+   "View",
+   "Share",
+   "Owner"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Manage gives full edit access to the report.",
+  "distractors": {
+   "1": "View only lets them see and run it.",
+   "2": "Share is an advanced setting, not the level.",
+   "3": "Owner is not a sharing option."
+  },
+  "quote": "Allows your recipient full edit access to the report.",
+  "source": "share-report"
+ },
+ {
+  "id": "s5-runas-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-runas-1",
+  "prompt": "Which setting makes all viewers see the same report data?",
+  "options": [
+   "Share with Manage access",
+   "Report Prompts",
+   "Delivery Access Rights",
+   "Run this report with the Access Rights of"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Run as shows the report as the selected user for everyone.",
+  "distractors": {
+   "0": "Manage lets users edit, not see more data.",
+   "1": "Prompts filter results each run.",
+   "2": "That setting affects emailed reports only."
+  },
+  "quote": "Populating the Run this Report with the Access Rights of: field ensures a report contains the same data, regardless of which user is accessing the report.",
+  "source": "run-deliver-report-access-rights-another-user"
+ },
+ {
+  "id": "s5-runas-b02",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-runas-1",
+  "prompt": "The Run as user is deactivated. What happens?",
+  "options": [
+   "The report stops showing for others",
+   "It runs as the report owner",
+   "It runs as each viewer",
+   "Workfront picks an admin"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A deactivated Run as user stops the report for everyone it is shared with.",
+  "distractors": {
+   "1": "Workfront does not switch to the owner.",
+   "2": "It does not fall back to each viewer.",
+   "3": "No automatic replacement happens."
+  },
+  "quote": "If the user listed in the Run this Report with the Access Rights of: field is deactivated, the report no longer displays for any other users who the report is shared with.",
+  "source": "run-deliver-report-access-rights-another-user"
+ },
+ {
+  "id": "s5-deliv-b01",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-deliv-1",
+  "prompt": "What sends a report to users by email on a schedule?",
+  "options": [
+   "Report prompt",
+   "Report delivery",
+   "Dashboard sharing",
+   "Calendar report"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Report delivery emails a report, on a schedule or once manually.",
+  "distractors": {
+   "0": "A prompt filters the report at run time.",
+   "2": "Sharing gives access, it sends no email.",
+   "3": "A calendar report is a report type."
+  },
+  "quote": "You can schedule reports to be automatically delivered to users on a defined schedule, or you can send reports on one-time basis, manually.",
+  "source": "set-up-report-deliveries"
+ },
+ {
+  "id": "s5-deliv-b02",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-deliv-2",
+  "prompt": "Who can schedule a report for delivery?",
+  "options": [
+   "Anyone with View access",
+   "Anyone with Manage access",
+   "Only the report creator",
+   "Only group administrators"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Only the creator can schedule; others can send manually.",
+  "distractors": {
+   "0": "View users can only send it manually at most.",
+   "1": "Manage access is not enough to schedule.",
+   "3": "Group admins are not the rule here."
+  },
+  "quote": "You can schedule a report to be delivered only if you are the creator of the report.",
+  "source": "set-up-report-deliveries"
+ },
+ {
+  "id": "s5-deliv-b03",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-deliv-2",
+  "prompt": "How many repeating deliveries can one report have?",
+  "options": [
+   "Up to 5",
+   "Up to 25",
+   "No limit",
+   "Up to 10"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "You can schedule up to 10 repeating report deliveries per report.",
+  "distractors": {
+   "0": "Five is too low.",
+   "1": "25 is the dashboard item limit.",
+   "2": "There is a limit of 10."
+  },
+  "quote": "You can schedule up to 10 repeating report deliveries for any given report.",
+  "source": "set-up-report-deliveries"
+ },
+ {
+  "id": "s5-login-b01",
+  "section": 5,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-login-1",
+  "prompt": "A user logs in 5 times in one day. What does Login Count add?",
+  "options": [
+   "1",
+   "5",
+   "0",
+   "2"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Workfront counts one login per 24 hours.",
+  "distractors": {
+   "1": "Multiple logins in a day count as one.",
+   "2": "The day's logins still count once.",
+   "3": "Logins are counted once a day."
+  },
+  "quote": "Workfront counts a user logging in to the application once every 24 hours.",
+  "source": "view-user-login-info"
+ },
+ {
+  "id": "s5-login-b02",
+  "section": 5,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-login-2",
+  "prompt": "Which fields show user adoption in a user report?",
+  "options": [
+   "Entry Date and Last Updated",
+   "Login Count and Last Login Date",
+   "Audit Log and IP Address",
+   "Views and Last Viewed By"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Login Count and Last Login Date can go in a user view or report.",
+  "distractors": {
+   "0": "These are object dates, not login data.",
+   "2": "Audit logs track setup changes.",
+   "3": "Those are report usage fields."
+  },
+  "quote": "You can display the Login Count and the Last Login Date fields in the view of a list of users, or in a report for users.",
+  "source": "view-user-login-info"
+ },
+ {
+  "id": "s5-login-b03",
+  "section": 5,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-login-3",
+  "prompt": "Which of these also counts as a login to Workfront?",
+  "options": [
+   "Getting an email notification",
+   "Being added to a team",
+   "Using the Slack integration",
+   "Receiving a delivered report"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Supported integrations like Slack count as a login.",
+  "distractors": {
+   "0": "Getting email needs no login.",
+   "1": "Being added is someone else's action.",
+   "3": "A delivered report arrives by email."
+  },
+  "quote": "Any supported Workfront integration with another third party application (such as Slack)",
+  "source": "view-user-login-info"
+ },
+ {
+  "id": "s5-usage-b01",
+  "section": 5,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-usage-1",
+  "prompt": "How does Workfront count report views?",
+  "options": [
+   "Every time it opens",
+   "Once per user ever",
+   "Once per session",
+   "One per user per day"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Workfront counts one view per user per day.",
+  "distractors": {
+   "0": "Opening it again the same day does not add a view.",
+   "1": "A new day adds a new view.",
+   "2": "Sessions are not the unit."
+  },
+  "quote": "Adobe Workfront counts one view per user per day.",
+  "source": "view-report-usage"
+ },
+ {
+  "id": "s5-usage-b02",
+  "section": 5,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-usage-2",
+  "prompt": "Which column of a report on reports shows the Run as user?",
+  "options": [
+   "Run As User: Name",
+   "Entered By",
+   "Shared With",
+   "Last Viewed By"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Run As User: Name is the user in the access rights field.",
+  "distractors": {
+   "1": "Entered By is the report owner.",
+   "2": "Shared With lists who has access.",
+   "3": "Last Viewed By is the last viewer."
+  },
+  "quote": "This is the user specified in the Run this report with the Access Rights of: field on the report.",
+  "source": "create-report-reporting-activities"
+ },
+ {
+  "id": "s5-audit-b01",
+  "section": 5,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-audit-1",
+  "prompt": "How far back do audit logs track changes?",
+  "options": [
+   "30 days",
+   "90 days",
+   "1 year",
+   "Since the user was created"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Audit logs cover the past 90 days.",
+  "distractors": {
+   "0": "30 days is too short.",
+   "2": "One year is too long.",
+   "3": "That is how Login Count works."
+  },
+  "quote": "As an Adobe Workfront administrator, you can track user-changes triggered in the system during the past 90 days using the audit logs described below.",
+  "source": "audit-logs"
+ },
+ {
+  "id": "s5-rich-b01",
+  "section": 5,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-rich-1",
+  "prompt": "Which field type is replacing Text with formatting?",
+  "options": [
+   "Paragraph",
+   "Descriptive text",
+   "Rich text",
+   "Single line text"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Rich text replaces Text with formatting, with a Convert to rich text button.",
+  "distractors": {
+   "0": "Paragraph allows lines but no formatting.",
+   "1": "Descriptive text holds instructions only.",
+   "3": "Single line text has no formatting."
+  },
+  "quote": "The Rich text field type is replacing the Text with formatting field type.",
+  "source": "design-a-form"
+ },
+ {
+  "id": "s5-rich-b02",
+  "section": 5,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-rich-2",
+  "prompt": "What happens when you merge a column with a formatted text field?",
+  "options": [
+   "Formatting is removed",
+   "The merge is blocked",
+   "The field shows as HTML code",
+   "A forced line break is added"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Tile type fields add a forced line break in merged columns.",
+  "distractors": {
+   "0": "The doc does not say formatting is removed.",
+   "1": "Merging still works.",
+   "2": "It renders as a tile, not raw code."
+  },
+  "quote": "When one or both of the columns display a tile type field, a forced line-break is automatically introduced in the merged column.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-img-b01",
+  "section": 5,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-img-1",
+  "prompt": "Where does an Image widget on a custom form show?",
+  "options": [
+   "Details area and Edit box",
+   "Lists and reports",
+   "Home and Summary",
+   "Every view column"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Image widgets show only in the Details area and the new Edit box.",
+  "distractors": {
+   "1": "They do not render in lists or reports.",
+   "2": "Home and Summary do not show them.",
+   "3": "You cannot add them as a view column."
+  },
+  "quote": "Users who work with the object the custom form is attached to can see the image, PDF, or video only in the following areas:",
+  "source": "design-a-form"
+ },
+ {
+  "id": "s5-img-b02",
+  "section": 5,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-img-2",
+  "prompt": "How do you show an image in a report column?",
+  "options": [
+   "Add the Image widget column",
+   "Text mode with image.valuefield",
+   "Use a Rich text field",
+   "Set valueformat=image"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Text mode image lines turn a URL field into a picture.",
+  "distractors": {
+   "0": "Image widgets do not show in reports.",
+   "2": "Rich text is for formatted text.",
+   "3": "There is no valueformat=image."
+  },
+  "quote": "You can replace the name of an object in a view with an image using text mode.",
+  "source": "view-display-image-in-view"
+ },
+ {
+  "id": "s5-img-b03",
+  "section": 5,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-img-3",
+  "prompt": "Why avoid images uploaded to Workfront in a view?",
+  "options": [
+   "They show too small",
+   "They need a Plan license",
+   "Their access key expires",
+   "They export as PDF"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Images in Workfront are not public and their access key expires.",
+  "distractors": {
+   "0": "Images show at actual resolution.",
+   "1": "Licenses are not the issue.",
+   "3": "Export format is not the problem."
+  },
+  "quote": "Because images stored in Workfront are not publicly available and have an access key that expires after a period of time, these images stop displaying in the view over time.",
+  "source": "view-display-image-in-view"
+ },
+ {
+  "id": "s5-multi-b01",
+  "section": 5,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-multi-1",
+  "prompt": "Which field types are hard to chart and group in reports?",
+  "options": [
+   "Radio buttons, Single-select",
+   "Single line text, Paragraph",
+   "Date, Number",
+   "Checkbox Group, Multi-Select Dropdown"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Fields with multiple selections are difficult to chart and group.",
+  "distractors": {
+   "0": "These hold only one choice.",
+   "1": "Text fields hold one value.",
+   "2": "Dates and numbers group fine."
+  },
+  "quote": "Fields that allow multiple selections, such as the Checkbox Group and Multi-Select Dropdown, are difficult to chart and group in reports.",
+  "source": "design-a-form"
+ },
+ {
+  "id": "s5-multi-b02",
+  "section": 5,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-multi-2",
+  "prompt": "How can you group a report by a multi-select field?",
+  "options": [
+   "Only by using text mode",
+   "In the standard grouping",
+   "Not possible at all",
+   "Only with a chart"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Grouping by a multi-select field works only in text mode.",
+  "distractors": {
+   "1": "The standard grouping cannot group by multi-select fields.",
+   "2": "It is possible in text mode.",
+   "3": "Charts depend on groupings, not the other way."
+  },
+  "quote": "You can group by the value in a multi-select custom field in a Adobe Workfront report only by using text mode.",
+  "source": "grouping-by-multi-select-custom-field"
+ },
+ {
+  "id": "s5-multi-b03",
+  "section": 5,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-multi-3",
+  "prompt": "A report uses a text mode grouping. Can you chart it?",
+  "options": [
+   "Yes, any chart",
+   "No, you cannot chart it",
+   "Only a pie chart",
+   "Only a gauge chart"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You cannot chart a report that uses a text-mode grouping.",
+  "distractors": {
+   "0": "Charts are blocked for text mode groupings.",
+   "2": "No chart type is allowed.",
+   "3": "The gauge needs no grouping but is not the answer here."
+  },
+  "quote": "You cannot chart a report that uses a text-mode grouping.",
+  "source": "grouping-by-multi-select-custom-field"
+ },
+ {
+  "id": "s5-multi-b04",
+  "section": 5,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L5-multi-4",
+  "prompt": "Filter Not Equal A on a checkbox field. Which objects still show?",
+  "options": [
+   "Objects with only A",
+   "No objects with A",
+   "Objects with A and B",
+   "Only objects with C"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Not Equal A removes only objects with just A selected.",
+  "distractors": {
+   "0": "Objects with only A are removed.",
+   "1": "Objects with A plus another option remain.",
+   "3": "B or C objects also show."
+  },
+  "quote": "If you create a filter with a qualifier for Not Equal for option A, it will only filter out objects with only A selected, but if A and B are selected, those objects still display in the report.",
+  "source": "filters-overview"
+ },
+ {
+  "id": "s5-merge-001",
+  "section": 5,
+  "objective": 1,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A PMO lead builds a Work Item report and wants the Task Name and Issue Name to show in one column called Work Item. She plans to add sharecol=true in text mode without adding a separator column for a line break. Why is this approach a good fit here?",
+  "options": [
+   "A merged column without a line break keeps conditional formatting from both columns",
+   "A work item is either a task or an issue, so the two values never appear on one row together",
+   "Columns merged without a line break also stay merged when the view is exported to Excel",
+   "Merging without a line break is the only way to merge columns that use the viewalias attribute"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Merging without a line break is the recommended approach when the two columns can never both hold a value for the same record. A Work Item is always either a task or an issue, so the values never run together.",
+  "distractors": {
+   "0": "When merged columns have different formatting, only the formatting of the first column is kept.",
+   "2": "Merged columns are split back into separate columns in an Excel or Tab Delimited export.",
+   "3": "viewalias limits merging in general. Adobe advises avoiding it, or putting it last in the column."
+  },
+  "quote": "This approach is recommended when you merge two columns that can never show a value for the same record at the same time.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "s5-wild-001",
+  "section": 5,
+  "objective": 2,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "Twelve department heads each need a project report that shows only the projects of their own Home Group. Most of them belong to several groups. The admin wants to build and maintain a single report. Which filter rule meets the requirement?",
+  "options": [
+   "Group ID Equals $$USER.otherGroupIDs",
+   "Group ID Equals $$USER.homeGroupID",
+   "Team ID Equals $$USER.homeTeamID",
+   "Company ID Equals $$USER.companyID"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "$$USER.homeGroupID resolves to the Home Group of whoever is logged in, so one shared report returns different results for each department head.",
+  "distractors": {
+   "0": "$$USER.otherGroupIDs includes all groups on the user's profile, not only the Home Group, so users in several groups would see too much.",
+   "2": "Teams and groups are different objects. A project's group is not the user's Home Team.",
+   "3": "$$USER.companyID filters by the user's company, not by their group."
+  },
+  "quote": "For example, filtering for $$USER.homeGroupID in a project report retrieves only projects associated with the Home Group of the user who is logged in.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "s5-parent-001",
+  "section": 5,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A resource manager wants a task report that lists only standalone working tasks: tasks that have no parent task and no children of their own. Which text mode filter returns exactly that list?",
+  "options": [
+   "numberOfChildren=0, numberOfChildren_Mod=eq",
+   "parentID_Mod=notblank",
+   "numberOfChildren=0, numberOfChildren_Mod=eq, parentID_Mod=isblank",
+   "numberOfChildren=0, numberOfChildren_Mod=eq, parentID_Mod=notblank"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "No children (numberOfChildren=0) combined with no parent (parentID_Mod=isblank) returns tasks that are neither parents nor children: standalone working tasks.",
+  "distractors": {
+   "0": "This returns all working tasks, including children of other tasks.",
+   "1": "This returns child tasks, some of which can be parents themselves.",
+   "3": "This returns child tasks with no children, which are not standalone because they have a parent."
+  },
+  "quote": "This pulls a report for all tasks in your system that have no parents nor children. These are standalone working tasks.",
+  "source": "filter-parent-task-filter"
+ },
+ {
+  "id": "s5-chart-001",
+  "section": 5,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "Which chart type can you add to a Workfront report that has no grouping?",
+  "options": [
+   "Gauge chart",
+   "Pie chart",
+   "Line chart",
+   "Bubble chart"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Most charts need the report results to be grouped first. The gauge chart is the only exception.",
+  "distractors": {
+   "1": "A pie chart uses the grouping for its wedges, so it needs a grouping.",
+   "2": "A line chart needs a grouping like the other chart types.",
+   "3": "A bubble chart needs a grouping like the other chart types."
+  },
+  "quote": "The only chart that can be added without a grouping is a gauge chart.",
+  "source": "add-chart-report"
+ }
+]

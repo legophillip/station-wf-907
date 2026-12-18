@@ -1,0 +1,551 @@
+[
+ {
+  "id": "L1-share-3",
+  "section": 1,
+  "objective": 1,
+  "term": "View, Contribute and Manage",
+  "plain": "When you share an object, you pick one of three permission levels: View, Contribute or Manage. View lets the person see the object, add documents and share it. Contribute adds things like logging hours, editing custom forms and making assignments, and it is only offered for projects, tasks and issues. Manage adds deleting the object and managing its finances.",
+  "fact": "When sharing an object with someone in the system, you can grant the recipient any of the following permissions: view, contribute, and manage.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-share-1",
+  "section": 1,
+  "objective": 1,
+  "term": "Share permissions vs Access Level",
+  "plain": "Two things decide what a user can do with an object: their Access Level and the permissions shared with them on that object. The Access Level, set by the Workfront administrator, is the ceiling. Sharing can never give someone more than it allows, so a user with View access to Projects can't get Manage on a project.",
+  "fact": "You cannot share an object with a permission level higher than the access level of a user.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-share-4",
+  "section": 1,
+  "objective": 1,
+  "term": "Share at your own level or lower",
+  "plain": "Anyone with at least View permission on an object can share it, and you don't have to be a Workfront administrator. But you can only pass on the permission level you have yourself, or a lower one. If you only have Contribute on a project, you can't give someone else Manage on it.",
+  "fact": "You can share only the same level or a lower level of permissions you have on the object.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-share-5",
+  "section": 1,
+  "objective": 1,
+  "term": "Share access in the Access Level",
+  "plain": "You can always share objects that you created. For objects someone else created, you need two things: the Share setting for that object type in your Access Level, and share permission on the object itself. A Workfront administrator can add or remove permissions on any object for all users, without owning it.",
+  "fact": "When you are not the creator of the object, you must have Share access on the object that you want to share in your access level in addition to Share permissions on the object.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-share-6",
+  "section": 1,
+  "objective": 1,
+  "term": "Who you can share with",
+  "plain": "You can share objects with active users, Job Roles, Teams, Groups and Companies. One object can be shared with at most 100 of these entities. To stay under that limit and keep access easy to manage, Adobe recommends sharing with Groups, Teams or Companies instead of many single users.",
+  "fact": "You can share an object with up to 100 entities (users, teams, groups, job roles, companies).",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-share-2",
+  "section": 1,
+  "objective": 1,
+  "term": "Inherited permissions",
+  "plain": "Permissions flow down the object hierarchy. If you share a project with someone, they get the same permission on all tasks and issues in that project by default. These are called inherited permissions, and they save you from sharing every task one by one.",
+  "fact": "Permissions in Workfront are inherited hierarchically. This means that if you are granting permissions to a user on a parent object, they gain the same permissions on the children objects associated with it by default.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-share-7",
+  "section": 1,
+  "objective": 1,
+  "term": "Removing inherited permissions",
+  "plain": "You can't share a project with Contribute and at the same time block that permission on its tasks and issues. To give a user less on child objects, you must remove the Inherited Permissions from those objects by hand and then set the user's permissions on each one. For documents, the Workfront administrator can also turn off inherited permissions in the access level.",
+  "fact": "If you do not want the user to have Contribute permissions to child objects associated with the project, you must manually remove the Inherited Permissions from the objects and then adjust the permissions for the individual user, including any Advanced Settings.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-share-8",
+  "section": 1,
+  "objective": 1,
+  "term": "Make this visible system-wide",
+  "plain": "Make this visible system-wide lets every user with a Workfront account find and view the object in searches. It does not reach users with a Contributor or Requestor license, so share with those users one by one instead. Make this public to external users is a different option: anyone with the link can view the object, even without an account.",
+  "fact": "Users with Contributor or Requestor licenses cannot see projects, filters, views, groupings, or any objects that are shared system-wide, even if this setting is enabled.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-share-9",
+  "section": 1,
+  "objective": 1,
+  "term": "Sharing financial data",
+  "plain": "Access to financial data is set in the Access Level. If your access level can't see financial data, you can't give others access that would show it to them. That includes sharing a project that shows financial data, or editing an access level so it can view financial data.",
+  "fact": "A user whose access level doesn't allow access to financial data cannot grant access that would allow others to view financial data.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-status-3",
+  "section": 1,
+  "objective": 2,
+  "term": "System-level vs group-level statuses",
+  "plain": "Workfront comes with built-in statuses: 9 for projects, 3 for tasks and 10 for issues. A Workfront administrator can add custom system-level statuses that everyone in the instance uses. Group administrators can add group-level statuses that only their groups use. Use a system status for a process the whole company shares, and a group status for one department's own workflow.",
+  "fact": "You can create system-level statuses used by everyone in your Workfront instance, or group-level statuses used only by certain groups.",
+  "source": "statuses-overview"
+ },
+ {
+  "id": "L1-status-1",
+  "section": 1,
+  "objective": 2,
+  "term": "Group status",
+  "plain": "A group status is a custom status that a group administrator creates for a group they manage. It avoids filling the whole system with dozens of company-wide statuses that only one department needs. Administrators of the groups above, and Workfront administrators, can also create statuses for the group.",
+  "fact": "As a group administrator, you can create custom statuses for a group that you manage. This helps to eliminate the need for dozens of company-wide custom statuses and allows more autonomy in your group hierarchies.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "L1-status-4",
+  "section": 1,
+  "objective": 2,
+  "term": "Group statuses need the project's Group",
+  "plain": "A group status is offered on a project only when that group is set in the project's Group field. You set the Group under Project association when you edit the project. If you move the project to a different group, the project status reloads and could change.",
+  "fact": "Users can use the custom status only if the group where the status resides is associated with the project.",
+  "source": "use-custom-statuses-as-default-statuses-group"
+ },
+ {
+  "id": "L1-status-5",
+  "section": 1,
+  "objective": 2,
+  "term": "Locked and unlocked system-level statuses",
+  "plain": "A Workfront administrator can lock or unlock each custom system-level status. A locked status is the same for everyone, and group administrators can only change its display order. An unlocked status lets group administrators change its attributes or delete it for their groups. Lock a status when every department must follow the same workflow.",
+  "fact": "When a status is locked, it's available to all users in the system. Though you can edit or delete a status that you lock, group administrators can't do so for their groups; they can change only its display order in the Status list.",
+  "source": "lock-or-unlock-a-custom-system-level-status"
+ },
+ {
+  "id": "L1-status-2",
+  "section": 1,
+  "objective": 2,
+  "term": "Lock for all groups",
+  "plain": "Lock for all groups is a setting on a group status. While it is on, the group and all its subgroups can see and use the status, and lower group administrators can't customize it. Turn it off if subgroup administrators should be able to adapt the status. When you edit a locked status, the change reaches every subgroup that inherited it.",
+  "fact": "If you leave this option enabled, the users in your group and its subgroups can see and use the status and group administrators cannot customize it for lower subgroups.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "L1-status-6",
+  "section": 1,
+  "objective": 2,
+  "term": "How subgroups inherit statuses",
+  "plain": "A new subgroup inherits the locked system-level statuses and the unlocked statuses that the group above it has at that moment. An unlocked status added to the parent group later does not reach subgroups that already exist. If someone then locks that status, it is pushed down to all subgroups.",
+  "fact": "After a subgroup is created, unlocked statuses that are created in the groups above it are not included in the subgroup's status list.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "L1-status-7",
+  "section": 1,
+  "objective": 2,
+  "term": "Equates With",
+  "plain": "Every custom status equates with a built-in Workfront status, for example a status named Done equates with Complete. Equates With decides how the status behaves in the system. Equates With and the Key can't be changed after you save the status. On an existing status you can only edit the name, description and color.",
+  "fact": "Every status must equate with one of these options because this determines how the status functions.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "L1-status-8",
+  "section": 1,
+  "objective": 2,
+  "term": "Group statuses in Agile views",
+  "plain": "Group statuses have one big limit. When you look at a project in an Agile view, only default statuses and custom locked statuses are shown. If a team works with an Agile view of its projects, a custom group status will not show up there.",
+  "fact": "Custom group statuses can't be displayed on a project when viewing the project in an Agile view.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "L1-status-9",
+  "section": 1,
+  "objective": 2,
+  "term": "One custom status for many groups",
+  "plain": "If several groups need the same custom status, you don't have to build a group status in each one. A Workfront administrator can create one system-wide status and turn on Hide Status in the groups that don't need it. A group administrator can do the same in their own hierarchy: create the status in a higher group and hide it in the subgroups that don't need it.",
+  "fact": "If you are a Workfront administrator, you can create a custom status for multiple groups by creating a system-wide status, then hiding that status from any groups that don't need it.",
+  "source": "create-or-edit-a-group-status"
+ },
+ {
+  "id": "L1-ks-3",
+  "section": 1,
+  "objective": 3,
+  "term": "Kick-Start import steps",
+  "plain": "Kick-Starts let a Workfront administrator import many records at once from Excel. In Setup, go to System > Import Data (Kick-Starts), export a template for the object types you need, fill in the spreadsheet and import it back. Imports run in the background, and there is no record limit.",
+  "fact": "Kick-Starts are specially formatted Excel workbooks that you can populate with data you want to import into Workfront.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "L1-ks-1",
+  "section": 1,
+  "objective": 3,
+  "term": "Kick-Starts",
+  "plain": "Kick-Starts can only create new records. They never update or change records that already exist in Workfront. Every row you want to import needs isNew set to TRUE, and rows with FALSE are skipped. If Workfront says the file was correct but nothing was imported, check isNew first.",
+  "fact": "isNew must be TRUE because you can only import new data with a Kick-Start. You cannot Modify existing data via Kick-Start.",
+  "source": "frequently-asked-questions-about-kick-starts"
+ },
+ {
+  "id": "L1-ks-4",
+  "section": 1,
+  "objective": 3,
+  "term": "The isNew column",
+  "plain": "The isNew column tells Workfront what to do with each row. TRUE imports the row as a new object, and FALSE ignores it. The value is case sensitive, so it must be written in capital letters. If you export a template with existing data, the existing objects are already marked FALSE.",
+  "fact": "If the object you are importing is new, type TRUE to import the data in the row. This value is case sensitive and it must always be in all-upper case letters",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "L1-ks-5",
+  "section": 1,
+  "objective": 3,
+  "term": "The ID column",
+  "plain": "Each row is one object and needs a value in the ID column. For new objects you type any number, such as 1, 2 and 3, as long as it is unique in the spreadsheet. Existing objects are referenced by their GUID, the alphanumeric ID that Workfront gave them. You can find a GUID by adding the ID column to a report.",
+  "fact": "If the object you are importing is new (and you typed TRUE in the isNew column), type any number for the ID. This number must be unique in the spreadsheet.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "L1-ks-2",
+  "section": 1,
+  "objective": 3,
+  "term": "Kick-Start template layout",
+  "plain": "A Kick-Start file only works if you keep the template's structure. Don't delete the empty first row, and don't rename, delete or reorder the column headers. The sheet names must stay correct too. Fields shown in bold are required, unless the system preferences give them a default value.",
+  "fact": "The file needs to have one empty row before the headers of your data start.",
+  "source": "frequently-asked-questions-about-kick-starts"
+ },
+ {
+  "id": "L1-ks-6",
+  "section": 1,
+  "objective": 3,
+  "term": "Group ID on project imports",
+  "plain": "Every project in a Kick-Start needs a group in the setGroupID column. For an existing group, use its GUID. For a group you create in the same file, add the GROUP sheet with isNew set to TRUE, and use the number from that sheet's ID column as the setGroupID.",
+  "fact": "When you import a project, you must indicate a Group ID.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "L1-ks-7",
+  "section": 1,
+  "objective": 3,
+  "term": "Custom data in a Kick-Start",
+  "plain": "To fill custom fields, add one column per field, named DE: followed by the field name as it appears in Workfront, for example DE:Departments. Put the GUID of the custom form in the setCategoryID column. For fields with several values, such as checkboxes, separate the values with the | character, for example A|D.",
+  "fact": "In the column setCategoryID, type the GUID of the existing custom form on which this custom field resides. This field is required when importing custom data.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "L1-ks-8",
+  "section": 1,
+  "objective": 3,
+  "term": "Attribute Name Substitution",
+  "plain": "Instead of copying IDs between sheets, you can point to an object by name by changing the column header, for example to #setGroupID GROUP name. This only works for records that already exist in Workfront. For objects created in the same import, you still use the ID numbers from the other sheet.",
+  "fact": "The option to use Attribute Name Substitution is limited to references for existing records only. You cannot use name substitution for objects you are creating in the same import.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "L1-ks-9",
+  "section": 1,
+  "objective": 3,
+  "term": "Dates and wildcards in a Kick-Start",
+  "plain": "Workfront reads most date formats, and MM/DD/YYYY is the most common. Date columns must be formatted as dates in Excel, otherwise the import fails. You can also use wildcards: $$TODAY and $$NOW on date fields, and $$USER.ID to link a record to the person running the import.",
+  "fact": "However, you must ensure that the date column in the spreadsheet is formatted as a date. The import will fail if the column is formatted as general, a number, or text.",
+  "source": "import-data-via-kickstarts"
+ },
+ {
+  "id": "L1-auto-3",
+  "section": 1,
+  "objective": 4,
+  "term": "Create users in the Adobe Admin Console",
+  "plain": "Sign-on to Workfront runs through Adobe IMS and the Adobe Admin Console. When your organization uses SSO, Adobe recommends creating users and giving them Workfront in the Admin Console, not in Workfront. Afterwards you set their job roles, groups, teams and access levels in Workfront. Without SSO you can add users directly in Workfront and set the access level while you create them.",
+  "fact": "If your organization uses Single Sign-on (SSO), we recommend creating users and assigning them to Workfront in the Adobe Admin Console.",
+  "source": "admin-console"
+ },
+ {
+  "id": "L1-auto-4",
+  "section": 1,
+  "objective": 4,
+  "term": "Automatic assignment rules",
+  "plain": "Admin Console administrators can set up automatic assignment rules. These rules give Adobe products, such as Workfront, to users automatically, so nobody has to assign each new person by hand. Workfront still has to be ready for those users, which the next cards cover.",
+  "fact": "Adobe Admin Console administrators can set up automatic assignment rules to automate the process of assigning Adobe products to users in their organization.",
+  "source": "admin-console"
+ },
+ {
+  "id": "L1-auto-1",
+  "section": 1,
+  "objective": 4,
+  "term": "Auto-provisioning and the Request license",
+  "plain": "Auto-provisioning creates a Workfront user automatically the first time a new person signs in. By default it gives them the Request license type. If no access level with a Request license exists, Workfront can't give the user an access level and they get the error \"Expect one user but found 0\". The fix is to create a basic access level with a Request license and have the user log in again.",
+  "fact": "By default, auto-provisioning uses the Request license type. When no access levels with a Request license exists, the system cannot assign the user an access level.",
+  "source": "error-auto-provisioned-user-cant-log-in"
+ },
+ {
+  "id": "L1-auto-2",
+  "section": 1,
+  "objective": 4,
+  "term": "Map user attributes",
+  "plain": "With SSO you can map user attributes, so values from your identity provider fill Workfront user fields. You set this in Setup > System > Single Sign-On (SSO), on the Adobe tab. Mapped attributes are applied every time the user signs in, so a manual change in Workfront is overwritten if the identity provider still has the old value.",
+  "fact": "Attributes that are mapped are applied each time a user signs in via single-sign on.",
+  "source": "map-user-attributes"
+ },
+ {
+  "id": "L1-auto-5",
+  "section": 1,
+  "objective": 4,
+  "term": "Test attribute mappings in a sandbox",
+  "plain": "Mappings run at every sign-in, so one mistake can affect many users at once. Adobe's best practice is to test new mappings in a Preview sandbox or a Customer Refresh (CR) sandbox first. Test with both an administrator and a non-administrator account to confirm the mapping works.",
+  "fact": "Always test in a Preview sandbox or a Customer Refresh (CR) sandbox.",
+  "source": "map-user-attributes"
+ },
+ {
+  "id": "L1-auto-6",
+  "section": 1,
+  "objective": 4,
+  "term": "The Always rule in a mapping",
+  "plain": "A mapping can have several rules for one Workfront field, each with an operator such as Always, Is Truthy or Is Falsy. Each rule applies either an identity provider attribute or a constant value. Any rule below an Always rule is ignored, so an Always rule must be the last one in the list.",
+  "fact": "Any rule below an Always rule will be ignored. If you have an Always rule, you must move it to the bottom of the list of rules.",
+  "source": "map-user-attributes"
+ },
+ {
+  "id": "L1-auto-7",
+  "section": 1,
+  "objective": 4,
+  "term": "GUID user names",
+  "plain": "An auto-provisioned user gets a GUID, a long random string, as their user name. Users often type their email address instead and get an incorrect user name error. Adobe recommends first changing the user name to the user's Workfront email address. With SSO, only a Workfront system administrator can change a user's password.",
+  "fact": "When you create users through auto provisioning, Adobe Workfront assigns them a GUID (Globally Unique Identifier) for a user name.",
+  "source": "change-pw-auto-provisioned-user"
+ },
+ {
+  "id": "L1-auto-8",
+  "section": 1,
+  "objective": 4,
+  "term": "Admin Console limits",
+  "plain": "Some user settings depend on the Admin Console. A user's Home Group is based on the user who created them, and you can't change that in the Admin Console. The System Administrator access level can only be edited in the Admin Console. Deactivating a user in Workfront does not deactivate them in the Admin Console.",
+  "fact": "The user Home Group is determined based on the user who created them. This is not customizable from within the Admin Console.",
+  "source": "admin-console"
+ },
+ {
+  "id": "L1-team-2",
+  "section": 1,
+  "objective": 5,
+  "term": "Groups vs Teams",
+  "plain": "Groups and Teams are both collections of users, but they have different jobs. Use Groups to match the department structure, such as a Finance group. Use Teams for the day-to-day working units inside a department, such as Payroll or Accounts Payable. Only a Workfront administrator can create a group, while any Standard or Plan license user can create a team.",
+  "fact": "We recommend that you configure groups to match your departmental structure.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "L1-team-3",
+  "section": 1,
+  "objective": 5,
+  "term": "Home Group and Home Team",
+  "plain": "In the user's profile you set one Home Group and one Home Team, plus any number of other groups and teams. Every user must have a Home Group. The Home Group drives license counts and Layout Templates, and the Home Team drives team settings like the Done button. Adobe recommends keeping each user in a limited number of groups and teams to avoid confusion.",
+  "fact": "Although you can designate just one Home Group and one Home Team per user, each user can belong to an unlimited number of teams or groups.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "L1-team-4",
+  "section": 1,
+  "objective": 5,
+  "term": "Sharing with a group",
+  "plain": "Being in a group gives a user access to everything shared with that group. Sharing also flows down the group tree, so members of subgroups get the same access. When you share a project with a group, the people in its subgroups can open it too.",
+  "fact": "When you share an object with a group, all members of that group (including members of any subgroups) have access to the object.",
+  "source": "groups"
+ },
+ {
+  "id": "L1-team-1",
+  "section": 1,
+  "objective": 5,
+  "term": "Permissions through Groups and Teams",
+  "plain": "A user can get permission on an object in several ways: shared with them directly, or through a Group, Team, Job Role or Company they belong to. When these differ, the user always gets the highest one. To give one member less, remove the permission from the organizational unit and share with users one by one at the lower level.",
+  "fact": "If you grant Manage permissions to a Group of users on an object, and you grant View permissions to an individual user in that Group on the same object, the user has the highest level of permissions (Manage) granted through the Group membership on the object.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "L1-team-5",
+  "section": 1,
+  "objective": 5,
+  "term": "A project's Group",
+  "plain": "A project can be associated with one group to show which group owns it or does the work. This does not give the group's members any rights on the project. To give access, share the project with the group or with the users. The project's Group still matters, because it decides which group statuses the project can use.",
+  "fact": "This does not implicitly grant each member of the group rights to the project. In order to have rights to the project users must have the project shared with them.",
+  "source": "groups"
+ },
+ {
+  "id": "L1-team-6",
+  "section": 1,
+  "objective": 5,
+  "term": "Layout Templates and the Home Group",
+  "plain": "A Layout Template controls what users see in Workfront. When you assign one to a group, it applies to users who have that group as their Home Group. Being a member of the group as one of their other groups is not enough. Layout Templates can also be assigned to teams.",
+  "fact": "If a Layout Template is assigned to a Home Group, it is only visible to users assigned to that Home Group.",
+  "source": "home-groups"
+ },
+ {
+  "id": "L1-team-7",
+  "section": 1,
+  "objective": 5,
+  "term": "Assigning work to a team",
+  "plain": "Teams, unlike groups, can receive work. A Project Manager can assign a task or issue to a whole team when they don't know yet who will do it. Team members then see the work in Teams > Team Requests and can volunteer for it. A team can also be an approver in an Approval Process, which a group can't.",
+  "fact": "Once a team is created, the Project Manager can assign an entire team to a task instead of deciding on an individual or job role.",
+  "source": "teams-overview"
+ },
+ {
+  "id": "L1-team-8",
+  "section": 1,
+  "objective": 5,
+  "term": "Home Team and the Done button",
+  "plain": "The Done button can set a status automatically, and it is configured per team. Workfront uses the setting of the user's Home Team. If the user has no Home Team, it uses the setting of one of their other teams at random, or falls back to the system Resolved status for issues. Only system-level statuses can be linked to the Done button, not group statuses.",
+  "fact": "If the user has an assigned Home Team, a Workfront administrator or a user with a Standard or Plan license can configure the Done button to reflect certain statuses for team members.",
+  "source": "configure-the-done-button-for-issues"
+ },
+ {
+  "id": "L1-board-1",
+  "section": 1,
+  "objective": 6,
+  "term": "Workfront Boards",
+  "plain": "A board is a shared space with columns and cards that a team works on together. Showing task status is the most common use, but a card can stand for any item, person or idea. Columns can show a status or a category. You find boards in the Boards area of the Main Menu.",
+  "fact": "Adobe Workfront Boards are flexible tools that allow team collaboration by providing access to a shared board that contains columns and cards.",
+  "source": "boards-overview"
+ },
+ {
+  "id": "L1-board-2",
+  "section": 1,
+  "objective": 6,
+  "term": "Board templates and dynamic boards",
+  "plain": "When you create a board you pick a template: Basic, Kanban, Retrospective or Dynamic. A dynamic board fills itself with connected cards from the Workfront projects and assignments you select, and its columns follow status. It holds at most 700 tasks and 700 issues, and archived cards count toward that limit.",
+  "fact": "The card limit for dynamic boards is 700 tasks and 700 issues, for a total of 1,400 cards.",
+  "source": "create-edit-board"
+ },
+ {
+  "id": "L1-board-3",
+  "section": 1,
+  "objective": 6,
+  "term": "Ad hoc cards",
+  "plain": "A board can hold two kinds of cards. An ad hoc card is a quick card that lives only on the board and is not linked to any task or issue. It can stand for anything, like a person, an idea or a small piece of work. Use it for informal work that doesn't need to be tracked in a Workfront project.",
+  "fact": "The ad hoc cards on a board are not connected to work items in Adobe Workfront.",
+  "source": "add-card-to-board"
+ },
+ {
+  "id": "L1-board-4",
+  "section": 1,
+  "objective": 6,
+  "term": "Connected cards",
+  "plain": "A connected card is linked to an existing Workfront task or issue. Fields like name, assignees, status, planned completion date and documents sync in both directions. One task or issue can appear only once on a board, but it can be connected to many boards. Archived cards stop syncing until you restore them.",
+  "fact": "A single connected task or issue can only be added once per board. The same task or issue can be connected to multiple boards.",
+  "source": "connected-cards"
+ },
+ {
+  "id": "L1-board-5",
+  "section": 1,
+  "objective": 6,
+  "term": "Board members and owner",
+  "plain": "Boards are not shared like projects. People and teams must be added as members before they can see a board. The creator is the board owner, and only the owner can delete the board or change its filters. Only a system administrator or the current owner can make someone else the owner.",
+  "fact": "People and teams must be added to the board as members before they can view the board.",
+  "source": "add-members-to-board"
+ },
+ {
+  "id": "L1-board-6",
+  "section": 1,
+  "objective": 6,
+  "term": "Column policies",
+  "plain": "Each column can have policies that act when a card moves into it. Update field values automatically can set the card's status, add or override assignees, and add or override tags. It works the other way too: when a connected task's status changes in Workfront to match a column's status, the card moves to that column.",
+  "fact": "When a card is moved to a column with a policy, the card status is updated to the status defined in the policy. This applies to both ad hoc and connected cards.",
+  "source": "manage-board-columns"
+ },
+ {
+  "id": "L1-board-7",
+  "section": 1,
+  "objective": 6,
+  "term": "Work in Progress (WIP) limit",
+  "plain": "A Work in Progress (WIP) limit is a column policy that sets how many cards a column should hold. When the column has more cards than the limit, the counter at the top turns red. It is only a warning and does not stop anyone from adding more cards.",
+  "fact": "The WIP limit is simply a visual warning and does not restrict you from having more items in each column than the limit you set.",
+  "source": "manage-wip-limit-on-board"
+ },
+ {
+  "id": "L1-board-8",
+  "section": 1,
+  "objective": 6,
+  "term": "Intake column",
+  "plain": "An intake column pulls in tasks and issues as connected cards automatically, based on filters you define. It can serve as a Kanban backlog, or show issues as they arrive in a request queue. A board can have only one, it is always the left-most column, and it holds up to 300 tasks and 300 issues. Dynamic boards don't have an intake column.",
+  "fact": "Only one intake column is permitted on a board, and it always appears as the left-most column.",
+  "source": "add-intake-column-to-board"
+ },
+ {
+  "id": "L1-board-9",
+  "section": 1,
+  "objective": 6,
+  "term": "Custom fields on cards",
+  "plain": "In the board's Configure panel you choose which fields show on its cards. You can turn a field off, or hide it only on the condensed card view. Custom fields that already exist can be shown, but you can't build new custom fields inside a board. These choices apply only to the board you are working in.",
+  "fact": "You can also display custom fields that were previously created. You can't design and create new custom fields within a board.",
+  "source": "customize-fields-on-card"
+ },
+ {
+  "id": "L1-agile-1",
+  "section": 1,
+  "objective": 6,
+  "term": "Kanban vs Scrum",
+  "plain": "Agile teams in Workfront use one of two methods. Kanban teams move work across set statuses in a continuous flow with no start and end dates. Scrum teams move work from a backlog into iterations that have start and end dates. Boards don't force a method: WIP limits and an intake column help Kanban, while workstreams, iterations and a card list help Scrum.",
+  "fact": "There are no start and end dates when using the Kanban Agile methodology.",
+  "source": "create-an-agile-team"
+ },
+ {
+  "id": "L1-gadmin-1",
+  "section": 1,
+  "objective": 7,
+  "term": "Group administrator",
+  "plain": "In a large organization, the Workfront administrator can create a group for each department and let a group administrator run it. A group administrator manages the needs of their group, such as user membership, Layout Templates, custom data, statuses and preferences. This takes daily work off the Workfront administrators.",
+  "fact": "A group administrator can manage the needs of a group, such as user membership, layout templates, custom data, statuses, and preferences.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L1-gadmin-2",
+  "section": 1,
+  "objective": 7,
+  "term": "Every top-level group needs an admin",
+  "plain": "Every top-level group must have at least one group administrator. Subgroups don't need their own, because the admins of the groups above can manage them. A Workfront administrator or a group administrator can add more admins in the Group Administrators area of the group.",
+  "fact": "Every top-level group must have at least one group administrator.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L1-gadmin-3",
+  "section": 1,
+  "objective": 7,
+  "term": "Admin rights flow down to subgroups",
+  "plain": "A group can have up to 14 levels of subgroups. Administration flows down: an admin of a higher group can manage every subgroup below it, even without being named there. A subgroup admin's actions are limited to the groups they manage, so they can't manage the groups above.",
+  "fact": "All group administrators in the hierarchy above a subgroup have administrative rights to manage that subgroup.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L1-gadmin-4",
+  "section": 1,
+  "objective": 7,
+  "term": "License for group administrators",
+  "plain": "A group administrator needs a Plan license in the current model, or a Standard license in the new model. In the new packaging, some group features, such as group project preferences and group event notifications, also need a Prime plan or higher. Check both before you make someone a group admin.",
+  "fact": "Every group administrator is required to have a Plan license in the current pricing and packaging model",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L1-gadmin-5",
+  "section": 1,
+  "objective": 7,
+  "term": "Edit access to Users",
+  "plain": "Group administrators can log in as other users and reset passwords in the groups they manage, but only with the right access. Adobe recommends giving them Edit access to Users in their access level. To edit fields in a member's profile they also need User Admin (Group Users) under Fine-tune your settings.",
+  "fact": "We recommend that group administrators have Edit access to users so that they can perform the following tasks:",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L1-gadmin-6",
+  "section": 1,
+  "objective": 7,
+  "term": "Group admins need higher access",
+  "plain": "A group administrator can't view, modify or assign access levels that are higher than their own. If a user in the group has Edit on Teams and the group admin only has View, the admin can't work with that user's access level. The same applies to the Fine-tune your settings options.",
+  "fact": "Group admins must have higher permissions in all areas in the access level than those they manage.",
+  "source": "group-admin-access-level"
+ },
+ {
+  "id": "L1-gadmin-7",
+  "section": 1,
+  "objective": 7,
+  "term": "Assign groups, not users",
+  "plain": "Adobe's best practice is to assign Layout Templates, Schedules and Timesheet Profiles to groups or subgroups, not to single users. New members then get the right setup through their group, and the group admin keeps one assignment instead of many.",
+  "fact": "For better user management, consider assigning groups or subgroups instead of users to the following objects:",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L1-gadmin-8",
+  "section": 1,
+  "objective": 7,
+  "term": "Limits of group administration",
+  "plain": "Group administrators work inside limits set by the Workfront administrator. They can change group project, task, issue and timesheet preferences only after the Workfront administrator unlocks them for groups. Tasks such as creating job roles, viewing audit logs and Kick-Start imports stay with the Workfront administrator, who can also override group membership changes.",
+  "fact": "When a project preference, task or issue preference, or timesheets and hours preference is unlocked for groups throughout the system, edit that preference for groups you manage.",
+  "source": "group-administrators"
+ }
+]

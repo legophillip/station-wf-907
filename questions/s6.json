@@ -1,0 +1,2650 @@
+[
+ {
+  "id": "s6-appr-b01",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-1",
+  "prompt": "What starts an approval process on a task?",
+  "options": [
+   "Logging hours on the task",
+   "Assigning a new user",
+   "Adding a document",
+   "Changing to its linked status"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Each approval process is tied to a status; setting that status starts it.",
+  "distractors": {
+   "0": "Hours don't trigger approvals.",
+   "1": "Assignments don't trigger approvals.",
+   "2": "Document approvals are separate from work item approvals."
+  },
+  "quote": "Each approval process corresponds to a certain work item status in the Workfront system.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b02",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-1",
+  "prompt": "While waiting for approval, which status shows?",
+  "options": [
+   "On Hold",
+   "Awaiting Review",
+   "Ready for Printing - Pending Approval",
+   "Ready for Printing"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "During the approval, the status shows with '- Pending Approval' added.",
+  "distractors": {
+   "3": "The new status is set only after approval.",
+   "0": "On Hold is a different status.",
+   "1": "Awaiting Review is not the pending label."
+  },
+  "quote": "During the approval process, when they are deliberating whether to approve it or not, the status of the projects displays as Ready for Printing - Pending Approval.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b03",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-2",
+  "prompt": "Can a single-use approval process be reused on another task?",
+  "options": [
+   "Only by a Workfront administrator",
+   "No, only on its own item",
+   "Yes, within the same project",
+   "Yes, within the same group"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A single-use approval process only affects the item it was created for.",
+  "distractors": {
+   "2": "Even in the same project it can't be reused.",
+   "3": "Group-level global approvals are the reusable group option.",
+   "0": "Admins also can't reuse it."
+  },
+  "quote": "You can use a single-use approval process only once for the specific item for which it was created.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b04",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-2",
+  "prompt": "Who can create a single-use approval on an item?",
+  "options": [
+   "A user with Manage permissions",
+   "Only the Workfront administrator",
+   "Any user with View permissions",
+   "Only the project sponsor"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Manage permissions to the object are enough to attach a single-use approval.",
+  "distractors": {
+   "1": "Admins can, but they are not the only ones.",
+   "2": "View permissions are not enough.",
+   "3": "Sponsors don't have special rights here."
+  },
+  "quote": "you can create and attach a single-use approval process to it when you have Manage permissions to the object for which you want to attach the approval process.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b05",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-3",
+  "prompt": "Which approval type is reusable but only for one group?",
+  "options": [
+   "System-level global approval process",
+   "Single-use approval process",
+   "Legacy document approval",
+   "Group-level global approval process"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Group-level global approvals are reusable within one group.",
+  "distractors": {
+   "0": "System-level ones are for the whole system.",
+   "1": "Single-use ones are not reusable.",
+   "2": "That is for documents, not work items."
+  },
+  "quote": "A group administrator with administrative access to approval processes can create a group-level global approval process for use only by a certain group that they manage.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-grpchg-b01",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-grpchg-1",
+  "prompt": "A project changes group. Its group approval becomes:",
+  "options": [
+   "Deleted from the project",
+   "Unchanged",
+   "A single-use approval process",
+   "A system-level approval process"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Attached group-level approvals become single-use and their status maps to the new group.",
+  "distractors": {
+   "3": "It does not become system-wide.",
+   "0": "It stays on the project as single-use.",
+   "1": "It changes to single-use."
+  },
+  "quote": "Becomes a single-use approval process and the status associated with it updates to match a similar status for the new group.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s6-grpchg-b02",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-grpchg-1",
+  "prompt": "Best step before changing a project's group?",
+  "options": [
+   "Reassign the project owner",
+   "Remove group-level approvals first",
+   "Delete the project's tasks",
+   "Recalculate the timeline"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Removing group-level approvals first avoids status conflicts and errors.",
+  "distractors": {
+   "2": "Tasks don't need to be deleted.",
+   "3": "Timeline recalculation doesn't fix approvals.",
+   "0": "The owner has no effect on approval conflicts."
+  },
+  "quote": "Consider removing the group-level approval processes on the project, or its tasks or issues before updating the group of the project.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s6-grpchg-b03",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-grpchg-2",
+  "prompt": "A group approval is changed to All groups. Effect on items?",
+  "options": [
+   "No change to attached items",
+   "Items get single-use copies",
+   "Approvals are removed",
+   "Items need re-approval"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "It becomes system-wide; projects, tasks and issues using it don't change.",
+  "distractors": {
+   "1": "Single-use copies happen when moving to another group.",
+   "2": "Nothing is removed.",
+   "3": "No new approval round is needed."
+  },
+  "quote": "When someone changes the Group option in a group-specific approval process to \"All groups,\" the approval process becomes system-wide and the following occurs:",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s6-ms-b01",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-ms-1",
+  "prompt": "What is the sum of all predefined milestones called?",
+  "options": [
+   "Baseline",
+   "Project template",
+   "Approval path",
+   "Milestone path"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Predefined milestones together form a milestone path.",
+  "distractors": {
+   "0": "A baseline is a snapshot of the project.",
+   "1": "A template is a reusable project plan.",
+   "2": "Approval paths are part of approval processes."
+  },
+  "quote": "The sum of all the predefined milestones is called a milestone path.",
+  "source": "create-milestone-path"
+ },
+ {
+  "id": "s6-ms-b02",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-ms-1",
+  "prompt": "What happens to projects when a milestone path is deleted?",
+  "options": [
+   "They are moved to a new path",
+   "Nothing, it is just archived",
+   "The path is removed from them",
+   "They keep a copy"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The path is removed from projects and its milestones from tasks; it can't be recovered.",
+  "distractors": {
+   "3": "No copy is kept.",
+   "0": "No replacement path is attached.",
+   "1": "Deleted milestones can't be recovered."
+  },
+  "quote": "The milestone path is removed from any project previously associated with it and all milestones are removed from the tasks associated with them.",
+  "source": "create-milestone-path"
+ },
+ {
+  "id": "s6-rate-b01",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rate-1",
+  "prompt": "A role has system, company and project rates. Which is used?",
+  "options": [
+   "The highest of the three",
+   "The project-level rate",
+   "The system-level rate",
+   "The company-level rate"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Workfront uses the job role's project-level billing rate when all three exist.",
+  "distractors": {
+   "2": "The system rate is used only without overrides.",
+   "3": "The company rate is overridden by the project rate.",
+   "0": "There is no 'highest rate' rule."
+  },
+  "quote": "If a job role is associated with a billing rate at the system level, the Company level, and the project level, Workfront calculates the revenue of the tasks using the billing rate of the job role at the project level, when it uses the job role rates.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-rate-b02",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rate-1",
+  "prompt": "Who can override a job role billing rate on a project?",
+  "options": [
+   "The project manager",
+   "Only the job role owner",
+   "Only the company owner",
+   "Only the billing approver"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Project managers can define a job role's billing rate at the project level.",
+  "distractors": {
+   "1": "Job roles have no owner role for rates.",
+   "2": "Company rates are set by the admin on the company.",
+   "3": "There is no billing approver role."
+  },
+  "quote": "As a project manager, you can define the billing rate for the same job role at the project level.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-rate-b03",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rate-2",
+  "prompt": "A company rate is updated. Does the project rate update?",
+  "options": [
+   "Yes, immediately",
+   "Yes, at the nightly recalc",
+   "Only for new tasks",
+   "No, re-attach the company first"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "You must remove the company, update its rate, then re-attach it to the project.",
+  "distractors": {
+   "0": "The project rate does not update automatically.",
+   "1": "Nightly timeline recalculation doesn't update rates.",
+   "2": "It is not limited to new tasks; it just doesn't update."
+  },
+  "quote": "If you need to update the Company billing rate, the rate on the project will not update automatically.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-bill-b01",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-bill-1",
+  "prompt": "How do you keep old hours at the old rate after an override?",
+  "options": [
+   "Lock the timesheet",
+   "Set the task to Complete",
+   "Add them to a Billed Billing Record",
+   "Create a project baseline"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Hours in a Billing Record marked Billed keep their original rate.",
+  "distractors": {
+   "3": "Baselines snapshot dates and costs, not rates.",
+   "0": "Timesheet status doesn't protect revenue.",
+   "1": "Task status doesn't protect revenue."
+  },
+  "quote": "In the case of Actual Revenue, the billing rates applied to hours that are added to a Billing Record which is marked as Billed, should not be affected by billing rate overrides that occur after the Billing Record has been billed.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-util-b01",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-util-1",
+  "prompt": "Which report compares planned and actual hours, cost and revenue?",
+  "options": [
+   "Resource Pools list",
+   "Utilization report",
+   "Workload Balancer",
+   "Portfolio Optimizer"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Utilization report shows progress, cost or revenue in one report.",
+  "distractors": {
+   "2": "The Workload Balancer manages assignments and allocations.",
+   "3": "Portfolio Optimizer ranks projects in a portfolio.",
+   "0": "Resource pools group resources; they're not a report."
+  },
+  "quote": "The Utilization report allows you to view the progress, cost, or revenue of a project, program, or portfolio in a single report. You can also compare revenue against cost.",
+  "source": "view-utilization-information"
+ },
+ {
+  "id": "s6-util-b02",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-util-1",
+  "prompt": "Where do Budgeted Hours in the Utilization report come from?",
+  "options": [
+   "Business Case or Resource Planner",
+   "Timesheets",
+   "Task Planned Hours",
+   "Billing Records"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Budgeted Hours come from Resource Budgeting in the Business Case or the Resource Planner.",
+  "distractors": {
+   "1": "Timesheets give actual hours.",
+   "2": "Task Planned Hours are Planned Hours, not Budgeted Hours.",
+   "3": "Billing Records group hours for billing."
+  },
+  "quote": "Budgeted Hours are populated from information available in the Resource Budgeting area of the Business Case or the Resource Planner",
+  "source": "view-utilization-information"
+ },
+ {
+  "id": "s6-util-b03",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-util-2",
+  "prompt": "Task revenue $200, project Fixed Revenue $100. Utilization shows?",
+  "options": [
+   "$300",
+   "$100",
+   "$0",
+   "$200"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The Utilization report shows only task revenue; Project Details would show $300.",
+  "distractors": {
+   "0": "$300 is what Project Details shows.",
+   "1": "$100 is only the Fixed Revenue.",
+   "2": "Task revenue is included."
+  },
+  "quote": "The Planned Revenue in the Utilization Report displays Planned Revenue associated only with the tasks in the project.",
+  "source": "view-utilization-information"
+ },
+ {
+  "id": "s6-role-b01",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-role-1",
+  "prompt": "Best practice for creating job roles?",
+  "options": [
+   "Create one per user",
+   "Create one per group",
+   "Base them on skill sets",
+   "Create one per job title"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Job roles represent skill sets, not titles.",
+  "distractors": {
+   "3": "Titles don't always reflect skills.",
+   "0": "That makes roles far too granular.",
+   "1": "Roles are global; use naming conventions instead."
+  },
+  "quote": "Job roles represent the skill set a user possesses to complete a task. Job titles don't always reflect the user's skill set or type of work they do.",
+  "source": "job-roles-bp"
+ },
+ {
+  "id": "s6-role-b02",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-role-1",
+  "prompt": "When is a second similar job role justified?",
+  "options": [
+   "When a user asks for one",
+   "When the billing rate differs",
+   "When the job title differs",
+   "When users are in other groups"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Similar roles are fine with a clear distinction, like a different billing rate.",
+  "distractors": {
+   "2": "Titles are not a reason for new roles.",
+   "3": "Use naming conventions for groups instead.",
+   "0": "A request alone is not a clear distinction."
+  },
+  "quote": "The billing rate is different. For example, a senior graphic designer may be billed at a different rate than a graphic designer.",
+  "source": "job-roles-bp"
+ },
+ {
+  "id": "s6-role-b03",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-role-2",
+  "prompt": "Who should template tasks be assigned to?",
+  "options": [
+   "Job roles",
+   "Named users",
+   "The template owner",
+   "The project sponsor"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Job roles on template tasks avoid staffing issues and help forecast resources.",
+  "distractors": {
+   "1": "Named users cause issues when people leave or change roles.",
+   "2": "The owner is not the right assignee for all tasks.",
+   "3": "Sponsors don't do the task work."
+  },
+  "quote": "Also, having job roles assigned to tasks helps you forecast your resource needs and assign work using Workfront's resource management tools.",
+  "source": "job-roles-bp"
+ },
+ {
+  "id": "s6-gadm-b01",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-1",
+  "prompt": "How many subgroup levels can exist under one group?",
+  "options": [
+   "Up to 5",
+   "Up to 25",
+   "No limit",
+   "Up to 14"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The docs allow up to 14 levels of subgroups under one group.",
+  "distractors": {
+   "0": "More than 5 levels are allowed.",
+   "1": "The limit is 14, not 25.",
+   "2": "There is a limit of 14."
+  },
+  "quote": "Up to 14 levels of subgroups can exist under one group.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-gadm-b02",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-1",
+  "prompt": "Group admins must have what, compared to the users they manage?",
+  "options": [
+   "A Workfront admin license",
+   "A Contribute license",
+   "Higher access",
+   "The same access level"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Group admins need higher access than those they manage to view or change them.",
+  "distractors": {
+   "3": "Same access is not enough.",
+   "0": "They don't need to be Workfront administrators.",
+   "1": "They need a Plan or Standard license."
+  },
+  "quote": "Group admins must have higher access than those they manage; otherwise, they will not be able to view or modify lower access levels.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-gadm-b03",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-2",
+  "prompt": "When can a group admin edit project preferences?",
+  "options": [
+   "Only for subgroups",
+   "After they are unlocked",
+   "Always, for their group",
+   "Never"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Preferences are locked by default; group admins edit them only once unlocked.",
+  "distractors": {
+   "2": "By default the preferences are locked.",
+   "3": "They can, once unlocked.",
+   "0": "Subgroups follow the same rule."
+  },
+  "quote": "When a project preference, task or issue preference, or timesheets and hours preference is unlocked for groups throughout the system, edit that preference for groups you manage.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-prompt-b01",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-prompt-1",
+  "prompt": "How do you edit a custom prompt's condition?",
+  "options": [
+   "Only in text mode",
+   "In the prompt at run time",
+   "In the report view",
+   "In the grouping"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Custom prompt conditions can only be edited in text mode.",
+  "distractors": {
+   "1": "You can't change custom prompt conditions when running.",
+   "2": "Views set columns, not prompts.",
+   "3": "Groupings don't hold prompt conditions."
+  },
+  "quote": "The condition of a custom prompt can only be edited using text mode.",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "s6-prompt-b02",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-prompt-2",
+  "prompt": "Can public link users run a report's prompts?",
+  "options": [
+   "Yes, if logged in",
+   "Yes, always",
+   "Only the default prompt",
+   "No, prompts don't apply"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Through the public share link, nobody can run the prompts, logged in or not.",
+  "distractors": {
+   "0": "Even logged-in users can't via the public link.",
+   "1": "Prompts are not available via the link.",
+   "2": "No prompt applies via the link."
+  },
+  "quote": "When you share a prompted report, both logged in and not logged in users viewing the report using the public share link cannot run the report using its prompts.",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "s6-share-b01",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-share-1",
+  "prompt": "Which option lets people without a license see a report?",
+  "options": [
+   "Only invited people can access",
+   "Share with a job role",
+   "Make this public to external users",
+   "Everyone in the system can view"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Making it public creates a URL anyone can open without a license.",
+  "distractors": {
+   "3": "This only covers Workfront users with report access.",
+   "0": "This limits access to invited users.",
+   "1": "Job roles are still Workfront users."
+  },
+  "quote": "Anyone with the URL can access the report, without having an Adobe Workfront license.",
+  "source": "share-report"
+ },
+ {
+  "id": "s6-share-b02",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-share-1",
+  "prompt": "Besides manual sharing, how else can a report get View rights?",
+  "options": [
+   "From the report owner's group",
+   "Inherited from a shared dashboard",
+   "From the report's grouping",
+   "From a Milestone path"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Reports inherit View permissions from a shared dashboard they are on.",
+  "distractors": {
+   "2": "Groupings don't grant permissions.",
+   "3": "Milestone paths don't grant permissions.",
+   "0": "Groups don't automatically share reports."
+  },
+  "quote": "Automatically by inheriting View permissions from a dashboard that contains the report which has been shared.",
+  "source": "share-report"
+ },
+ {
+  "id": "s6-appr-001",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "An approval step on a project is assigned to the Creative Director job role. Who can make a decision on that step?",
+  "options": [
+   "Only the user who added the Creative Director role to the Project Team",
+   "Any user in the system with Creative Director as their Primary Role",
+   "Any member of the Home Team of the project owner",
+   "Any user on the Project Team with Creative Director as their Primary or Other Role"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Approvals assigned to a job role can be decided by any Project Team member who holds that job role, either as Primary Role or as one of their Other Roles.",
+  "distractors": {
+   "0": "The decision is not tied to whoever added the role.",
+   "1": "The user must be on the Project Team, and Other Roles count too.",
+   "2": "That describes an approval assigned to a team, not to a job role."
+  },
+  "quote": "The role associated with the approval can be either their Primary Role or any Other Roles.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-grpappr-001",
+  "section": 6,
+  "objective": 4,
+  "type": "multi",
+  "difficulty": 3,
+  "prompt": "A project in the Brand group has a group-level approval process on the project itself, and the same group-level process is set as the Task Default Approval Process. The project owner changes the project's group to Digital. What happens? (Choose two.)",
+  "options": [
+   "The project's approval becomes a single-use approval process",
+   "The project's approval is removed and the project status resets to Planning",
+   "The Task Default Approval Process field is reset to N/A",
+   "The approval process is moved to the Digital group automatically",
+   "Existing task approvals are converted to system-level global approval processes"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "When the group of a project changes, approvals already attached to the project, tasks and issues become single-use approval processes, with the status matched to a similar status of the new group. Default approval fields such as Task Default Approval Process are reset to N/A.",
+  "distractors": {
+   "1": "The approval is kept as a single-use approval process, not removed.",
+   "3": "The global approval process keeps its group. Only the attached copy becomes single-use.",
+   "4": "Task approvals also become single-use approval processes, not system-level ones."
+  },
+  "quote": "Becomes a single-use approval process and the status associated with it updates to match a similar status for the new group.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s6-grpappr-002",
+  "section": 6,
+  "objective": 8,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A company is reorganizing, and 30 projects will move from the Events group to the Field Marketing group. The projects use group-level approval processes tied to Events group statuses. What should the Workfront administrator recommend before the group is changed?",
+  "options": [
+   "Lock the Events group statuses so they are inherited by the Field Marketing group",
+   "Remove the group-level approval processes from the projects, tasks and issues first",
+   "Convert the group statuses to system statuses so the approvals stay group-level",
+   "Create a Baseline on each project so the approvals can be restored after the move"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Changing the group can create a conflict between the approval statuses of the old group and the system-level statuses, which can cause errors. Adobe advises removing the group-level approval processes before updating the group.",
+  "distractors": {
+   "0": "Locked statuses flow down to subgroups only. Field Marketing is a separate group, so nothing is inherited.",
+   "2": "Changing statuses does not stop the attached approvals from conflicting when the group changes.",
+   "3": "A Baseline is a snapshot of dates and estimates. It does not store or restore approval processes."
+  },
+  "quote": "Consider removing the group-level approval processes on the project, or its tasks or issues before updating the group of the project.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s6-ms-001",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "A campaign has eight deliverable projects. Leadership wants a high-level view of where each one stands, using the same set of checkpoints. Which statement about designing the Milestone Path is correct?",
+  "options": [
+   "Each milestone should name a specific deliverable of one project",
+   "Milestones should match the task names of the first project template",
+   "The milestone steps must be general phases or stages of any project",
+   "Each project should get its own Milestone Path so its tasks can be mapped"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "One Milestone Path can be associated with many projects, so its milestones should be general phases that apply to any of them. Key tasks in each project are then associated with those milestones.",
+  "distractors": {
+   "0": "Deliverable-specific milestones would not fit the other projects that share the path.",
+   "1": "Milestones are general phases. Tasks are linked to them, so task names do not need to match.",
+   "3": "A separate path per project defeats the purpose of one shared view across all projects."
+  },
+  "quote": "Because you can associate a milestone path to multiple projects, the milestone steps must be general phases or stages of any project.",
+  "source": "create-milestone-path"
+ },
+ {
+  "id": "s6-rate-001",
+  "section": 6,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "Halfway through a client project, the project manager overrides the billing rate of the Consultant job role on the project from $120 to $140 an hour. The client agreed that the hours already logged stay at $120. Tasks use the Role Hourly Revenue Type. What must happen so the earlier hours keep the old rate?",
+  "options": [
+   "Create a Baseline before the override so Actual Revenue stays frozen",
+   "Include the earlier hours in a Billing Record and mark it as Billed",
+   "Turn off Recalculate Finance on the project until the project is closed",
+   "Change the Revenue Type of the completed tasks to Fixed Revenue"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Overriding the role rate recalculates Actual Revenue with the new rate. Only hours included in a Billing Record marked as Billed keep the rate they were billed at.",
+  "distractors": {
+   "0": "A Baseline is a snapshot for comparison. It does not stop Actual Revenue from being recalculated.",
+   "2": "Recalculate Finance is a manual action, not a setting that you can turn off, and changing the override already triggers recalculation of Actual Revenue.",
+   "3": "Changing the Revenue Type would change how revenue is calculated, not keep the agreed hourly rate."
+  },
+  "quote": "If you want to keep the hours that you have already logged on the project before you overrode the original billing rate billed at the original rate, you must include them into a Billing Record, and you must mark the Billing Record as Billed.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-rate-002",
+  "section": 6,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "An agency (not on the Workflow Ultimate package) raises the Designer job role rate on the company record of Client X. Existing projects for Client X still use the old rate. The option to apply company-level rate changes on manual finance recalculation is not enabled. How does the admin get the new rate onto a project?",
+  "options": [
+   "Remove the company from the project, update the rate, then re-attach the company",
+   "Change the Designer billing rate at the system level, then recalculate the timeline",
+   "Attach a rate card to the project to pull in the updated company rate",
+   "Run Recalculate Finance on each project to pull in the new company rate"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A project does not pick up a changed company billing rate automatically. The company must be removed from the project, the rate updated, and the company re-attached before the new rate takes effect.",
+  "distractors": {
+   "1": "Company and project rates take priority over the system-level rate, and a timeline recalculation does not touch finances.",
+   "2": "Rate cards are a Workflow Ultimate feature and carry their own rates, not the company rate.",
+   "3": "Without that option enabled, a manual finance recalculation does not apply the changed company rate."
+  },
+  "quote": "You must remove the Company from the project, update the rate for the Company, then re-attach the Company to the project, before the new Company rate takes effect on the project.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-util-001",
+  "section": 6,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "A project has one task with 10 Planned Hours assigned to a Consultant billed at $20 an hour, and the project has $100 of Fixed Revenue. The finance lead sees $300 Planned Revenue in Project Details but $200 in the project's Utilization report. What explains the difference?",
+  "options": [
+   "The Utilization report shows only Budgeted Revenue from the Business Case",
+   "The Utilization report counts only hours already logged against the task",
+   "The Utilization report shows only revenue tied to tasks, not the project's Fixed Revenue",
+   "The Utilization report uses the system-level role rate instead of the project rate"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Planned Revenue in Project Details includes task revenue plus the project's Fixed Revenue. The Utilization report only includes Planned Revenue from the tasks.",
+  "distractors": {
+   "0": "Budgeted Revenue is a separate column. The $200 is the Planned Revenue of the task.",
+   "1": "Planned Revenue is based on Planned Hours. Logged hours drive Actual Revenue.",
+   "3": "Both values use the same $20 rate. The gap is exactly the $100 Fixed Revenue."
+  },
+  "quote": "The Planned Revenue in the Utilization Report displays Planned Revenue associated only with the tasks in the project.",
+  "source": "view-utilization-information"
+ },
+ {
+  "id": "s6-jr-001",
+  "section": 6,
+  "objective": 6,
+  "type": "multi",
+  "difficulty": 2,
+  "prompt": "The design department is being onboarded to an existing instance. They ask for a Senior Graphic Designer job role next to the existing Graphic Designer role. Which reasons justify creating the similar job role? (Choose two.)",
+  "options": [
+   "The two roles have different billing rates",
+   "Senior Graphic Designer is the official job title in the HR system",
+   "The department wants roles that only its own group can see",
+   "Capacity must be planned separately for senior and standard designers",
+   "Each designer should have a unique job role for clean resource reports"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explain": "Adobe recommends similar job roles only when there is a clear distinction, such as a different billing rate, work that needs a specific role, or resources managed by role.",
+  "distractors": {
+   "1": "Job roles represent skill sets, not job titles.",
+   "2": "Job roles are global. Use naming conventions to tell apart roles used by different groups.",
+   "4": "Roles that are too granular are discouraged. A role per person defeats role-based planning."
+  },
+  "quote": "The billing rate is different. For example, a senior graphic designer may be billed at a different rate than a graphic designer.",
+  "source": "job-roles-bp"
+ },
+ {
+  "id": "s6-ga-001",
+  "section": 6,
+  "objective": 8,
+  "type": "multi",
+  "difficulty": 2,
+  "prompt": "A global company has 25 Workfront administrators across many departments. The system owner wants to move to a group administration model. Which steps does Adobe recommend before designating group administrators? (Choose two.)",
+  "options": [
+   "Make note of the current number of Workfront administrators",
+   "Give each future group administrator the System Administrator access level",
+   "Assign a group administrator to every subgroup in the hierarchy",
+   "Determine whether some Workfront administrators can become group administrators",
+   "Assign layout templates to individual users instead of to groups"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explain": "Adobe recommends taking stock of how many Workfront administrators and groups you have, and checking whether some admins can be changed to group administrators instead.",
+  "distractors": {
+   "1": "Group administrators need a Plan or Standard license and suitable access, not full system admin rights.",
+   "2": "Top-level groups need a group administrator. For subgroups it is optional.",
+   "4": "Adobe recommends assigning groups or subgroups, not users, to layout templates for better user management."
+  },
+  "quote": "Determine whether you can change the access level of some of the Workfront administrators and designate them as group administrators instead.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-prompt-001",
+  "section": 6,
+  "objective": 6,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A project manager shares a prompted hours report with an external agency by selecting Make this public to external users. The agency says the report always shows all hours, and they cannot pick a date range. What is the cause?",
+  "options": [
+   "Prompts need a Run As User before they work for anyone outside the owner",
+   "The report needs Manage permission for the prompts to show",
+   "Date-based prompts are only filtered by the system time zone",
+   "Users opening a public share link cannot run the report with its prompts"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Through a public share link the report shows without prompts applied. To use prompts, a user needs Workfront credentials, must log in, and must open the report directly in Workfront.",
+  "distractors": {
+   "0": "A Run As User sets whose access the results use. It does not enable prompts on a public link.",
+   "1": "View permission is enough to run a report with prompts inside Workfront.",
+   "2": "Date-based prompts use the browser's time zone, and that does not cause prompts to be missing."
+  },
+  "quote": "When you share a report publicly, users cannot run the report with applied prompts, unless they: have Workfront credentials, log in first, and navigate to the report directly in Workfront (not through the public share link).",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "s6-port-b01",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-port-1",
+  "prompt": "What do projects in one portfolio usually share?",
+  "options": [
+   "The same project owner",
+   "The same custom form",
+   "Competition for the same resources",
+   "The same milestone path"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Portfolio projects usually compete for the same resources, budget or time slot.",
+  "distractors": {
+   "0": "Projects in a portfolio can have different owners.",
+   "1": "Custom forms are not what defines a portfolio.",
+   "3": "Milestone paths are chosen per project."
+  },
+  "quote": "In Adobe Workfront, a portfolio is a collection of projects that have unifying characteristics. Those projects usually compete for the same resources, budget, or time slot.",
+  "source": "portfolio-overview"
+ },
+ {
+  "id": "s6-prog-b01",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-prog-1",
+  "prompt": "Where does a program sit in Workfront's hierarchy?",
+  "options": [
+   "Inside a portfolio",
+   "Inside a project",
+   "Above a portfolio",
+   "Inside a group"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Programs are a sub-group of portfolios and hold projects.",
+  "distractors": {
+   "1": "Projects belong to programs, not the other way round.",
+   "2": "The portfolio is the top level.",
+   "3": "Groups are for users, not for the work hierarchy."
+  },
+  "quote": "For example, they might compete for the same budget, resources, or timeframe. Programs are a sub-group of portfolios.",
+  "source": "programs-overview"
+ },
+ {
+  "id": "s6-prog-b02",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-prog-2",
+  "prompt": "Where do you compare project performance with the Portfolio Optimizer?",
+  "options": [
+   "At the program level",
+   "At the portfolio level",
+   "At the task level",
+   "At the group level"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You can't compare projects of one program alone; you analyze at the portfolio level.",
+  "distractors": {
+   "0": "Programs alone can't be compared in the optimizer.",
+   "2": "The optimizer compares projects, not tasks.",
+   "3": "Groups are not used by the Portfolio Optimizer."
+  },
+  "quote": "You cannot compare the performance of multiple projects across the same program alone. You must analyze project performance at the portfolio level.",
+  "source": "programs-overview"
+ },
+ {
+  "id": "s6-tmpl-b01",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-tmpl-1",
+  "prompt": "What happens to template information when you create a project from it?",
+  "options": [
+   "Only tasks transfer",
+   "It transfers to the project",
+   "It stays linked and synced",
+   "Only custom forms transfer"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "All the information on the template transfers to projects created from it.",
+  "distractors": {
+   "0": "Documents, approvals, forms and more also transfer.",
+   "2": "Projects don't stay synced with the template.",
+   "3": "Tasks and other details transfer as well."
+  },
+  "quote": "All the information on the template transfers to the projects that are created using it.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "s6-tmpl-b02",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-tmpl-1",
+  "prompt": "Which tool stores a repeatable project plan?",
+  "options": [
+   "Layout template",
+   "Milestone path",
+   "Project template",
+   "Scorecard"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Project templates capture repeatable processes, information and settings.",
+  "distractors": {
+   "0": "A layout template changes the user interface.",
+   "1": "A milestone path only lists phases.",
+   "3": "A scorecard measures alignment."
+  },
+  "quote": "You can use project templates to capture most of the repeatable processes, information, and settings associated with the projects in your organization.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "s6-tmpl-b03",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-tmpl-2",
+  "prompt": "Which values should every template task have?",
+  "options": [
+   "Duration and Planned Hours",
+   "Named user and due date",
+   "Billing rate and expense",
+   "Priority and severity"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Without Duration and Planned Hours, resource tools can't budget the task.",
+  "distractors": {
+   "1": "Best practice is job roles, not named users.",
+   "2": "Rates come from job roles, not the task.",
+   "3": "These are not the recommended task values."
+  },
+  "quote": "Always give your template tasks a Duration and Planned Hours value.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "s6-form-b01",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-form-1",
+  "prompt": "What do you use to add your own fields to a project?",
+  "options": [
+   "A layout template",
+   "A custom form",
+   "A scorecard",
+   "A milestone path"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Custom fields on a custom form collect information unique to your workflow.",
+  "distractors": {
+   "0": "Layout templates change navigation and views, not fields.",
+   "2": "Scorecards only score alignment.",
+   "3": "Milestone paths only list phases."
+  },
+  "quote": "In a custom form, you can create additional fields that prompt users for information that is unique to their workflows.",
+  "source": "custom-forms-overview"
+ },
+ {
+  "id": "s6-form-b02",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-form-2",
+  "prompt": "Can one custom form work on several object types?",
+  "options": [
+   "Yes, you can pick several",
+   "No, one object type only",
+   "Only projects and tasks",
+   "Only with a group admin"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A custom form can be configured for more than one object type.",
+  "distractors": {
+   "1": "Forms are not limited to one object type.",
+   "2": "Many object types are available, such as Program or Portfolio.",
+   "3": "This is not a group admin feature."
+  },
+  "quote": "As you are building a custom form, you can configure it to work with more than one object type.",
+  "source": "custom-forms-overview"
+ },
+ {
+  "id": "s6-ms-b03",
+  "section": 6,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-ms-2",
+  "prompt": "What should milestones in a milestone path be?",
+  "options": [
+   "Tasks of one project",
+   "General phases of any project",
+   "Approval steps",
+   "Custom statuses"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "One path is reused on many projects, so its milestones must be general phases.",
+  "distractors": {
+   "0": "Paths are shared by many projects.",
+   "2": "Approvals are a separate feature.",
+   "3": "Statuses are separate from milestones."
+  },
+  "quote": "Because you can associate a milestone path to multiple projects, the milestone steps must be general phases or stages of any project.",
+  "source": "create-milestone-path"
+ },
+ {
+  "id": "s6-bc-b01",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-bc-1",
+  "prompt": "Where do you justify a project before it starts?",
+  "options": [
+   "In the Business Case",
+   "In the Utilization report",
+   "In a Billing Record",
+   "In the Workload Balancer"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The Business Case holds goals, costs, budgets, alignment and risks for a request.",
+  "distractors": {
+   "1": "The Utilization report tracks actuals during work.",
+   "2": "Billing Records are for invoicing.",
+   "3": "The Workload Balancer assigns work."
+  },
+  "quote": "To create efficient portfolios that bring value to your organization, you must start with a Project Request where you define the Business Case for each project which is later added to the portfolio.",
+  "source": "portfolio-overview"
+ },
+ {
+  "id": "s6-bc-b02",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-bc-2",
+  "prompt": "Which Business Case section is always visible?",
+  "options": [
+   "Scorecard",
+   "Risks",
+   "Project Info",
+   "Custom Forms"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "All sections must be enabled by an admin except Project Info.",
+  "distractors": {
+   "0": "Scorecard can be hidden by the admin.",
+   "1": "Risks can be hidden by the admin.",
+   "3": "Custom Forms is off until enabled."
+  },
+  "quote": "Your Adobe Workfront administrator or group administrator must enable all the sections in the Business Case before they are visible on the project, except for the Project Info section.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "s6-bc-b03",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-bc-3",
+  "prompt": "Which Business Case section is optional for the optimizer score?",
+  "options": [
+   "Expenses",
+   "Goals",
+   "Resource Budgeting",
+   "Risks"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Goals is the only optional section; the rest must be complete to be scored.",
+  "distractors": {
+   "0": "Expenses must be completed.",
+   "2": "Resource Budgeting must be completed.",
+   "3": "Risks must be completed."
+  },
+  "quote": "Defining the goals is optional for the project to receive a Score in the Portfolio Optimizer. This section is the only optional section in the Business Case.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "s6-bc-b04",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-bc-4",
+  "prompt": "What does a risk's potential cost affect?",
+  "options": [
+   "The Alignment Score",
+   "The project's Net Value",
+   "The billing rate",
+   "The project Priority field"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The cost of risks affects the Net Value of the project.",
+  "distractors": {
+   "0": "Alignment comes from the scorecard.",
+   "2": "Billing rates come from job roles.",
+   "3": "Priority is set by hand."
+  },
+  "quote": "You can associate a potential cost with the risks you are defining in case they occur. The cost of the risks affects the Net Value of the project.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "s6-sc-b01",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-sc-1",
+  "prompt": "What does a scorecard measure?",
+  "options": [
+   "A project's labor cost",
+   "How busy users are",
+   "A project's fit with portfolio criteria",
+   "How late tasks are"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A scorecard measures how well a project aligns with portfolio criteria.",
+  "distractors": {
+   "0": "Labor cost comes from Resource Budgeting.",
+   "1": "That is the Workload Balancer.",
+   "3": "Lateness is a progress status, not a score."
+  },
+  "quote": "A scorecard measures how well a project aligns with the previously established criteria of a portfolio.",
+  "source": "create-scorecard"
+ },
+ {
+  "id": "s6-sc-b02",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-sc-2",
+  "prompt": "Who creates scorecards in Setup?",
+  "options": [
+   "The project manager",
+   "The Workfront administrator",
+   "The Project Sponsor",
+   "The Business Leader"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Workfront administrator creates scorecards based on portfolio managers' advice.",
+  "distractors": {
+   "0": "Project managers fill in scorecards.",
+   "2": "The sponsor approves the Business Case.",
+   "3": "The Business Leader has no setup rights."
+  },
+  "quote": "As a Adobe Workfront administrator, you can create scorecards based on the recommendations from portfolio managers.",
+  "source": "create-scorecard"
+ },
+ {
+  "id": "s6-align-b01",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-align-1",
+  "prompt": "How is a portfolio's alignment score calculated?",
+  "options": [
+   "Sum of project scores",
+   "Highest project score",
+   "Average of project scores",
+   "Set by the portfolio owner"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The portfolio alignment score is the average of its projects' alignment scores.",
+  "distractors": {
+   "0": "It is not a sum.",
+   "1": "It is not the top score.",
+   "3": "It is calculated, not typed in."
+  },
+  "quote": "The alignment score of the portfolio is an average of the alignment scores of all the projects in the portfolio.",
+  "source": "apply-scorecard-to-project-to-generate-alignment-score"
+ },
+ {
+  "id": "s6-align-b02",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-align-1",
+  "prompt": "How is a project's Alignment Score shown?",
+  "options": [
+   "As a percentage",
+   "As a rank from 1 to 10",
+   "As a dollar amount",
+   "As a color only"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Points met divided by possible points, shown as a percentage.",
+  "distractors": {
+   "1": "It is not a rank.",
+   "2": "Money values are Net Value or ROI.",
+   "3": "It has a numeric value."
+  },
+  "quote": "When the scorecard is completed, Workfront calculates the alignment score of the project as a percentage, using the following formula:",
+  "source": "apply-scorecard-to-project-to-generate-alignment-score"
+ },
+ {
+  "id": "s6-pos-b01",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-pos-1",
+  "prompt": "In the Portfolio Optimizer, what score does the top project always get?",
+  "options": [
+   "0",
+   "10",
+   "50",
+   "100"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Scores are normalized so there is always a project with a score of 100.",
+  "distractors": {
+   "0": "0 is not the normalized top score.",
+   "1": "The scale is not 1 to 10.",
+   "2": "50 is not the normalized top score."
+  },
+  "quote": "It gives every project in the optimizer a score and normalizes that score so there is always a project with a score of 100.",
+  "source": "portfolio-optimizer-score"
+ },
+ {
+  "id": "s6-pos-b02",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-pos-1",
+  "prompt": "When can a project get a Portfolio Optimizer score?",
+  "options": [
+   "When its Business Case is complete",
+   "When it is Complete",
+   "When a sponsor is set",
+   "When it has a milestone path"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Only projects with a completed Business Case can be scored.",
+  "distractors": {
+   "1": "Scoring happens before the work, not at the end.",
+   "2": "A sponsor alone is not enough.",
+   "3": "Milestone paths don't affect the score."
+  },
+  "quote": "A project can be scored in the Portfolio Optimizer only if its Business Case has been completed.",
+  "source": "portfolio-optimizer-score"
+ },
+ {
+  "id": "s6-pri-b01",
+  "section": 6,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-pri-1",
+  "prompt": "How does Portfolio Optimizer priority relate to the project Priority field?",
+  "options": [
+   "They always match",
+   "They are unrelated",
+   "The field drives the optimizer",
+   "The optimizer updates the field"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Priority field is a manual flag, unrelated to portfolio priority.",
+  "distractors": {
+   "0": "They are set separately.",
+   "2": "The optimizer doesn't read the field.",
+   "3": "Set Priority doesn't change the field."
+  },
+  "quote": "The priority of projects in the Portfolio Optimizer is unrelated to the Priority field located on the Project Details tab of a project.",
+  "source": "prioritize-projects-in-portfolio-optimizer"
+ },
+ {
+  "id": "s6-rate-b04",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rate-0",
+  "prompt": "Who sets the system-level billing rate of a job role?",
+  "options": [
+   "The project manager",
+   "The Workfront administrator",
+   "The resource manager",
+   "The group administrator"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Workfront administrator sets it when creating the job role.",
+  "distractors": {
+   "0": "Project managers override rates on one project.",
+   "2": "Resource managers budget, they don't set system rates.",
+   "3": "Only the Workfront administrator manages job roles."
+  },
+  "quote": "As a Workfront administrator, you can define the system-level billing rate associated with a job role when you are creating that job role.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-rev-b01",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rev-1",
+  "prompt": "Which task Revenue Type uses job role billing rates?",
+  "options": [
+   "Role Hourly",
+   "Fixed Revenue",
+   "Not Billable",
+   "User Hourly"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Role Hourly types calculate revenue from job role rates.",
+  "distractors": {
+   "1": "Fixed revenue doesn't use hourly rates.",
+   "2": "Not Billable creates no revenue.",
+   "3": "User Hourly uses the user's rate."
+  },
+  "quote": "To calculate revenue on projects based on the billing rates of job roles, the Revenue Type of the tasks on the projects must be one of the following:",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-rev-b02",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rev-1",
+  "prompt": "Outside Workflow Ultimate, which billing rates can be overridden?",
+  "options": [
+   "User rates only",
+   "Job role rates only",
+   "Both user and role rates",
+   "Neither"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "In other packages, only job role rates can be overridden.",
+  "distractors": {
+   "0": "User rates can't be overridden there.",
+   "2": "Only Workflow Ultimate allows user overrides.",
+   "3": "Role rates can be overridden at company or project level."
+  },
+  "quote": "Billing rates associated with users cannot be overridden.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "s6-rp-b01",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rp-1",
+  "prompt": "Which tool's main job is budgeting resources for projects?",
+  "options": [
+   "Workload Balancer",
+   "Resource Planner",
+   "Utilization report",
+   "Portfolio Optimizer"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Resource Planner's main function is budgeting resources.",
+  "distractors": {
+   "0": "The Workload Balancer assigns and balances work.",
+   "2": "Utilization compares plans with actuals.",
+   "3": "The optimizer ranks projects."
+  },
+  "quote": "The main function of the Resource Planner is to budget your resources for the work that must be completed on projects.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "s6-rp-b02",
+  "section": 6,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-rp-1",
+  "prompt": "In which Resource Planner views can you budget?",
+  "options": [
+   "View by User only",
+   "View by Project or Role",
+   "Any view",
+   "View by Portfolio only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Budgeting works only in the View by Project or View by Role views.",
+  "distractors": {
+   "0": "The User view can't be used to budget.",
+   "2": "Not every view allows budgeting.",
+   "3": "There is no portfolio-only budget view."
+  },
+  "quote": "You can budget your resources only if you apply the View by Project or View by Role views to the Resource Planner.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "s6-appr-b06",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-0",
+  "prompt": "Does a new task get an approval process automatically?",
+  "options": [
+   "Yes, the system default",
+   "Yes, from its group",
+   "No, you attach one",
+   "Only in request queues"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "A new work item has no approval until you attach one.",
+  "distractors": {
+   "0": "There is no automatic default.",
+   "1": "Groups don't attach approvals by themselves.",
+   "3": "Queues use defaults you set, not an automatic one."
+  },
+  "quote": "When you create a work item, it does not automatically have an approval process attached. You must attach one manually if you want to use one.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b07",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-4",
+  "prompt": "Who can create a system-level global approval process?",
+  "options": [
+   "Any Plan user",
+   "A project owner",
+   "A Business Leader",
+   "A user with admin access to approvals"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The Workfront admin or a user with admin access to approval processes.",
+  "distractors": {
+   "0": "A normal Plan user can create only single-use approvals.",
+   "1": "Owners can add single-use approvals only.",
+   "2": "Business Leaders have no setup rights."
+  },
+  "quote": "The Workfront administrator or a user with administrative access to approval processes can create a system-level global approval processes for use throughout the system.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b08",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-5",
+  "prompt": "Which can be set as an approver?",
+  "options": [
+   "A group",
+   "A team",
+   "A portfolio",
+   "A company"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Approvers can be users, job roles or teams.",
+  "distractors": {
+   "0": "Groups can't be approvers.",
+   "2": "Portfolios are not people.",
+   "3": "Companies can't be approvers."
+  },
+  "quote": "The entities associated with an approval process can be users, job roles, or teams. Users are ultimately responsible for accepting or rejecting the approval.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b09",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-5",
+  "prompt": "If a job role is the approver, who can decide?",
+  "options": [
+   "Any user in the system",
+   "A Project Team member with the role",
+   "Only the role's manager",
+   "Only the project owner"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Any Project Team member with that role, primary or other, can decide.",
+  "distractors": {
+   "0": "It must be someone on the Project Team.",
+   "2": "Roles don't have managers who approve.",
+   "3": "The owner is a separate approver option."
+  },
+  "quote": "When you assign an approval to job roles, any user on the Project Team who is associated with the job role can make a decision on the approval.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s6-appr-b10",
+  "section": 6,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-appr-8",
+  "prompt": "What approvals does Adobe recommend on templates?",
+  "options": [
+   "Single-use approvals",
+   "Global approval processes",
+   "No approvals",
+   "Document approvals only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Global approvals on templates save time on every project made from them.",
+  "distractors": {
+   "0": "Single-use approvals can't be reused.",
+   "2": "Adobe recommends adding approvals.",
+   "3": "Work item approvals belong on templates too."
+  },
+  "quote": "Use global approval processes and add them to your template and template tasks if possible.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "s6-gov-b01",
+  "section": 6,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gov-1",
+  "prompt": "What should you do first before expanding Workfront?",
+  "options": [
+   "Create new groups",
+   "Document current processes",
+   "Copy access levels",
+   "Build layout templates"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Adobe recommends documenting processes, structure and workflows first.",
+  "distractors": {
+   "0": "Groups come after you know the structure.",
+   "2": "Access levels come later.",
+   "3": "Layouts come later."
+  },
+  "quote": "We recommend you start by documenting your current processes, organizational structure, and workflows, and then define your overall objectives for how Workfront fits in your organization.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s6-gov-b02",
+  "section": 6,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gov-grp",
+  "prompt": "What lets a department keep its templates and forms apart?",
+  "options": [
+   "A team",
+   "A group",
+   "A company",
+   "A portfolio"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Groups keep users, templates, custom forms and projects separate per department.",
+  "distractors": {
+   "0": "Teams reflect daily work, not department setup.",
+   "2": "Companies are for clients and vendors.",
+   "3": "Portfolios hold projects, not setup."
+  },
+  "quote": "Each group can then keep their Workfront information such as users, templates, and custom forms, and projects separate from those of other departments.",
+  "source": "groups"
+ },
+ {
+  "id": "s6-gov-b03",
+  "section": 6,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gov-al",
+  "prompt": "How should you customize a built-in access level?",
+  "options": [
+   "Edit it directly",
+   "Copy it and edit the copy",
+   "Ask Adobe support",
+   "Use a layout template"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Keep built-in levels unchanged; copy and modify the copy.",
+  "distractors": {
+   "0": "Adobe recommends leaving built-in levels unchanged.",
+   "2": "Admins do this themselves.",
+   "3": "Layout templates don't set access."
+  },
+  "quote": "We strongly recommend that you leave the built-in access levels unchanged so that you can refer to them after you set up your users.",
+  "source": "grant-users-admin-access-certain-areas"
+ },
+ {
+  "id": "s6-gov-b04",
+  "section": 6,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gov-adm",
+  "prompt": "How do you give a Plan user admin rights to custom forms only?",
+  "options": [
+   "Make them a Workfront admin",
+   "Use the access level's admin options",
+   "Make them Business Leader",
+   "Share the forms with them"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "An access level can grant administrative access to certain areas.",
+  "distractors": {
+   "0": "That gives full system access.",
+   "2": "Business Leaders have no admin rights.",
+   "3": "Sharing doesn't let them create or edit forms."
+  },
+  "quote": "As an Adobe Workfront administrator, you can use an access level to grant users with a Standard or Plan license administrative access to certain areas of the system.",
+  "source": "grant-users-admin-access-certain-areas"
+ },
+ {
+  "id": "s6-gov-b05",
+  "section": 6,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gov-sbx",
+  "prompt": "How often does Workfront refresh the Preview Sandbox?",
+  "options": [
+   "Every night",
+   "Every weekend",
+   "Once a month",
+   "Only on request"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Workfront refreshes the Preview Sandbox each weekend.",
+  "distractors": {
+   "0": "It is not nightly.",
+   "2": "It is weekly, not monthly.",
+   "3": "That describes the Custom Refresh Sandbox."
+  },
+  "quote": "The Preview Sandbox is a testing environment that serves as a replica of your live environment and is refreshed each weekend by Workfront.",
+  "source": "wf-preview-sandbox-environment"
+ },
+ {
+  "id": "s6-gov-b06",
+  "section": 6,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gov-sbx",
+  "prompt": "Which way does data flow between Production and Preview?",
+  "options": [
+   "Preview to Production",
+   "Both ways",
+   "Production to Preview",
+   "Neither way"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Data flows one way, from Production to Preview.",
+  "distractors": {
+   "0": "Nothing flows back to Production.",
+   "1": "It is uni-directional.",
+   "3": "Preview is refreshed from Production."
+  },
+  "quote": "Data flows uni-directionally, from Production to Preview, and not in reverse.",
+  "source": "wf-preview-sandbox-environment"
+ },
+ {
+  "id": "s6-gov-b07",
+  "section": 6,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gov-crs",
+  "prompt": "Which sandbox gets new features before Production?",
+  "options": [
+   "Custom Refresh Sandbox",
+   "Preview Sandbox",
+   "Both sandboxes",
+   "Neither sandbox"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "New features reach Preview first, not the Custom Refresh Sandbox.",
+  "distractors": {
+   "0": "It has the same features as Production.",
+   "2": "Only Preview gets them early.",
+   "3": "Preview does get them early."
+  },
+  "quote": "New features are not introduced to the Custom Refresh Sandbox before they become available in Production.",
+  "source": "wf-custom-refresh-sandbox-environment"
+ },
+ {
+  "id": "s6-gov-b08",
+  "section": 6,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gov-ep",
+  "prompt": "How do you move a tested template from sandbox to Production?",
+  "options": [
+   "Kick-Starts import",
+   "Environment promotion",
+   "Copy the template",
+   "Sandbox refresh"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Environment promotion moves configured objects between environments.",
+  "distractors": {
+   "0": "Kick-Starts import data from spreadsheets.",
+   "2": "Copying stays in one environment.",
+   "3": "Refreshes only go from Production to sandbox."
+  },
+  "quote": "For example, you can create a template and configure it in your sandbox environment, knowing that any testing you do will not affect your organization's actual data.",
+  "source": "environment-promotion-in-wf"
+ },
+ {
+  "id": "s6-gov-b09",
+  "section": 6,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gov-ep2",
+  "prompt": "Which object is NOT moved by environment promotion?",
+  "options": [
+   "A template",
+   "A custom form",
+   "An issue",
+   "A layout template"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Issues are transactional objects and are not included.",
+  "distractors": {
+   "0": "Templates are promotable.",
+   "1": "Custom forms are promotable.",
+   "3": "Layout templates are promotable."
+  },
+  "quote": "Examples of transactional objects include documents, issues, requests, updates, and and proof decisions.",
+  "source": "environment-promotion-in-wf"
+ },
+ {
+  "id": "s6-gt-b01",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gt-1",
+  "prompt": "What should groups represent?",
+  "options": [
+   "Day-to-day working teams",
+   "The departmental structure",
+   "Client companies",
+   "Job titles"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Adobe recommends groups that match the departmental structure.",
+  "distractors": {
+   "0": "That is what teams are for.",
+   "2": "Clients are companies.",
+   "3": "Titles aren't modeled as groups."
+  },
+  "quote": "We recommend that you configure groups to match your departmental structure.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "s6-gt-b02",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gt-2",
+  "prompt": "Which can be assigned to a task?",
+  "options": [
+   "A group",
+   "A team",
+   "A portfolio",
+   "A layout template"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Teams can be assigned tasks and issues; groups can't.",
+  "distractors": {
+   "0": "Groups can't be assigned tasks.",
+   "2": "Portfolios hold projects.",
+   "3": "Layout templates shape the UI."
+  },
+  "quote": "Once a team is created, the Project Manager can assign an entire team to a task instead of deciding on an individual or job role.",
+  "source": "teams-overview"
+ },
+ {
+  "id": "s6-team-b01",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-team-1",
+  "prompt": "Where do team members see tasks assigned to their team?",
+  "options": [
+   "Teams > Team Requests",
+   "Home > Requests",
+   "Setup > Teams",
+   "The project's Updates tab"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Team members find team work in Teams > Team Requests.",
+  "distractors": {
+   "1": "That is not the team assignment area.",
+   "2": "Setup is for admins.",
+   "3": "Updates show comments, not team work lists."
+  },
+  "quote": "Members of an assigned team can also go to the Teams > Team Requests area and see the tasks assigned to their team.",
+  "source": "teams-overview"
+ },
+ {
+  "id": "s6-grp-b01",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-grp-few",
+  "prompt": "Departments share projects a lot. What group setup fits?",
+  "options": [
+   "Many small groups",
+   "A few high-level groups",
+   "One group per project",
+   "No groups at all"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "When departments work together, a few high-level groups might work best.",
+  "distractors": {
+   "0": "Many small groups may not be needed.",
+   "2": "Groups are not per project.",
+   "3": "Every user needs a Home Group."
+  },
+  "quote": "If departments in your organization often work together to manage projects and the resources on those projects, it might not be necessary to divide departments into many smaller groups. A few high level groups might work best.",
+  "source": "groups"
+ },
+ {
+  "id": "s6-grp-b02",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-grp-proj",
+  "prompt": "Does a project's group give its members access?",
+  "options": [
+   "Yes, view access",
+   "Yes, manage access",
+   "No, it must be shared",
+   "Only for group admins"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The project group shows ownership; access comes from sharing.",
+  "distractors": {
+   "0": "Setting the group grants no rights.",
+   "1": "Setting the group grants no rights.",
+   "3": "The rule is about members, who need sharing."
+  },
+  "quote": "This does not implicitly grant each member of the group rights to the project. In order to have rights to the project users must have the project shared with them.",
+  "source": "groups"
+ },
+ {
+  "id": "s6-layout-b01",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-layout-1",
+  "prompt": "What can a group administrator NOT assign layout templates to?",
+  "options": [
+   "Users they manage",
+   "Users in their subgroups",
+   "Job roles or teams",
+   "New users they create"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Group administrators cannot assign layout templates to job roles or teams.",
+  "distractors": {
+   "0": "They can add layout templates to users they manage.",
+   "1": "Subgroup users are users they manage.",
+   "3": "New users in their groups are users they manage."
+  },
+  "quote": "Group administrators cannot assign layout templates to job roles or teams.",
+  "source": "create-and-manage-layout-templates"
+ },
+ {
+  "id": "s6-layout-b02",
+  "section": 6,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-layout-1",
+  "prompt": "What does a layout template customize?",
+  "options": [
+   "Access rights",
+   "What users see in the interface",
+   "Billing rates",
+   "Approval steps"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "It sets the Main Menu, left panel, Home, views and terminology.",
+  "distractors": {
+   "0": "Access levels control rights.",
+   "2": "Rates come from job roles.",
+   "3": "Approvals are a separate setup."
+  },
+  "quote": "After you create or modify a layout template, you can assign it to individual users, teams, groups, or job roles.",
+  "source": "create-and-manage-layout-templates"
+ },
+ {
+  "id": "s6-brd-b01",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-1",
+  "prompt": "What does a Workfront board contain?",
+  "options": [
+   "Columns and cards",
+   "Rows and cells",
+   "Phases and gates",
+   "Charts and prompts"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A board is a shared space with columns and cards.",
+  "distractors": {
+   "1": "That describes a spreadsheet.",
+   "2": "That sounds like a milestone path.",
+   "3": "That describes reports."
+  },
+  "quote": "Adobe Workfront Boards are flexible tools that allow team collaboration by providing access to a shared board that contains columns and cards.",
+  "source": "boards-overview"
+ },
+ {
+  "id": "s6-brd-b02",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-col",
+  "prompt": "What is a common use of board columns?",
+  "options": [
+   "Showing task status",
+   "Setting billing rates",
+   "Storing custom forms",
+   "Granting access"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Showing task status is a common use for boards.",
+  "distractors": {
+   "1": "Rates are not set on boards.",
+   "2": "Forms are designed elsewhere.",
+   "3": "Columns don't grant access."
+  },
+  "quote": "Showing task status is a common use for boards, but you can group any items together.",
+  "source": "boards-overview"
+ },
+ {
+  "id": "s6-brd-b03",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-col",
+  "prompt": "Can you delete a column that still has archived cards?",
+  "options": [
+   "Yes, cards are deleted",
+   "No, move the cards first",
+   "Yes, cards go to Backlog",
+   "Only the board owner can"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Columns with cards, including archived ones, can't be deleted.",
+  "distractors": {
+   "0": "Workfront won't delete the cards with the column.",
+   "2": "You choose a column for the cards.",
+   "3": "Nobody can delete it while it has cards."
+  },
+  "quote": "Columns that contain cards, including archived cards, can't be deleted.",
+  "source": "manage-board-columns"
+ },
+ {
+  "id": "s6-brd-b04",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-pol",
+  "prompt": "A card moves into a column with a status policy. What happens?",
+  "options": [
+   "Nothing changes",
+   "Its status updates",
+   "It is archived",
+   "It becomes connected"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The card status is updated to the status in the column policy.",
+  "distractors": {
+   "0": "The policy changes the status.",
+   "2": "Archiving is a separate action.",
+   "3": "Policies don't connect cards."
+  },
+  "quote": "When a card is moved to a column with a policy, the card status is updated to the status defined in the policy. This applies to both ad hoc and connected cards.",
+  "source": "manage-board-columns"
+ },
+ {
+  "id": "s6-brd-b05",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-conn",
+  "prompt": "How many times can one task be on the same board?",
+  "options": [
+   "Once",
+   "Twice",
+   "Unlimited",
+   "Once per column"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A task or issue can be added once per board, but to many boards.",
+  "distractors": {
+   "1": "Only once per board.",
+   "2": "Only once per board.",
+   "3": "It's once per board, not per column."
+  },
+  "quote": "A single connected task or issue can only be added once per board. The same task or issue can be connected to multiple boards.",
+  "source": "connected-cards"
+ },
+ {
+  "id": "s6-brd-b06",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-sub",
+  "prompt": "Which cards support subtasks?",
+  "options": [
+   "Ad hoc cards",
+   "Connected task cards",
+   "Connected issue cards",
+   "All cards"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Subtasks are only on connected cards and not on issues.",
+  "distractors": {
+   "0": "Ad hoc cards can't have subtasks.",
+   "2": "Issues don't support subtasks.",
+   "3": "Only connected task cards do."
+  },
+  "quote": "Subtasks are only available on connected cards, and they are not available on issues.",
+  "source": "manage-subtasks-on-boards"
+ },
+ {
+  "id": "s6-brd-b07",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-chk",
+  "prompt": "What does the checklist counter on a card show?",
+  "options": [
+   "Done items out of total",
+   "Hours logged",
+   "Days until due",
+   "Number of assignees"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "It shows completed items and the total number of items.",
+  "distractors": {
+   "1": "Hours are not counted there.",
+   "2": "Due dates are shown separately.",
+   "3": "It counts checklist items."
+  },
+  "quote": "The counter at the top of the checklist shows the number of completed items and the total number of items.",
+  "source": "manage-checklist-items"
+ },
+ {
+  "id": "s6-brd-b08",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-chk",
+  "prompt": "Which cards can have checklist items?",
+  "options": [
+   "Only connected cards",
+   "Ad hoc and connected cards",
+   "Only ad hoc cards",
+   "Only issue cards"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Checklists work on both ad hoc and connected cards.",
+  "distractors": {
+   "0": "Ad hoc cards can have them too.",
+   "2": "Connected cards can have them too.",
+   "3": "They are not limited to issues."
+  },
+  "quote": "Checklist items are available on both ad hoc and connected cards.",
+  "source": "manage-checklist-items"
+ },
+ {
+  "id": "s6-brd-b09",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-cnt",
+  "prompt": "How do you show the number of cards in each column?",
+  "options": [
+   "Turn on the card count setting",
+   "Add a report to the board",
+   "Use a milestone path",
+   "Add a custom field"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A configuration setting displays a card count in each column.",
+  "distractors": {
+   "1": "Reports are not added to boards.",
+   "2": "Milestone paths are for projects.",
+   "3": "Custom fields are on cards, not counts."
+  },
+  "quote": "You can use a configuration setting to display the number of cards in each column.",
+  "source": "manage-board-columns"
+ },
+ {
+  "id": "s6-brd-b10",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-wip",
+  "prompt": "What happens when a column goes over its WIP limit?",
+  "options": [
+   "New cards are blocked",
+   "The counter turns red",
+   "Cards move to Backlog",
+   "The board owner is emailed"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The WIP limit is only a visual warning; the counter turns red.",
+  "distractors": {
+   "0": "It does not restrict adding cards.",
+   "2": "Cards don't move on their own.",
+   "3": "No email is part of the WIP limit."
+  },
+  "quote": "If the column contains more cards than the limit, the counter turns red.",
+  "source": "manage-wip-limit-on-board"
+ },
+ {
+  "id": "s6-brd-b11",
+  "section": 6,
+  "objective": 7,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-brd-iter",
+  "prompt": "Where are iteration metrics shown?",
+  "options": [
+   "Iteration Process board and dashboard",
+   "Utilization report",
+   "Portfolio Optimizer",
+   "Business Case Summary"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Metrics are on the iteration process board and the workstream dashboard.",
+  "distractors": {
+   "1": "Utilization is for projects' hours, cost and revenue.",
+   "2": "The optimizer ranks projects.",
+   "3": "That summary is for project finances."
+  },
+  "quote": "Metrics are available for each iteration in a workstream, on the iteration process board and the dashboard.",
+  "source": "review-iteration-metrics"
+ },
+ {
+  "id": "s6-gadm-b04",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-0",
+  "prompt": "How can a big organization spread admin work across departments?",
+  "options": [
+   "More Workfront administrators",
+   "Groups with group administrators",
+   "One shared admin login",
+   "Teams with team leads"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Create a group per department and subgroups, each run by a group administrator.",
+  "distractors": {
+   "0": "Adobe suggests fewer system admins, not more.",
+   "2": "Shared logins are not a Workfront model.",
+   "3": "Teams have no admin role."
+  },
+  "quote": "Instead, they can create a group for each department and subgroups within that group, each managed by a group administrator.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-gadm-b05",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-req",
+  "prompt": "How many group administrators must a top-level group have?",
+  "options": [
+   "None",
+   "At least one",
+   "Exactly two",
+   "One per subgroup"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Every top-level group must have at least one group administrator.",
+  "distractors": {
+   "0": "At least one is required.",
+   "2": "There is no fixed number of two.",
+   "3": "Subgroups don't need their own."
+  },
+  "quote": "Every top-level group must have at least one group administrator.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-gadm-b06",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-few",
+  "prompt": "Before naming group admins, what does Adobe suggest checking?",
+  "options": [
+   "If some system admins can become group admins",
+   "If every user is a group admin",
+   "If job roles match titles",
+   "If groups have Business Leaders"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Check whether some Workfront administrators could be group administrators instead.",
+  "distractors": {
+   "1": "That would give too much access.",
+   "2": "Job roles are unrelated here.",
+   "3": "Business Leaders have no admin role."
+  },
+  "quote": "Determine whether you can change the access level of some of the Workfront administrators and designate them as group administrators instead.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-gadm-b07",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-acc",
+  "prompt": "What access must a group admin have compared to their users?",
+  "options": [
+   "Lower access",
+   "The same access",
+   "Higher access",
+   "No access level"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Group admins need higher access than the users they manage.",
+  "distractors": {
+   "0": "They couldn't modify those users.",
+   "1": "Higher access is required.",
+   "3": "Every user has an access level."
+  },
+  "quote": "Group admins must have higher access than those they manage; otherwise, they will not be able to view or modify lower access levels.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-gadm-b08",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-sub",
+  "prompt": "Who can manage a subgroup without being assigned to it?",
+  "options": [
+   "Admins of groups above it",
+   "Any group member",
+   "The Business Leader",
+   "Any team lead"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "All group admins higher in the hierarchy can manage the subgroup.",
+  "distractors": {
+   "1": "Members don't get admin rights.",
+   "2": "Business Leaders can't change settings.",
+   "3": "Teams have no admin role."
+  },
+  "quote": "All group administrators in the hierarchy above a subgroup have administrative rights to manage that subgroup.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-gadm-b09",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-sub",
+  "prompt": "How many levels of subgroups can one group have?",
+  "options": [
+   "3",
+   "7",
+   "14",
+   "Unlimited"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Up to 14 levels of subgroups can exist under one group.",
+  "distractors": {
+   "0": "The limit is higher.",
+   "1": "The limit is higher.",
+   "3": "Levels are limited; parallel subgroups are not."
+  },
+  "quote": "Up to 14 levels of subgroups can exist under one group.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "s6-gadm-b10",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-gadm-lock",
+  "prompt": "A group admin locks a preference. Who must use that setting?",
+  "options": [
+   "Only the group",
+   "The group and its subgroups",
+   "The whole system",
+   "Only new subgroups"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Locking makes everyone in the group and its subgroups use the same setting.",
+  "distractors": {
+   "0": "Subgroups are included.",
+   "2": "Only the Workfront admin locks system-wide.",
+   "3": "Existing subgroups are included too."
+  },
+  "quote": "Locking a project, task, or issue preference that you have configured at the level ensures that everyone in your group and in its subgroups is using the same setting for that preference.",
+  "source": "lock-or-unlock-a-group-preference"
+ },
+ {
+  "id": "s6-bl-b01",
+  "section": 6,
+  "objective": 8,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L6-bl-1",
+  "prompt": "What can a group's Business Leader change in the group?",
+  "options": [
+   "Memberships",
+   "Group preferences",
+   "Nothing in its setup",
+   "Group statuses"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The Business Leader can't view or change configurations or memberships.",
+  "distractors": {
+   "0": "Only group admins change memberships.",
+   "1": "Only group admins change preferences.",
+   "3": "Only admins manage statuses."
+  },
+  "quote": "Unlike the group administrator of a group, the Business leader doesn't have the ability to view or change any configurations or memberships for the group.",
+  "source": "business-leader-overview"
+ }
+]

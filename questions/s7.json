@@ -1,0 +1,1454 @@
+[
+ {
+  "id": "s7-goal-b01",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-1",
+  "prompt": "What is the recommended first step in a Workfront implementation?",
+  "options": [
+   "Document current processes",
+   "Build all templates",
+   "Create custom forms",
+   "Import users with Kick-Starts"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Start by documenting current processes, structure and workflows, then define objectives.",
+  "distractors": {
+   "1": "Templates come after objectives are known.",
+   "2": "Forms come after objectives are known.",
+   "3": "Data import is a later step."
+  },
+  "quote": "We recommend you start by documenting your current processes, organizational structure, and workflows, and then define your overall objectives for how Workfront fits in your organization.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-goal-b02",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-2",
+  "prompt": "What should success criteria reflect?",
+  "options": [
+   "The number of licenses",
+   "The admin's preferences",
+   "The default layout template",
+   "Why you bought Workfront"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Success criteria should reflect the reasons for buying Workfront.",
+  "distractors": {
+   "0": "License count is not a success measure.",
+   "1": "Personal preferences are not success criteria.",
+   "2": "Layout templates are setup, not goals."
+  },
+  "quote": "The criteria should reflect the reasons you purchased Workfront in the first place.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-goal-b03",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-2",
+  "prompt": "Which is an example success metric?",
+  "options": [
+   "All reports use charts",
+   "Each team has a group",
+   "All requests go through Request Queues",
+   "Every user has a dashboard"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The docs list managing all departmental requests through Request Queues as a metric.",
+  "distractors": {
+   "3": "Not listed as a success metric.",
+   "0": "Charts are not a success measure.",
+   "1": "Group structure is setup, not success."
+  },
+  "quote": "All departmental requests are managed through Workfront Request Queues.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-pref-b01",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-1",
+  "prompt": "A project preference is locked. Who gets the change?",
+  "options": [
+   "Only unlocked groups",
+   "All groups in the system",
+   "Only the admin's home group",
+   "Only new users"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Locked preferences are inherited by every group.",
+  "distractors": {
+   "2": "Locking applies system-wide.",
+   "3": "It affects projects, not just new users.",
+   "0": "Locked means no group can differ."
+  },
+  "quote": "When a project preference is locked, any changes you make to that preference are inherited by all groups in the system.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-pref-b02",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-2",
+  "prompt": "With 'Consider user time off', what changes?",
+  "options": [
+   "The task's planned dates",
+   "The task's Duration",
+   "The task's Planned Hours",
+   "The task's Constraint"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Only the planned dates move; the Duration stays the same.",
+  "distractors": {
+   "1": "The Duration does not change.",
+   "2": "Planned Hours are not changed.",
+   "3": "The Constraint decides which dates move."
+  },
+  "quote": "The Duration of the task does not change when you select this setting. Only the planned dates change, depending on the Task Constraint.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-pref-b03",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-2",
+  "prompt": "Whose time off counts with 'Consider user time off'?",
+  "options": [
+   "All assignees",
+   "The project owner",
+   "The task requester",
+   "The Primary Assignee"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Only the Primary Assignee's time off adjusts the task's dates.",
+  "distractors": {
+   "0": "Other assignees don't count.",
+   "1": "The owner's time off doesn't count.",
+   "2": "Requesters are not assignees."
+  },
+  "quote": "Any time off scheduled for a task's Primary Assignee adjusts the task's planned dates if the time off occurs during the task's duration. This is the default setting.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-pref-b04",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-3",
+  "prompt": "Which setting sets the system FTE value?",
+  "options": [
+   "User Time Off",
+   "Performance Index Method",
+   "Typical work days per week",
+   "Schedule From"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Workfront calculates FTE from Typical work days per week.",
+  "distractors": {
+   "3": "Schedule From picks start or completion date.",
+   "0": "User Time Off is about planned dates.",
+   "1": "PIM is for CPI and EAC."
+  },
+  "quote": "From the Typical work days per week field, Workfront calculates the Full Time Equivalent (FTE) value for your system.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-pref-b05",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-3",
+  "prompt": "What is the default Typical hours per work day?",
+  "options": [
+   "40 hours",
+   "8 hours",
+   "7.5 hours",
+   "10 hours"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The default is 8 hours per work day.",
+  "distractors": {
+   "2": "The default is 8, not 7.5.",
+   "3": "The default is 8, not 10.",
+   "0": "40 is a weekly figure."
+  },
+  "quote": "Set the number of hours in a typical workday for the users who will be working on projects. The default is 8 hours.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-flow-b01",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-1",
+  "prompt": "You change User Time Off. Which projects get it?",
+  "options": [
+   "Only ones created afterwards",
+   "All existing projects",
+   "Only Current projects",
+   "Only projects in your group"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Only projects and templates created after the change inherit it.",
+  "distractors": {
+   "1": "In-flight projects keep the old setting.",
+   "2": "Status doesn't matter here.",
+   "3": "It's about creation date, not group."
+  },
+  "quote": "When you change this setting, only the projects and templates created after the change inherit the updated setting.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-flow-b02",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-2",
+  "prompt": "A schedule changes. When do in-flight projects reflect it?",
+  "options": [
+   "Immediately",
+   "After a new baseline",
+   "After the next status change only",
+   "After timeline recalculation"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Outside changes take effect only once the timeline is recalculated.",
+  "distractors": {
+   "0": "They don't apply immediately.",
+   "1": "Baselines are snapshots; they don't recalculate.",
+   "2": "Recalculation can also run nightly, not only on status change."
+  },
+  "quote": "External influences do not take effect on your project until the recalculation occurs.",
+  "source": "recalculate-project-timeline"
+ },
+ {
+  "id": "s7-goals-001",
+  "section": 7,
+  "objective": 1,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A consultant starts a Workfront implementation for a shared services group that supports Marketing, Legal and IT. The sponsor wants to start building request queues and templates next week. What does Adobe recommend doing first?",
+  "options": [
+   "Build one pilot template per department and refine it based on feedback",
+   "Import all active work with Kick-Starts so the teams start from real data",
+   "Document current processes, structure and workflows, then define objectives",
+   "Set up a dashboard of current projects so that the sponsor can measure adoption"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Adobe recommends documenting current processes, organizational structure and workflows first, then defining how Workfront fits the organization. Success criteria come from those objectives.",
+  "distractors": {
+   "0": "Templates come after you know which processes are repeatable and what the objectives are.",
+   "1": "Loading data before the processes and structure are understood locks in an unplanned setup.",
+   "3": "A dashboard can support a success metric, but you need objectives and success criteria first."
+  },
+  "quote": "We recommend you start by documenting your current processes, organizational structure, and workflows, and then define your overall objectives for how Workfront fits in your organization.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-prefs-001",
+  "section": 7,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "During design, the EMEA group admin asks to set Typical hours per work day to 7.5 for EMEA only, while the US group keeps 8. Which response is correct?",
+  "options": [
+   "The admin unlocks Timeline Calculations so EMEA can set its own value",
+   "The EMEA group admin can change it in the group's project preferences",
+   "It can be set per project in the Finance area of Project Details",
+   "It is a system-wide value that Workfront administrators cannot unlock"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Typical hours per work day and Typical work days per week are Timeline Calculations preferences, which cannot be unlocked for groups. They drive duration conversion and the FTE value, so they should be decided carefully at the start.",
+  "distractors": {
+   "0": "Most project preferences can be unlocked for groups, but Timeline Calculations cannot.",
+   "1": "Group admins can only edit project preferences that are unlocked, and this one cannot be unlocked.",
+   "2": "The Finance area lets a project manager change items like the Performance Index Method, not typical hours per day."
+  },
+  "quote": "Workfront administrators cannot unlock Timeline Calculations preferences.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-prefs-002",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "An admin changes the User Time Off preference from Consider user time off in task durations to Ignore user time off in task durations. Which projects use the new setting?",
+  "options": [
+   "All projects with a status of Current, after the nightly recalculation",
+   "All projects, as soon as their timelines are next recalculated",
+   "Only projects and templates created after the change",
+   "Only projects that belong to groups with the preference unlocked"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Only projects and templates created after the change inherit the new User Time Off setting. Existing projects keep the setting they had.",
+  "distractors": {
+   "0": "The nightly recalculation recalculates timelines. It does not apply the new preference to existing projects.",
+   "1": "A timeline recalculation does not apply the new preference to existing projects.",
+   "3": "Locking only decides whether groups can set their own value. It does not change which existing projects are affected."
+  },
+  "quote": "When you change this setting, only the projects and templates created after the change inherit the updated setting.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-appr-001",
+  "section": 7,
+  "objective": 2,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "A new regulation says Legal must sign off before any campaign project moves to Current. The admin creates a system-level approval process for the Current status with Legal as the approver. Forty campaign projects are already in Planning. What else is needed so the rule applies to those projects?",
+  "options": [
+   "Nothing, because a global approval process applies to all items with that status",
+   "Attach the approval process to the existing projects and to the campaign template",
+   "Recalculate the timelines of the existing projects so the approval is picked up",
+   "Set the approval process as the Task Default Approval Process on each project"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Work items do not get an approval process automatically, so it has to be attached manually to the in-flight projects. Attaching it to the template covers projects created later.",
+  "distractors": {
+   "0": "A global approval process is only available to attach. It does nothing until it is attached to an item.",
+   "2": "Timeline recalculation changes dates. It does not attach approvals.",
+   "3": "The Task Default Approval Process applies to new tasks on the project, not to the project status change."
+  },
+  "quote": "When you create a work item, it does not automatically have an approval process attached. You must attach one manually if you want to use one.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s7-goal-b04",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-3",
+  "prompt": "Which question helps define success criteria at the start?",
+  "options": [
+   "How would you know it is successful?",
+   "Which Layout Template to use first?",
+   "How many Kick-Starts to run?",
+   "Which theme color to pick?"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Adobe lists knowing how you would judge success as one of the core starting questions.",
+  "distractors": {
+   "1": "Layout Templates are a later configuration step.",
+   "2": "Kick-Starts are a data import tool, not a goal.",
+   "3": "Branding does not define success."
+  },
+  "quote": "When implementing Adobe Workfront, it is important to identify the principles of your success criteria.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-goal-b05",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-4",
+  "prompt": "Which feature fits the objective of faster service response times?",
+  "options": [
+   "A Request Queue",
+   "A Baseline",
+   "A Milestone Path",
+   "A Business Case"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The doc maps faster service response to a Request Queue plus a report on open issues.",
+  "distractors": {
+   "1": "A Baseline is a project snapshot.",
+   "2": "A Milestone Path marks project phases.",
+   "3": "A Business Case supports project selection."
+  },
+  "quote": "Create a Workfront Request Queue to manage specific requests within your organization.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-goal-b06",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-5",
+  "prompt": "What should you do with repeatable projects in a standard methodology?",
+  "options": [
+   "Turn them into templates",
+   "Convert them to issues",
+   "Put them in one Request Queue",
+   "Copy them each time"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Adobe recommends identifying repeatable projects that can be used to create templates.",
+  "distractors": {
+   "1": "Issues are for requests and problems, not repeat projects.",
+   "2": "Request Queues collect requests, they do not standardize projects.",
+   "3": "Copying by hand is what templates replace."
+  },
+  "quote": "Identify any repeatable projects that can be used to create templates.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-goal-b07",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-6",
+  "prompt": "Why organize projects in portfolios and programs?",
+  "options": [
+   "Deeper budget and resource management",
+   "To lock project preferences",
+   "To create subgroups automatically",
+   "To skip approval processes"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Portfolios and programs give more in-depth budget and resource management.",
+  "distractors": {
+   "1": "Project preferences are locked in Setup, not by portfolios.",
+   "2": "Subgroups are created in the Groups area.",
+   "3": "Portfolios do not remove approvals."
+  },
+  "quote": "Determine whether you should organize your projects in portfolios and programs, for more in-depth budget and resource management.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-goal-b08",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-7",
+  "prompt": "Who should review the objectives and success criteria?",
+  "options": [
+   "Implementation team and stakeholders",
+   "Only the Workfront administrator",
+   "Only Adobe Support",
+   "Only the executive sponsor"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Adobe says to give implementation team members and other stakeholders chances to review.",
+  "distractors": {
+   "1": "The admin alone misses other teams' needs.",
+   "2": "Support does not own your objectives.",
+   "3": "One sponsor is too narrow a review."
+  },
+  "quote": "Incorporating their feedback is key to success and facilitates a smooth adoption of the Workfront solution.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-goal-b09",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-7",
+  "prompt": "Why include stakeholder feedback in the objectives?",
+  "options": [
+   "It smooths adoption of Workfront",
+   "It unlocks project preferences",
+   "It raises license counts",
+   "It removes the need for training"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Feedback is key to success and makes adoption smoother.",
+  "distractors": {
+   "1": "Feedback does not change preference locks.",
+   "2": "Licenses are bought, not earned by feedback.",
+   "3": "Feedback does not replace training."
+  },
+  "quote": "Incorporating their feedback is key to success and facilitates a smooth adoption of the Workfront solution.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "s7-goal-b10",
+  "section": 7,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-goal-8",
+  "prompt": "Departments often share projects and resources. How many groups?",
+  "options": [
+   "A few high level groups",
+   "One group per small team",
+   "One group per project",
+   "One group per user"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "When departments work together a lot, a few high level groups might work best.",
+  "distractors": {
+   "1": "Many small groups make shared work harder.",
+   "2": "Projects are not organized as groups.",
+   "3": "Groups per user defeat the purpose of groups."
+  },
+  "quote": "If departments in your organization often work together to manage projects and the resources on those projects, it might not be necessary to divide departments into many smaller groups.",
+  "source": "groups"
+ },
+ {
+  "id": "s7-flow-b03",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-5",
+  "prompt": "What is every approval process tied to?",
+  "options": [
+   "A work item status",
+   "A Job Role",
+   "A Layout Template",
+   "A Queue Topic"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Each approval process corresponds to a certain work item status.",
+  "distractors": {
+   "1": "Job roles can be approvers, but the trigger is a status.",
+   "2": "Layout Templates control the interface.",
+   "3": "Queue Topics can hold a default approval, but the trigger is a status."
+  },
+  "quote": "Each approval process corresponds to a certain work item status in the Workfront system.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s7-flow-b04",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-3",
+  "prompt": "You create a new global approval process. Which running projects use it?",
+  "options": [
+   "None until someone attaches it",
+   "All projects in the system",
+   "All projects in Current status",
+   "Projects from the same template"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Work items never get an approval process automatically; it must be attached.",
+  "distractors": {
+   "1": "A global approval process is only available, not applied.",
+   "2": "Status alone does not attach it.",
+   "3": "Templates only pass it on if it is attached to the template."
+  },
+  "quote": "When you create a work item, it does not automatically have an approval process attached. You must attach one manually if you want to use one.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s7-flow-b05",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-3",
+  "prompt": "Who can attach an approval process to a project?",
+  "options": [
+   "A user with Manage permission",
+   "Any user with View permission",
+   "Only the Group administrator",
+   "Only the project sponsor"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A user with Manage permission to the item attaches the approval process.",
+  "distractors": {
+   "1": "View permission cannot change the item.",
+   "2": "Group administrators are not the only ones.",
+   "3": "The sponsor can be an approver, not the only one who attaches."
+  },
+  "quote": "When you create a work item, it does not automatically have an approval process attached. You must attach one manually if you want to use one.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s7-flow-b06",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-4",
+  "prompt": "How do future projects get the new approval automatically?",
+  "options": [
+   "Attach it to the template",
+   "Lock it for all groups",
+   "Recalculate the timelines",
+   "Add it to a Layout Template"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Attach project approvals to the template so projects created from it carry the approval.",
+  "distractors": {
+   "1": "Locking applies to statuses and preferences, not approvals.",
+   "2": "Recalculation changes dates only.",
+   "3": "Layout Templates do not carry approvals."
+  },
+  "quote": "You can attach project approval processes to a template, and task approval processes to a template task.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "s7-flow-b07",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-6",
+  "prompt": "Where do template tasks go when you attach a template to a project?",
+  "options": [
+   "Bottom of the task list",
+   "They replace the existing tasks",
+   "Into a new subproject",
+   "Top of the task list"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Template tasks are added at the bottom, in addition to existing tasks.",
+  "distractors": {
+   "1": "Existing tasks are kept.",
+   "2": "Attaching does not create a new project.",
+   "3": "They are added at the bottom, not the top."
+  },
+  "quote": "When you attach a template to an existing project, you are modifying some of the information on the project according to that of the template. Some of the information on the project remains unchanged.",
+  "source": "attach-template-to-project-overview"
+ },
+ {
+  "id": "s7-flow-b08",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-7",
+  "prompt": "Attaching a template versus creating from it: what is true?",
+  "options": [
+   "Attaching keeps some project fields",
+   "Both copy every template field",
+   "Attaching deletes existing tasks",
+   "Creating keeps old project fields"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Attaching leaves some existing project fields unchanged; creating copies all template fields.",
+  "distractors": {
+   "1": "Only creating from a template copies all fields.",
+   "2": "Existing tasks are kept.",
+   "3": "A new project has no old fields to keep."
+  },
+  "quote": "Attaching a template to a project is not the same as creating a project from a template.",
+  "source": "attach-template-to-project-overview"
+ },
+ {
+  "id": "s7-flow-b09",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-8",
+  "prompt": "You deactivate a template. What happens to projects made from it?",
+  "options": [
+   "Nothing, they are not affected",
+   "They are set to Dead",
+   "They lose their tasks",
+   "They move to Planning"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Deactivated templates do not affect existing projects created from them.",
+  "distractors": {
+   "1": "Project status does not change.",
+   "2": "Tasks stay on the projects.",
+   "3": "Status does not change."
+  },
+  "quote": "Deactivated templates do not affect existing projects that were created using them.",
+  "source": "edit-templates"
+ },
+ {
+  "id": "s7-flow-b10",
+  "section": 7,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-flow-9",
+  "prompt": "Before changing an in-flight project's group, what should you remove?",
+  "options": [
+   "Group-level approval processes",
+   "The project's Baseline",
+   "All Queue Topics",
+   "The project's custom forms"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Group-level approvals with group statuses can conflict when the group changes.",
+  "distractors": {
+   "1": "Baselines are snapshots and do not conflict.",
+   "2": "Queue Topics are not the documented conflict.",
+   "3": "Custom forms are not the documented conflict."
+  },
+  "quote": "Consider removing the group-level approval processes on the project, or its tasks or issues before updating the group of the project.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "s7-pref-b06",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-4",
+  "prompt": "Which project preference can an admin never unlock for groups?",
+  "options": [
+   "Timeline Calculations",
+   "User Time Off",
+   "Life After Death",
+   "Set new project's status"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Workfront administrators cannot unlock Timeline Calculations preferences.",
+  "distractors": {
+   "1": "User Time Off can be unlocked.",
+   "2": "Life After Death can be set per group.",
+   "3": "New project status can be set per group."
+  },
+  "quote": "Workfront administrators cannot unlock Timeline Calculations preferences.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "s7-pref-b07",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-5",
+  "prompt": "Which status setting cannot change after the status is created?",
+  "options": [
+   "Equates With",
+   "Color",
+   "Name",
+   "Hide Status"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Equates With cannot be modified after the status is created.",
+  "distractors": {
+   "1": "Color can be edited later.",
+   "2": "The name can be edited later.",
+   "3": "Hide Status can be toggled later."
+  },
+  "quote": "Every status must equate with one of these options because this determines how the status functions.",
+  "source": "create-or-edit-a-status"
+ },
+ {
+  "id": "s7-pref-b08",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-5",
+  "prompt": "What does the Equates With value of a custom status decide?",
+  "options": [
+   "How the status functions",
+   "Who may use the status",
+   "The status color",
+   "Which group owns it"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Every status must equate with a built-in option because that decides how it functions.",
+  "distractors": {
+   "1": "Locking and groups decide who uses it.",
+   "2": "Color is a separate setting.",
+   "3": "The group is set elsewhere."
+  },
+  "quote": "Every status must equate with one of these options because this determines how the status functions.",
+  "source": "create-or-edit-a-status"
+ },
+ {
+  "id": "s7-pref-b09",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-6",
+  "prompt": "Which status keys can never be changed?",
+  "options": [
+   "Planning, Current and Complete",
+   "On Hold, Dead and Requested",
+   "None, every key stays editable",
+   "Only issue statuses"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "You cannot change the key code for Planning, Current and Complete statuses.",
+  "distractors": {
+   "1": "These are not the documented fixed keys.",
+   "2": "Keys of custom statuses are also fixed once created.",
+   "3": "The rule covers project statuses too, not only issue statuses."
+  },
+  "quote": "You cannot change the key code for Planning, Current, and Complete statuses.",
+  "source": "create-or-edit-a-status"
+ },
+ {
+  "id": "s7-pref-b10",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-7",
+  "prompt": "A field will be used in math. Which Format should you pick?",
+  "options": [
+   "Number or Currency",
+   "Single line Text",
+   "Paragraph",
+   "Rich text"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Format can't be edited after saving, so pick Number or Currency for math.",
+  "distractors": {
+   "1": "Text cannot be used reliably in calculations.",
+   "2": "Paragraph is free text.",
+   "3": "Rich text is formatted text."
+  },
+  "quote": "This field can't be edited after the form is saved. If you intend to use your field in mathematical calculations, ensure that you select a Number or Currency format.",
+  "source": "design-a-form"
+ },
+ {
+  "id": "s7-pref-b11",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-8",
+  "prompt": "What breaks if you change a custom field's API name later?",
+  "options": [
+   "Reports and integrations using it",
+   "The field label users see",
+   "The custom form's color",
+   "The user's Home Group"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Reports, calculations and integrations refer to the API name.",
+  "distractors": {
+   "1": "The label is separate and can change freely.",
+   "2": "Forms have no color tied to the API name.",
+   "3": "Home Groups are unrelated."
+  },
+  "quote": "Though it's possible to do so, we recommend that you don't change this API name after the custom form is used in Workfront.",
+  "source": "design-a-form"
+ },
+ {
+  "id": "s7-pref-b12",
+  "section": 7,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-pref-8",
+  "prompt": "Which custom field name can you change safely at any time?",
+  "options": [
+   "The label",
+   "The API name",
+   "The status key",
+   "The Equates With value"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Label and API name are not synced, so the label can change without breaking anything.",
+  "distractors": {
+   "1": "Changing the API name breaks references.",
+   "2": "Status keys are not field names and are fixed.",
+   "3": "Equates With belongs to statuses and is fixed."
+  },
+  "quote": "Though it's possible to do so, we recommend that you don't change this API name after the custom form is used in Workfront.",
+  "source": "design-a-form"
+ },
+ {
+  "id": "s7-chg-b01",
+  "section": 7,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-chg-1",
+  "prompt": "What does Adobe call the most common rollout obstacle?",
+  "options": [
+   "Technology-blame",
+   "Over governance",
+   "License shortage",
+   "Timeline drift"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Adobe says the obstacle is not the technology but technology-blame.",
+  "distractors": {
+   "1": "Over governance is a scaling risk, not the named obstacle.",
+   "2": "Licenses are not the named obstacle.",
+   "3": "Not a term from the rollout guide."
+  },
+  "quote": "When teams encounter the challenge of working with new people, new processes, and new tools at once, the tool becomes a target for frustration.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "s7-chg-b02",
+  "section": 7,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-chg-1",
+  "prompt": "When does the tool become a target for frustration?",
+  "options": [
+   "New people, processes and tools at once",
+   "When the pilot team is too small",
+   "When legacy tools stay in place",
+   "When champions lead the change"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Facing new people, processes and tools at the same time leads to technology-blame.",
+  "distractors": {
+   "1": "A small pilot is the recommended start.",
+   "2": "Keeping legacy tools builds safety.",
+   "3": "Champions help adoption."
+  },
+  "quote": "When teams encounter the challenge of working with new people, new processes, and new tools at once, the tool becomes a target for frustration.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "s7-chg-b03",
+  "section": 7,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-chg-2",
+  "prompt": "Which team should you start a rollout with?",
+  "options": [
+   "An eager pilot team",
+   "The largest department",
+   "Every team at once",
+   "The most resistant team"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Start with a team that is eager to innovate and can be a blueprint for others.",
+  "distractors": {
+   "1": "Size is not the criterion; readiness is.",
+   "2": "Everyone at once causes technology-blame.",
+   "3": "A resistant team makes a weak proof of concept."
+  },
+  "quote": "Focus on a proof-of-concept with a team that is eager to innovate and can provide a blueprint for others.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "s7-chg-b04",
+  "section": 7,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-chg-3",
+  "prompt": "On the parallel path, what does the team do?",
+  "options": [
+   "Keeps its workflow and works in the new tool",
+   "Switches fully on day one",
+   "Only tests with sample data",
+   "Waits for the full enterprise design"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The team keeps its current workflow while also working in the new tool.",
+  "distractors": {
+   "1": "That is closer to a clean break.",
+   "2": "Sample data is the first step of the clean break.",
+   "3": "Adobe says not to wait for perfection."
+  },
+  "quote": "This builds muscle memory and confidence without the risk of a single point of failure.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "s7-chg-b05",
+  "section": 7,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-chg-4",
+  "prompt": "Who leads the change inside each team?",
+  "options": [
+   "A champion power user",
+   "The Workfront administrator",
+   "Adobe Support",
+   "The newest team member"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Adobe advises identifying a power user in each team to lead the transition.",
+  "distractors": {
+   "1": "The admin enables, but each team needs its own lead.",
+   "2": "Support does not lead internal change.",
+   "3": "A new member lacks the experience."
+  },
+  "quote": "Identify a power user in each team to lead the transition.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "s7-chg-b06",
+  "section": 7,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-chg-5",
+  "prompt": "How do you build psychological safety in a rollout?",
+  "options": [
+   "Keep legacy tools until users are ready",
+   "Remove old tools on day one",
+   "Mandate the new tool for everyone",
+   "Hide the old reports"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Let teams know legacy tools stay in place until they are comfortable.",
+  "distractors": {
+   "1": "Removing tools early creates fear.",
+   "2": "Mandates cause technology-blame.",
+   "3": "Hiding data removes trust."
+  },
+  "quote": "Let teams know that legacy tools stay in place until they are comfortable with the new workflow.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "s7-chg-b07",
+  "section": 7,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-chg-6",
+  "prompt": "What does forcing everyone to switch on day one cause?",
+  "options": [
+   "Technology-blame",
+   "Faster adoption",
+   "Fewer support tickets",
+   "Cleaner data"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Forcing everyone to switch on the first day causes technology-blame.",
+  "distractors": {
+   "1": "Big-bang switches slow adoption.",
+   "2": "They usually create more tickets.",
+   "3": "Rushed moves do not clean data."
+  },
+  "quote": "Forcing everyone to switch on the first day causes technology-blame.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "s7-chg-b08",
+  "section": 7,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-chg-7",
+  "prompt": "Which rollout don't does Adobe list?",
+  "options": [
+   "Don't ignore the why",
+   "Don't use a pilot team",
+   "Don't celebrate quick wins",
+   "Don't name a champion"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Every team member should understand how the change makes their work more visible.",
+  "distractors": {
+   "1": "A pilot team is a do.",
+   "2": "Celebrating quick wins is a do.",
+   "3": "Naming a champion is a do."
+  },
+  "quote": "Ensure every team member understands how the strategic thread makes their work more visible.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "s7-chg-b09",
+  "section": 7,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-chg-8",
+  "prompt": "What is over governance?",
+  "options": [
+   "Locking the system so tight teams leave",
+   "Letting every team make its own fields",
+   "Running a pilot team first",
+   "Naming a champion per team"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Over governance locks the system down so tightly that teams go back to spreadsheets.",
+  "distractors": {
+   "1": "That is zero governance.",
+   "2": "A pilot is good practice.",
+   "3": "Champions are good practice."
+  },
+  "quote": "Locking down the system so tightly that new teams revert to spreadsheets.",
+  "source": "playbook-how-to-scale"
+ },
+ {
+  "id": "s7-team-b01",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-1",
+  "prompt": "What should groups match in Workfront?",
+  "options": [
+   "The departmental structure",
+   "The day-to-day working teams",
+   "Each project's team",
+   "Each job role"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Adobe recommends configuring groups to match the departmental structure.",
+  "distractors": {
+   "1": "That is what teams are for.",
+   "2": "A project team is set on the project.",
+   "3": "Job roles describe skills, not structure."
+  },
+  "quote": "We recommend that you configure groups to match your departmental structure.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "s7-team-b02",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-1",
+  "prompt": "Who can create a group?",
+  "options": [
+   "Only a Workfront administrator",
+   "Any Standard license user",
+   "Any project owner",
+   "Any team member"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Only a Workfront administrator can create a group; Standard users can create teams.",
+  "distractors": {
+   "1": "Standard users can create teams, not groups.",
+   "2": "Project owners cannot create groups.",
+   "3": "Team members cannot create groups."
+  },
+  "quote": "We recommend that you configure groups to match your departmental structure.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "s7-team-b03",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-2",
+  "prompt": "What can each group keep separate from other departments?",
+  "options": [
+   "Users, templates, custom forms, projects",
+   "Timeline Calculations",
+   "The system domain",
+   "Built-in hour types"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Groups keep their own users, templates, custom forms and projects.",
+  "distractors": {
+   "1": "Timeline Calculations are system-wide and cannot be unlocked.",
+   "2": "The domain is set by Workfront for the whole system.",
+   "3": "Built-in hour types are system-wide."
+  },
+  "quote": "Each group can then keep their Workfront information such as users, templates, and custom forms, and projects separate from those of other departments.",
+  "source": "groups"
+ },
+ {
+  "id": "s7-team-b04",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-3",
+  "prompt": "What should teams match in Workfront?",
+  "options": [
+   "Day-to-day working structure",
+   "The departmental structure",
+   "The license types",
+   "The fiscal year"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Teams match the day-to-day working structure inside departments.",
+  "distractors": {
+   "1": "That is what groups are for.",
+   "2": "Licenses are tracked by groups.",
+   "3": "Fiscal settings are unrelated."
+  },
+  "quote": "We recommend that you configure teams to match the day-to-day working structure of your departmental teams.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "s7-team-b05",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-3",
+  "prompt": "Which can you assign a task to?",
+  "options": [
+   "A team",
+   "A group",
+   "A company",
+   "A portfolio"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Teams can be assigned tasks and issues; groups cannot.",
+  "distractors": {
+   "1": "Groups cannot take task assignments.",
+   "2": "Companies cannot take assignments.",
+   "3": "Portfolios hold projects, not assignments."
+  },
+  "quote": "We recommend that you configure teams to match the day-to-day working structure of your departmental teams.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "s7-team-b06",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-4",
+  "prompt": "Why assign a whole team to a task?",
+  "options": [
+   "The PM does not know who will do it",
+   "To share the project with a group",
+   "To lock the task status",
+   "To skip the approval process"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The PM can assign the team instead of deciding on an individual or job role.",
+  "distractors": {
+   "1": "Sharing is a different action.",
+   "2": "Assignment does not lock status.",
+   "3": "Assignment does not remove approvals."
+  },
+  "quote": "Once a team is created, the Project Manager can assign an entire team to a task instead of deciding on an individual or job role.",
+  "source": "teams-overview"
+ },
+ {
+  "id": "s7-team-b07",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-5",
+  "prompt": "How many Home Groups can a user have?",
+  "options": [
+   "Exactly one",
+   "Up to 14",
+   "One per team",
+   "Unlimited"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A user can be in many groups but has only one Home Group.",
+  "distractors": {
+   "1": "14 is the subgroup level limit.",
+   "2": "Home Groups are not tied to teams.",
+   "3": "Other groups are unlimited, the Home Group is not."
+  },
+  "quote": "A user can belong to more than one group, but they can have only one Home Group.",
+  "source": "home-groups"
+ },
+ {
+  "id": "s7-team-b08",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-6",
+  "prompt": "A Layout Template is assigned to a group. Who sees it?",
+  "options": [
+   "Users with that Home Group",
+   "All members of any team",
+   "Every user in the system",
+   "Only group administrators"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Users who have the group as their Home Group see the Layout Template settings.",
+  "distractors": {
+   "1": "Teams are a separate assignment.",
+   "2": "It is not system-wide.",
+   "3": "It is for the group's users, not only admins."
+  },
+  "quote": "When you assign a Layout Template to a group, all users that have the group assigned as their Home Group can see the settings specified in the Layout Template.",
+  "source": "home-groups"
+ },
+ {
+  "id": "s7-team-b09",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-7",
+  "prompt": "What does a subgroup inherit from its parent group?",
+  "options": [
+   "Its membership",
+   "Its Home Team",
+   "Its Timeline Calculations",
+   "Its license type"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Subgroups inherit the membership of their parent group.",
+  "distractors": {
+   "1": "Home Team is a user setting.",
+   "2": "Timeline Calculations are system-wide.",
+   "3": "License types belong to users."
+  },
+  "quote": "Subgroups inherit the membership of their parent group.",
+  "source": "subgroups"
+ },
+ {
+  "id": "s7-team-b10",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-8",
+  "prompt": "Best practice: route Request Queue requests to whom?",
+  "options": [
+   "A team",
+   "One individual",
+   "The system administrator",
+   "The requester"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Route requests to a team, rather than an individual.",
+  "distractors": {
+   "1": "One person becomes a bottleneck.",
+   "2": "The admin should not handle all requests.",
+   "3": "The requester submitted it."
+  },
+  "quote": "Route requests to a team, rather than an individual.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "s7-team-b11",
+  "section": 7,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L7-team-9",
+  "prompt": "How do you keep the number of request queues low?",
+  "options": [
+   "Use topic groups and queue topics",
+   "Create one queue per team",
+   "Share every queue with everyone",
+   "Use one custom form per queue"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Break one Request Queue down with topic groups and queue topics.",
+  "distractors": {
+   "1": "That multiplies queues.",
+   "2": "Sharing with everyone is advised against.",
+   "3": "Universal forms are preferred."
+  },
+  "quote": "Control the total number of request queues available to users by breaking down a request queue using topic groups and queue topics, rather than creating multiple queues.",
+  "source": "request-queues-bp"
+ }
+]

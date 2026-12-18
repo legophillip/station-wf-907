@@ -64,3 +64,32 @@ a { color: var(--cyan); }
   font: 700 14px var(--mono); padding: 10px 16px; box-shadow: 4px 4px 0 #0008; display: none; z-index: 9; text-transform: uppercase; max-width: 90vw; }
 textarea { width: 100%; min-height: 120px; background: #0008; color: var(--text); border: 2px solid var(--line); font: 12px var(--mono); }
 .timer { color: var(--yellow); }
+/* flags + modal */
+.flagform { margin: 4px 0 8px; } .flagform textarea { min-height: 56px; font: 14px -apple-system, system-ui, sans-serif; padding: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.chip { display: inline-block; background: var(--panel2); color: var(--text); border: 1px solid var(--line); padding: 6px 10px; font: 12px var(--mono); margin: 2px 0; }
+button.chip:active { border-color: var(--cyan); }
+#modal { position: fixed; inset: 0; background: #000a; display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 10; }
+#modal[hidden] { display: none; } #modal .panel { max-width: 420px; width: 100%; }
+input#petname { width: 100%; padding: 12px; font: 18px var(--mono); background: #0008; color: var(--text); border: 2px solid var(--cyan); margin: 10px 0; }
+/* learning path */
+.chapter { margin: 18px 0; } .trail { position: relative; padding: 4px 0; }
+.trail::before { content: ""; position: absolute; left: 32px; top: 0; bottom: 0; border-left: 3px dotted var(--line); }
+.node { display: flex; gap: 10px; align-items: center; width: 64%; text-align: left; padding: 8px; margin: 8px 0; background: var(--panel); color: var(--text);
+  border: 2px solid var(--line); font: 14px -apple-system, system-ui, sans-serif; position: relative; box-shadow: 3px 3px 0 #0008; }
+.node .dot { flex: 0 0 34px; height: 34px; display: flex; align-items: center; justify-content: center; font: 700 14px var(--mono); background: var(--panel2); border: 2px solid var(--line); }
+.node .sub { display: block; font-size: 12px; color: var(--yellow); }
+.node.done { border-color: var(--green); } .node.done .dot { background: var(--green); color: #001; }
+.node.open { border-color: var(--cyan); } .node.locked { opacity: .45; } .node.locked .sub { color: var(--dim); }
+.node.cur { animation: glow 1.4s infinite; } .node.cur .dot { background: var(--cyan); color: #001; }
+@keyframes glow { 50% { box-shadow: 0 0 0 4px #00e5ff55, 3px 3px 0 #0008; } }
+/* companion */
+.petcard { border-color: var(--pink); } .petstage svg, .evolve svg, .petcard svg { image-rendering: pixelated; }
+.bob { display: inline-block; animation: bob 1.6s infinite; } @keyframes bob { 50% { transform: translateY(-4px); } }
+.evolve { animation: evo 1.2s; } @keyframes evo { 0%, 40%, 80% { filter: brightness(4); } 20%, 60%, 100% { filter: none; } }
+.statrow { display: flex; gap: 10px; align-items: center; width: 100%; padding: 8px; margin: 6px 0; background: var(--panel); color: var(--text); border: 2px solid var(--line); text-align: left; font: 14px -apple-system, system-ui, sans-serif; }
+.statrow .sname { flex: 0 0 82px; font: 700 12px var(--mono); text-transform: uppercase; color: var(--cyan); }
+.statrow .sub { display: block; font-size: 11px; color: var(--dim); margin-top: 3px; } .statrow b { font: 700 16px var(--mono); color: var(--yellow); min-width: 28px; text-align: right; }
+.petfight { display: inline-block; vertical-align: bottom; margin-right: 18px; transform: scaleX(-1); }
+.lunge { animation: lunge .4s; } @keyframes lunge { 50% { transform: scaleX(-1) translateX(-26px); } }
+.statrow > .grow { flex: 1; display: block; } .statrow .bar { display: block; }

@@ -28,7 +28,7 @@ The learner found the scenario questions too long and wants to **learn first**. 
 
 **Briefing cards** go in `questions/learn-<name>.json`. See `questions/learn-examples.json`.
 - `term`: the Adobe term as the docs write it (≤45 characters).
-- `plain`: what it is, in your own simple words (≤160 characters, one or two short sentences). No jargon beyond the term itself.
+- `plain`: the teaching text, in your own simple words: **2–4 sentences, 150–560 characters**. Say what it is, how it works or where you find it in Workfront, and the rule, limit or common mix-up the exam likes to test. Use the exact Adobe terms and avoid other jargon.
 - `fact`: one or two sentences copied verbatim from the doc (40–280 characters). This is "the exam wording" the learner should recognise.
 - One card = one idea. Prefer the terms and rules the exam objectives touch.
 
@@ -39,3 +39,10 @@ The learner found the scenario questions too long and wants to **learn first**. 
 - Every briefing card gets 1 or 2 short questions, worded differently (e.g. term → meaning, and meaning → term).
 
 See `s1-ks-b01` in `questions/s1-examples.json`.
+
+## Learning path (added 2026-12-18)
+The app now has a **path** that goes topic by topic. One topic = one exam objective (see `objectives.md`), in order S1 obj 1 → S7 obj 5.
+- For each topic, the briefing cards with that `section` + `objective` are shown **in file order**. Order them as a lesson: basics first, then rules, then exceptions and mix-ups.
+- The cards for a topic together must **teach everything needed to answer that objective's exam questions**, usually 4–8 cards per objective. One card = one idea.
+- After the cards, the learner takes the topic quiz: the short questions (`learn` linked) plus the objective's scenario questions.
+- Files: `questions/learn-s<N>.json` (cards) and `questions/s<N>.json` (questions). Each section has its own files.

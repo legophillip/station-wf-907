@@ -1,0 +1,515 @@
+[
+ {
+  "id": "L4-docs-1",
+  "section": 4,
+  "objective": 1,
+  "term": "Documents",
+  "plain": "Document management is the everyday home for files in Workfront. You upload files to the Documents tab of a project, task or issue, sort them into folders, add new versions, share them and request approvals. Moving a document into a folder or onto another object only changes its links, the file itself is not relocated.",
+  "fact": "Organizing documents simply creates links between the documents and the objects you associate them with. It does not relocate them in the system.",
+  "source": "create-documents-folder"
+ },
+ {
+  "id": "L4-docapp-1",
+  "section": 4,
+  "objective": 1,
+  "term": "Document approval",
+  "plain": "A document approval is the simple way to get a yes or no on a file. You add approvers in the Approvals section of the document Summary, by user name or, if your admin allows it, by email for people without Workfront. You cannot request approval from teams or groups, and there is no markup or stage workflow, so choose a proof when reviewers need to mark up the file.",
+  "fact": "You can request approval from managers or other users for a document in Adobe Workfront.",
+  "source": "request-document-approvals"
+ },
+ {
+  "id": "L4-resubmit-1",
+  "section": 4,
+  "objective": 1,
+  "term": "Resubmit",
+  "plain": "A document approval decision stays on the document even after you upload a new version. If the first version was approved with changes, the new version still shows that decision. To ask for a fresh decision, open the Approvals section in the Summary, click the More icon and choose Resubmit.",
+  "fact": "Document approval decisions are not automatically reset when you upload a new version.",
+  "source": "request-document-approvals"
+ },
+ {
+  "id": "L4-proof-1",
+  "section": 4,
+  "objective": 1,
+  "term": "Proof",
+  "plain": "A document only stores a file, while a proof adds a review on top of it. Reviewers open the proof in the proofing viewer, add comments and markups and make decisions such as Approved or Changes required. When you proof a document, Workfront copies it to the proofing servers, even if the original is linked from an external provider.",
+  "fact": "When you use proofing in Workfront, the document is copied and added to the proofing servers.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "L4-pviewer-1",
+  "section": 4,
+  "objective": 1,
+  "term": "Proofing viewer",
+  "plain": "The proofing viewer is the screen where reviewers look at a proof. It has markup tools to draw on the content, a comments panel, version compare and the Make Decision button. Use proofing instead of a plain document approval when people need to point at exact spots in the file and discuss them.",
+  "fact": "The proofing viewer contains tools for marking content and making comments.",
+  "source": "document-approvals-and-proofing"
+ },
+ {
+  "id": "L4-ftypes-1",
+  "section": 4,
+  "objective": 1,
+  "term": "Supported proofing file types",
+  "plain": "Proofing works for static files, video, audio, web captures and interactive content. Reviewers do not need the program that made the file, because the proofing viewer shows it for them. Files must be under 4 GB, and Word and PowerPoint files must be under 512 MB.",
+  "fact": "You can share and review various types of files with your reviewers, even if they do not have the software used to create the files (such as Photoshop or Illustrator) installed on their machines.",
+  "source": "supported-proofing-file-types"
+ },
+ {
+  "id": "L4-simple-1",
+  "section": 4,
+  "objective": 1,
+  "term": "Simple Proof",
+  "plain": "When you click Create Proof on a document you choose Simple Proof or Advanced Proof. A Simple Proof has no workflow and uses your default proof settings, which is the fastest option for a quick review. An Advanced Proof lets you pick a Basic or Automated workflow and change the proof settings first. You can still add a workflow to a simple proof later.",
+  "fact": "This option creates a proof with no workflow attached and applies the default proof settings.",
+  "source": "generate-proof-for-a-document"
+ },
+ {
+  "id": "L4-autogen-1",
+  "section": 4,
+  "objective": 1,
+  "term": "Automatically generate proofs",
+  "plain": "Automatically generate proofs when uploading documents is a setting in your own user profile, not a system setting. When it is on, every document you upload becomes a simple proof, and a new proof made by drag-and-drop is shared only with you at first. It does not work for documents uploaded to a folder linked with Experience Manager Assets.",
+  "fact": "If you have Automatically generate proofs when uploading documents enabled in your user profile, the system automatically creates a simple proof.",
+  "source": "generate-proof-for-a-document"
+ },
+ {
+  "id": "L4-cloud-1",
+  "section": 4,
+  "objective": 1,
+  "term": "Adobe cloud storage",
+  "plain": "Some organizations use Adobe cloud storage instead of legacy Workfront storage, and they see a new Documents area. There, classic proofing is not available, so reviews run through Workfront review and approval with Frame.io. Several legacy features, such as check out, linking external folders and sharing single documents, are also missing there.",
+  "fact": "Proofing is unavailable if your organization is on Adobe cloud storage. Instead, you can use Workfront review and approval with the Frame.io integration.",
+  "source": "document-approvals-and-proofing"
+ },
+ {
+  "id": "L4-markup-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Markup tools",
+  "plain": "Markup tools let a reviewer point at the exact spot a comment is about. In the proofing viewer you click Add comment, pick a tool such as freehand line, arrow, highlight, rectangle or polyline, mark the area and type the comment. Text proofs get a Text tool for marking words, and in static proofs one comment can mark areas on several pages.",
+  "fact": "To draw attention to a specific location on the proof, click the markup tool you want in the toolbar, then mark the area of the proof that you want to comment on",
+  "source": "comment-on-proof-1"
+ },
+ {
+  "id": "L4-tag-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Tag users",
+  "plain": "You can pull someone into a proof by tagging them in a comment. Type @ and pick the user by name or email, and they are added to the proof's workflow. Proof creators, owners and users with the right permissions can tag people outside the current workflow. You can also attach a file to a comment, up to 30 MB.",
+  "fact": "To tag another user in your comment and add them to the proof's workflow, type @ in the comment box, then type the user's name or email address and select the user in the menu that appears.",
+  "source": "comment-on-proof-1"
+ },
+ {
+  "id": "L4-actions-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Proof actions",
+  "plain": "Actions are labels you put on a proof comment to track the work it needs, for example to tell a designer which corrections to make. The designer can then set another action to show the change is done. If you see no actions on comments, your organization has not set them up, so talk to your proofing system administrator.",
+  "fact": "Proof actions are a “flag” or “label” on a comment and are often used to indicate an action has been taken or needs to be taken regarding the comment.",
+  "source": "manage-proof-comments"
+ },
+ {
+  "id": "L4-resolve-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Resolve comments",
+  "plain": "Resolving a comment marks it as handled. You click the check mark on the comment, a green check mark appears and the person who wrote the comment gets an email. You or another reviewer can reopen a resolved comment, and you can filter the comments list by resolved status and by actions.",
+  "fact": "You can mark comments resolved after they been addressed. You can re-open a comment that you or another reviewer has resolved.",
+  "source": "resolve-proof-comments"
+ },
+ {
+  "id": "L4-viewer-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Send me email notifications about",
+  "plain": "The proofing viewer has its own Settings in the left toolbar. Send me email notifications about picks which proof emails you get, such as All activity, Replies to my comments, Decisions or Final decision, and it applies only to the proof you have open. Show markups, Show pins and Use expanded markup tools apply to all proofs you open. The default email setting is Daily summary.",
+  "fact": "The system default is Daily summary (also seen as Not Set). If you or your reviewers do not make any other changes, all your proofs have this setting.",
+  "source": "configure-proofing-viewer-settings"
+ },
+ {
+  "id": "L4-decision-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Make Decision",
+  "plain": "Approvers click Make Decision at the top of the proofing viewer. Approved means ready to move on, Approved with changes means small fixes are needed but you do not need to see them again, and Changes required means you want to see another revision first. Not relevant means no decision is needed from you.",
+  "fact": "The proof requires changes and you need to see another revision before it moves to the next stage of the Automated Workflow.",
+  "source": "make-decisions-on-proof"
+ },
+ {
+  "id": "L4-roles-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Proof roles",
+  "plain": "A proof role is given to each person when they are invited to one proof, and it sets what they can do on that proof. Read Only can only view, Reviewer can comment and mark up but not decide, Approver makes decisions, and Reviewer & Approver does both. Author and Moderator get edit rights, such as creating new versions and adding reviewers.",
+  "fact": "If you are assigned the Reviewer role, you are being asked to review the proof by adding markups and comments, but you do not have the option to approve or deny the proof.",
+  "source": "proof-roles"
+ },
+ {
+  "id": "L4-aw-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Automated Workflow",
+  "plain": "An Automated Workflow splits the review of a proof into stages that run one after another or at the same time. A stage can start manually, when the proof is created, at a deadline or date, or when the stage before it gets a decision. Use it when groups must review in a set order, when the same people review often, or when some review should stay private.",
+  "fact": "Automated Workflows allow you to create a series of sequential or parallel review stages, establish dependencies between these stages, and limit their visibility to certain users.",
+  "source": "automated-workflow"
+ },
+ {
+  "id": "L4-pdm-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Primary decision maker",
+  "plain": "Each stage in an Automated Workflow can have a primary decision maker. Once that person decides, the other decisions in the stage are no longer needed. A similar setting, Only require one decision, completes the stage as soon as any one reviewer decides. Stages can also have a deadline and a lock, for example when the next stage starts.",
+  "fact": "You can appoint a primary decision maker for a stage. This person's decision renders all other decisions for the stage unnecessary.",
+  "source": "automated-workflow"
+ },
+ {
+  "id": "L4-priv-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Private stages",
+  "plain": "A private stage is an Automated Workflow stage whose comments only its own reviewers can see. By default every reviewer sees all comments, so an agency can use a private stage for its internal review before the client stage. Users with edit rights on the proof still see private stages, and private comments are left out of emails to people who cannot see them.",
+  "fact": "Private stages are only visible to reviewers added to those stages.",
+  "source": "automated-workflow"
+ },
+ {
+  "id": "L4-login-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Login required",
+  "plain": "Login required is a proof security setting that makes every reviewer log in with an email and password, or SSO, before they see the proof. It can be set for the whole account or for one proof. When it is on, guest reviewers cannot be added and nobody can subscribe to the proof, so it fits confidential work.",
+  "fact": "When enabled, users cannot share the proof with Guest reviewers or subscribe to proofs.",
+  "source": "proof-security-overview"
+ },
+ {
+  "id": "L4-esign-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Electronic signature",
+  "plain": "Electronic signature is a proof setting that makes reviewers confirm a decision with their email and password. It helps companies meet security standards such as ISO. Like Login required, it can be turned on for all proofs at the account level or for a single proof in Proofing Viewer Settings on the document.",
+  "fact": "When the electronic signature setting is enabled on a proof, an electronic signature box prompts any reviewer who makes a decision to provide their email and password.",
+  "source": "proof-security-overview"
+ },
+ {
+  "id": "L4-lock-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Lock proof when all decisions are made",
+  "plain": "This proof setting locks the proof once the final approver has decided, so reviewers cannot add comments or change their decision later. You find it in Proofing Viewer Settings on the document, next to options such as Allow downloading the original file and Allow sharing proof via public URL or embed code. Your Workfront administrator can lock some settings at account level.",
+  "fact": "You can set a proof state to lock when the final Approver makes their decision.",
+  "source": "edit-proof-settings"
+ },
+ {
+  "id": "L4-defaults-1",
+  "section": 4,
+  "objective": 2,
+  "term": "Proofing defaults",
+  "plain": "Proofing defaults are personal settings for proofs you create, found in Personal Settings on the Proofing defaults tab. They cover your default email alert, message templates, your default proof role and markup color, and settings such as Login required or Block download of the original file. Each new proof or proof version you create starts with them.",
+  "fact": "These defaults are applied each time you generate a first-time proof or upload a new proof version in Workfront.",
+  "source": "set-proof-defaults"
+ },
+ {
+  "id": "L4-version-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Upload a new version",
+  "plain": "To add a new version, drag the new file on top of the existing document, or select the document and click Add New > Version. Workfront keeps all versions in the Versions section of the document Summary, where you can view them, download one or click Download All. If the new file has a different name, the document shows the newer file name.",
+  "fact": "If the file name of the new version is different from the file name of the previous version, Workfront displays the document with the newer file name.",
+  "source": "upload-new-document-version"
+ },
+ {
+  "id": "L4-delver-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Delete a document version",
+  "plain": "You can delete a single version that was uploaded by mistake and keep the rest of the document. Only one version can be deleted at a time, the Delete option shows only when there are at least 2 versions, and a deleted version cannot be recovered. Version numbers are not reused, and updates and comments on the deleted version stay in Workfront.",
+  "fact": "If you upload a new version after deleting a version, the new version receives the next sequential number.",
+  "source": "manage-document-versions"
+ },
+ {
+  "id": "L4-pver-1",
+  "section": 4,
+  "objective": 3,
+  "term": "New proof version",
+  "plain": "You can create a new version of a proof and compare it with earlier ones, but you need Edit rights on the proof. Access is per version, so a user shared on a later version cannot see earlier ones unless you grant it. Add new > Version > Proof and Create proof > Advanced carry the default proof settings over, while Create proof > Simple does not.",
+  "fact": "Add new > Version > Proof: If you select this option, default proof settings carry over from the previous version.",
+  "source": "create-new-proof-version"
+ },
+ {
+  "id": "L4-checkout-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Check out",
+  "plain": "Checking out a document locks it so nobody else can delete it or upload a new version while you work. Only one user can check it out at a time, and it stays checked out after you log out. Others with manage access can still edit details, share, download, approve and proof it. Only the user who checked it out or a Workfront administrator can check it back in.",
+  "fact": "You can check out a document to prevent other users from deleting it or uploading a new version of it.",
+  "source": "check-out-documents"
+ },
+ {
+  "id": "L4-docperm-1",
+  "section": 4,
+  "objective": 3,
+  "term": "View and Manage (documents)",
+  "plain": "You share a document from its More menu with users, teams, roles, groups or companies. View lets people review, download and share it, and Manage gives full access such as edit, delete, new versions and check out. The uploader gets Manage by default, and the advanced options let you switch single abilities off. You can only share with active users, teams, roles or companies.",
+  "fact": "The user who uploads a document to Workfront has Manage permissions to it, by default.",
+  "source": "document-permissions"
+ },
+ {
+  "id": "L4-docshare-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Share a document",
+  "plain": "Sharing a document gives the same access to every version and every proof of that document. Who has access can be Only invited people can access, which is the default, or Everyone in the system can view. You can also make a document public to external users with a public link, so use care with confidential files.",
+  "fact": "When you share a document, users have the same access to all the document versions and all the document proofs.",
+  "source": "document-permissions"
+ },
+ {
+  "id": "L4-docal-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Access level (Documents)",
+  "plain": "What a user can really do with a shared document depends on two things: the permission you grant and their access level. In the access level, the Documents setting has options such as Create, Delete, Share, Share Documents Publicly and Share System-wide. Restricting a higher object, for example deleting projects, does not restrict lower objects like documents.",
+  "fact": "When you share any object with another user, the recipient's rights on it are determined by a combination of two things",
+  "source": "grant-access-documents"
+ },
+ {
+  "id": "L4-perm-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Inherited permissions (documents)",
+  "plain": "Documents and folders get their permissions from the object they belong to. In the new Documents area, uploading to a task or issue creates a system-generated folder named after it that inherits its permissions, and subfolders inherit from their parent folder. So people who can see the task can see its documents unless inheritance is restricted.",
+  "fact": "This folder is linked to the task or issue and inherits its permissions.",
+  "source": "create-documents-folder"
+ },
+ {
+  "id": "L4-attach-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Inherited permissions (attached)",
+  "plain": "A document inherits permissions only from the object it was attached to. If you move it into a folder on that same object, it takes the folder's permissions too. If you move it into a folder on a parent or grandparent object, such as the project, it does not inherit that folder's permissions.",
+  "fact": "An attached document inherits permissions only from the object where it was attached.",
+  "source": "share-a-document-folder"
+ },
+ {
+  "id": "L4-folder-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Share a document folder",
+  "plain": "You can share a whole folder with View it or Manage it, plus advanced settings for Download, Share and Delete. Only folders in the top five levels can be shared, deeper folders inherit from the folder above, and smart folders cannot be shared. Folder sharing is not copied when you create a project from a template or copy a work item.",
+  "fact": "The folder must be in the top five levels of a folder hierarchy on an object.",
+  "source": "share-a-document-folder"
+ },
+ {
+  "id": "L4-highest-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Highest access wins (folders)",
+  "plain": "Sharing a project, task or issue also shares its document folders. View on the object gives View on the folder, and Contribute or Manage on the object gives Manage on the folder. If the object and the folder are shared at different levels, the user gets the higher of the two for documents in the folder.",
+  "fact": "If you grant one type of access (View, Contribute, or Manage) to the parent object, and another type to the folder, your recipients have the highest of those two types of access to documents within the folder",
+  "source": "share-a-document-folder"
+ },
+ {
+  "id": "L4-never-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Never inherit document access",
+  "plain": "Never inherit document access from projects, tasks, issues, etc is an access level restriction under Set additional restrictions. Users with it do not get document access through the objects or folders shared with them. To give such a user a document, you must share that document directly. Users can also remove inherited permissions by hand on a single document.",
+  "fact": "To restrict inherited permissions for documents from higher ranking objects, click Set additional restrictions, then select Never inherit document access from projects, tasks, issues, etc.",
+  "source": "grant-access-documents"
+ },
+ {
+  "id": "L4-cshare-1",
+  "section": 4,
+  "objective": 3,
+  "term": "Sharing on Adobe cloud storage",
+  "plain": "On Adobe cloud storage you cannot share a single document. Instead you manage access on the project, task or issue that holds it. Be careful, because sharing a project can also show sensitive project information such as financials, depending on the permission level you choose.",
+  "fact": "If your Workfront instance uses Adobe cloud storage, you cannot share individual documents directly.",
+  "source": "document-permissions"
+ },
+ {
+  "id": "L4-cprov-1",
+  "section": 4,
+  "objective": 4,
+  "term": "Cloud Providers",
+  "plain": "Before anyone can link files from Box, Dropbox, Google Drive, OneDrive, SharePoint and similar services, a Workfront administrator must enable each provider. This is done in Setup > Documents > Cloud Providers by selecting the integrations you want and clicking Save. Custom providers are added on the separate Custom Integration page.",
+  "fact": "Before you link documents or folders, your Workfront administrator must enable this functionality for each document provider, or for a custom document integration, as described in Configure document integrations.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "L4-prevent-1",
+  "section": 4,
+  "objective": 4,
+  "term": "Prevent Users From Storing Documents",
+  "plain": "On the Cloud Providers page an admin can select Prevent Users From Storing Documents in Workfront. Then files are kept only in the external document service and linked into Workfront, instead of being uploaded to Workfront storage. This is the main restriction to use when a company wants its files to stay in its own storage.",
+  "fact": "You can also configure Workfront so that documents are stored only in document services applications and not in Workfront itself.",
+  "source": "configure-document-integrations"
+ },
+ {
+  "id": "L4-storage-1",
+  "section": 4,
+  "objective": 4,
+  "term": "Document storage (linked)",
+  "plain": "A linked document stays with the external cloud provider, and Workfront shows a link with the provider's icon. There are two exceptions: thumbnails and preview images may be stored on Workfront servers, and proofing copies the document to the proofing servers. Linked files can still be proofed and approved like uploaded files.",
+  "fact": "Documents that are linked to Workfront from an external application are stored with the external cloud provider, not within Workfront.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "L4-custom-1",
+  "section": 4,
+  "objective": 4,
+  "term": "Custom Integration",
+  "plain": "If a company's storage is not in the standard list, it can use a custom document integration. Developers first build it with the Document Webhooks API, then an admin adds it in Setup > Documents > Custom Integration with a Name, a Base API URL and an Authentication Type of OAuth or ApiKey. The Name you enter is what users see in Workfront.",
+  "fact": "A custom document integration allows Workfront users to link files into Workfront from practically any system, provided that the system is made to work with Workfront.",
+  "source": "configure-document-integrations"
+ },
+ {
+  "id": "L4-ext-1",
+  "section": 4,
+  "objective": 4,
+  "term": "Linked folders",
+  "plain": "You can link a whole folder from an external provider, and changes made in the provider sync to Workfront. Workfront syncs the folder with the credentials of the user who first linked it, not the person viewing it. So if that user loses access, everyone loses the folder contents in Workfront.",
+  "fact": "When synchronizing folder content from an external document application, Workfront uses the credentials of the user who originally linked the folder.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "L4-names-1",
+  "section": 4,
+  "objective": 4,
+  "term": "Folder access rights",
+  "plain": "Access in Workfront and access in the external app are separate things for linked folders. A user who can see the linked folder in Workfront but has no access to it in the external application sees only the names of the files and folders, not their contents. This keeps files that are restricted in the provider protected.",
+  "fact": "If users do not have access to view files and folders in the external application, but do have access to view the linked folder via Workfront, they can view only the names of the files and folders in Workfront, not their contents.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "L4-relink-1",
+  "section": 4,
+  "objective": 4,
+  "term": "Relink a folder",
+  "plain": "A linked folder depends on the user who linked it. If that user is removed from Workfront, or loses access to the external app, for example by leaving the company, nobody can reach the folder contents through Workfront. An active user with rights to the folder in the external application must then link it again.",
+  "fact": "If the user who originally linked the folder is removed from the Workfront system, users are no longer able to access content on the linked folder via Workfront.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "L4-disable-1",
+  "section": 4,
+  "objective": 4,
+  "term": "Disable document integrations",
+  "plain": "An admin can switch off a provider by deselecting it in Setup > Documents > Cloud Providers, or by disabling a SharePoint or custom integration. The links to that provider's documents then disappear from Workfront, and users cannot add more documents from it. Use this when a provider is no longer allowed.",
+  "fact": "When you disable the connection between Workfront and a document provider, the links to the documents disappear from Workfront.",
+  "source": "disable-document-integrations"
+ },
+ {
+  "id": "L4-dropbox-1",
+  "section": 4,
+  "objective": 4,
+  "term": "Renaming linked documents",
+  "plain": "Renaming a linked document or folder only changes the name in the app where you do it, so rename in both places to keep names matching. Deleting a linked item in the external app leaves it in Workfront until you also delete it there. Dropbox is special: it links by file path, so moving, renaming or deleting a Dropbox file breaks the link.",
+  "fact": "Dropbox stores documents based on the file path. Because of this, if a file linked from Dropbox is moved, renamed, or deleted, it becomes inaccessible in Workfront.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "L4-aemov-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Experience Manager integration",
+  "plain": "The native Experience Manager integration connects Workfront work with assets in Adobe Experience Manager Assets as a Cloud Service or Experience Manager Assets Essentials. You can send documents to Experience Manager, link assets into Workfront, create linked folders and map metadata. It is set up inside Workfront, unlike the older connectors that were installed in AEM.",
+  "fact": "The integration between Workfront and Experience Manager Assets or Assets Essentials helps organizations improve content velocity and time-to-market by intrinsically connecting work and digital asset management.",
+  "source": "aem-asset-integrations"
+ },
+ {
+  "id": "L4-aemlegacy-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Legacy and enhanced connectors",
+  "plain": "Before the native integration, Workfront used the Workfront for AEM Assets legacy connector and later the enhanced connector, which were installed as packages in AEM. Adobe does not support running those connectors and the native Experience Manager integration together. Organizations migrate from the old connector instead of running both.",
+  "fact": "Adobe does not support using the legacy or enhanced connectors and Experience Manager integration in parallel.",
+  "source": "aem-asset-integrations"
+ },
+ {
+  "id": "L4-aempre-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Admin Console and Organization ID",
+  "plain": "The native Experience Manager integration only works when Workfront is onboarded to the Adobe Admin Console with an Organization ID. The user who sets it up must have both Workfront and Experience Manager Assets or Assets Essentials assigned as products. If Workfront is not in the Admin Console, the Experience Manager Assets page does not appear in Setup.",
+  "fact": "Workfront must be in an Admin Console with an assigned Organization ID.",
+  "source": "aem-asset-integrations"
+ },
+ {
+  "id": "L4-aemsetup-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Add Experience Manager Integration",
+  "plain": "An admin goes to Setup > Documents > Experience Manager Assets and clicks Add Experience Manager Integration. You enter a Name, the Navigation URL fills in by itself, and you choose the Experience Manager Assets repository. Pick the repository carefully, because it cannot be changed after the first save. Users see the Name under Add New, so it may not say Experience Manager.",
+  "fact": "Due to the complexity of the integration, you can't change the repository after you save the initial configuration.",
+  "source": "configure-aacs-integration"
+ },
+ {
+  "id": "L4-aemmeta-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Metadata mapping (Experience Manager)",
+  "plain": "In the integration's metadata section you map Workfront fields, built-in or custom, to Experience Manager Assets fields. Mapping goes one way only, from Workfront to Experience Manager, and it happens when an asset is first pushed from Workfront. To map a field to tags, choose xcm:keywords, and the values must match the tags exactly, in lowercase with no spaces.",
+  "fact": "You can map metadata only in one direction: from Workfront to Experience Manager.",
+  "source": "configure-aacs-integration"
+ },
+ {
+  "id": "L4-aemmap-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Field mapping rule",
+  "plain": "One Workfront field can feed several Experience Manager Assets fields, but several Workfront fields cannot feed one Experience Manager field. If you need to combine values, build a calculated field in Workfront, for example a comma-separated list for tags, and map that single field. Workfront DAM metadata mapping follows the same rule.",
+  "fact": "You can map a single Workfront field to multiple Experience Manager Assets fields. You can't map multiple Workfront fields to a single Experience Manager Assets field.",
+  "source": "configure-aacs-integration"
+ },
+ {
+  "id": "L4-aemsend-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Send to (Experience Manager)",
+  "plain": "Users send a Workfront document to Experience Manager with Send to, then pick the integration and a folder. Mapped metadata, including metadata from parent objects like the project, goes along the first time, and later Workfront changes need a new version to update it. Uploaded documents still count toward Workfront storage, while assets linked from Experience Manager do not.",
+  "fact": "Documents uploaded and sent from Workfront to Assets Essentials still count against your overall document storage. Assets linked from Assets Essentials don't count towards overall storage.",
+  "source": "send-to-aem"
+ },
+ {
+  "id": "L4-aemfolder-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Linked folder (Experience Manager)",
+  "plain": "A folder linked with Experience Manager shows its assets in both Workfront and Experience Manager, so you do not have to send each asset. Users create it on a project with Add New, the integration, then Create linked folder. Its name is built from the portfolio, program and project and cannot be changed, and you cannot create a new document or proof version inside it.",
+  "fact": "The linked folder is created in the location specified by the Workfront administrator when they set up the integration. Each integration can have only one folder location for linked folders.",
+  "source": "create-linked-folder"
+ },
+ {
+  "id": "L4-aemwf-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Workflows (Experience Manager)",
+  "plain": "The integration can run workflows such as Create Adobe Experience Manager linked folders and Publish assets that are sent to Adobe Experience Manager Assets. An admin sets them up in the integration and assigns them to project templates, and they run when a project is created from that template. A folder tree can hold up to 100 linked folders.",
+  "fact": "As a Workfront administrator, you can configure workflows in Workfront, then assign them to Project Templates.",
+  "source": "configure-aacs-integration"
+ },
+ {
+  "id": "L4-advisor-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Content Advisor",
+  "plain": "Content Advisor is the picker used to find and link assets from Experience Manager Assets inside Workfront, with AI Search and smart suggestions. It is not available for Assets Essentials. Linked content stays in Experience Manager, and changes made there show in Workfront. The AI features need a signed GenAI Rider.",
+  "fact": "You can now use Content Advisor to link content from Experience Manager Assets directly within Workfront. Content Advisor is not available for Assets Essentials.",
+  "source": "link-to-aem"
+ },
+ {
+  "id": "L4-aemmove-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Move to a linked folder",
+  "plain": "Assets as a Cloud Service and Assets Essentials mostly work the same in Workfront, but some features are Cloud Service only. You can drag a document onto a linked Experience Manager Assets folder to move it, and after the move it no longer shows in the Workfront document list. Edits made while it is moving are lost.",
+  "fact": "This functionality is only available for Experience Manager Assets as a Cloud Service. It is not available for Experience Manager Assets Essentials.",
+  "source": "send-to-aem"
+ },
+ {
+  "id": "L4-aem-1",
+  "section": 4,
+  "objective": 5,
+  "term": "Experience Manager Assets Essentials",
+  "plain": "Proofing works with Experience Manager assets too, but there is a catch. The Automatically generate proofs when uploading documents setting in your profile does not work for documents uploaded to a folder linked with Adobe Experience Manager Assets. You create the proof on the linked asset yourself instead.",
+  "fact": "This setting does not work if the document is uploaded to a folder linked with Adobe Experience Manager Assets.",
+  "source": "generate-proof-for-a-document"
+ }
+]

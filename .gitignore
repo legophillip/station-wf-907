@@ -2,3 +2,4 @@ downloads/
 scratch/
 .DS_Store
 __pycache__/
+docs/.lock

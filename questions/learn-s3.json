@@ -1,0 +1,452 @@
+[
+ {
+  "id": "L3-bl-1",
+  "section": 3,
+  "objective": 1,
+  "term": "Baseline",
+  "plain": "A Baseline is a saved snapshot of a project at one moment, usually the plan that was approved. Later you compare it to the current plan to spot scope creep, slipping dates and rising costs. It stores the project name, dates and financial information, but not custom field values. You find it in the Baselines area of the project's left panel.",
+  "fact": "A baseline takes a snapshot of the name, dates, and financial information of the project. The baseline does not include the values of custom fields on the project.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "L3-bl-2",
+  "section": 3,
+  "objective": 1,
+  "term": "Automatic baseline",
+  "plain": "A Workfront administrator or group administrator can set a project preference so Workfront creates a Baseline automatically each time a project's status changes to Current. The first Baseline created becomes the default one. Any other Baselines during the life of the project you create by hand with New Baseline.",
+  "fact": "Enabling this setting automatically creates a baseline for a project every time a project's status changes to Current. The first created baseline is the default one.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "L3-bl-3",
+  "section": 3,
+  "objective": 1,
+  "term": "Default Baseline",
+  "plain": "A project can have many Baselines, but one is marked as the Default Baseline. In one view or report you can only compare a given Baseline with the Default Baseline, never two other Baselines side by side. You can change which Baseline is the Default at any time.",
+  "fact": "You can only view information from a given baseline and the Default baseline in the same report. You can modify which baseline you consider to be the Default baseline any time during the life of the project.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "L3-bl-4",
+  "section": 3,
+  "objective": 1,
+  "term": "Baseline Task report",
+  "plain": "When you create a Baseline, Workfront also captures each task's information as baseline tasks. To compare many fields at once, build a Baseline report (project level) or a Baseline Task report (task level). A Baseline must exist first, and Adobe suggests a Project Name grouping to keep the report readable.",
+  "fact": "You must create a baseline before you can create a Baseline or Baseline Task report.",
+  "source": "create-baselines"
+ },
+ {
+  "id": "L3-co-1",
+  "section": 3,
+  "objective": 1,
+  "term": "Change Order",
+  "plain": "Change Order is one of the four default issue types, next to Bug Report, Issue and Request. Use it to log a request to update or revise agreed work, so the scope change is tracked and can be approved on the project. It is the tool for capturing a single change, while a Baseline shows the total drift over time.",
+  "fact": "Change Order Used to track issues that need to be updated or revised.",
+  "source": "customize-default-issue-types"
+ },
+ {
+  "id": "L3-itype-1",
+  "section": 3,
+  "objective": 1,
+  "term": "Issue types",
+  "plain": "A Workfront administrator can rename the four default issue types in Setup > Project Preferences > Statuses > Issues, for example to match company wording. You can change the label but not what the type does, and you cannot create extra issue types. Each issue type keeps the statuses New, In Progress and Closed, which can be renamed but not deleted.",
+  "fact": "You can modify the label for an issue type, but you can't change its function.",
+  "source": "customize-default-issue-types"
+ },
+ {
+  "id": "L3-conv-1",
+  "section": 3,
+  "objective": 1,
+  "term": "Convert an issue",
+  "plain": "When an issue turns out to need real work, for example a Change Order that grows, you convert it to a task or to a project. Most issue information moves to the new object, but approvals on the issue are removed. Permissions on the original issue are not transferred to the new task or project.",
+  "fact": "If more work needs to be done to complete an issue after the issue is submitted, you can convert the issue to a project or to a task.",
+  "source": "convert-issues"
+ },
+ {
+  "id": "L3-conv-2",
+  "section": 3,
+  "objective": 1,
+  "term": "Resolving Object",
+  "plain": "When you convert an issue, the new task or project becomes the issue's Resolving Object. If you keep the issue and tie its resolution to the new work, the issue's status and percent complete follow the task or project. Once the issue is Closed, it stays Closed even if the task or project is reopened.",
+  "fact": "Workfront overwrites the Resolving Object of the issue when you convert it to a task or an project.",
+  "source": "convert-issues"
+ },
+ {
+  "id": "L3-recalc-1",
+  "section": 3,
+  "objective": 1,
+  "term": "Recalculate Timeline",
+  "plain": "Changes outside the project, like new schedules or personnel time off, do not move project dates right away. They only take effect when the timeline is recalculated, either automatically (nightly or on scope change) or manually by a user with Manage permissions. Recalculate when you need the plan to show the real impact of a change.",
+  "fact": "The project timeline is impacted when the timeline is recalculated. External influences do not take effect on your project until the recalculation occurs.",
+  "source": "recalculate-project-timeline"
+ },
+ {
+  "id": "L3-bc-1",
+  "section": 3,
+  "objective": 2,
+  "term": "Business Case",
+  "plain": "The Business Case is the project's pitch before work starts. Its areas are Project Info, Goals, Expenses, Resource Budgeting, Risks, Scorecard and Custom Forms, plus the Business Case Summary. Only Project Info is on by default; a Workfront administrator or group administrator must enable the other areas in Project Preferences.",
+  "fact": "Your Adobe Workfront administrator or group administrator must enable all the sections in the Business Case before they are visible on the project, except for the Project Info section.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "L3-bc-2",
+  "section": 3,
+  "objective": 2,
+  "term": "Business Case completion",
+  "plain": "A project only gets a Score in the Portfolio Optimizer when its Business Case is complete. Goals is the only optional area. Expenses, Resource Budgeting, Risks, Scorecard and the other areas must be filled in, so an empty Risks section blocks the Score but empty Goals does not.",
+  "fact": "Defining the goals is optional for the project to receive a Score in the Portfolio Optimizer. This section is the only optional section in the Business Case.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "L3-sc-1",
+  "section": 3,
+  "objective": 2,
+  "term": "Scorecard",
+  "plain": "A Scorecard is a set of questions that measures how well a project fits the criteria of a portfolio, such as mission, values and strategic goals. Portfolio managers decide the questions and answers, and a Workfront administrator creates the Scorecard in Setup. A user with Manage permissions then applies it to the project in the Scorecard area of the Business Case.",
+  "fact": "A scorecard measures how well a project aligns with the previously established criteria of a portfolio. A scorecard often reflects an organization's mission, values, and strategic goals.",
+  "source": "create-scorecard"
+ },
+ {
+  "id": "L3-sc-2",
+  "section": 3,
+  "objective": 2,
+  "term": "Scorecard questions and points",
+  "plain": "Each Scorecard question has a maximum number of Points, and each answer is worth a percentage of those points. For example, a 10-point question with an answer worth 50% gives 5 points. Answers must be measurable, because the result has to be a number that lets you compare projects.",
+  "fact": "The questions and answers chosen for a scorecard must be quantifiable in order to provide an alignment value to compare different projects.",
+  "source": "create-scorecard"
+ },
+ {
+  "id": "L3-align-1",
+  "section": 3,
+  "objective": 2,
+  "term": "Alignment Score",
+  "plain": "The Alignment Score is the project's result after the Scorecard is completed. It is the points earned divided by the possible points, shown as a percentage. You see it in the Aligned value of the Business Case Summary and in the Alignment column of the Portfolio Optimizer.",
+  "fact": "The alignment score of a project is calculated based on the points obtained after completing the scorecard. This score is then used to determine the portfolio alignment score. The alignment score is displayed as a percentage.",
+  "source": "portfolio-optimizer-score"
+ },
+ {
+  "id": "L3-align-2",
+  "section": 3,
+  "objective": 2,
+  "term": "Portfolio Alignment Score",
+  "plain": "The Portfolio Alignment Score is the average of the Alignment Scores of all projects in the portfolio. It shows in the portfolio header as Aligned. Compare each project's Alignment column with this average to see if a project meets the portfolio's average level of criteria.",
+  "fact": "The alignment score of the portfolio is an average of the alignment scores of all the projects in the portfolio.",
+  "source": "apply-scorecard-to-project-to-generate-alignment-score"
+ },
+ {
+  "id": "L3-align-3",
+  "section": 3,
+  "objective": 2,
+  "term": "Project without a scorecard",
+  "plain": "A project with no Scorecard has no Alignment Score. In the portfolio it counts as 0% alignment, and it still counts in the number of projects. So one unscored project pulls the Portfolio Alignment Score down for everyone.",
+  "fact": "If a project does not have a scorecard associated with it, and therefore it does not have an alignment score, it is considered to have a 0% alignment in the portfolio.",
+  "source": "apply-scorecard-to-project-to-generate-alignment-score"
+ },
+ {
+  "id": "L3-po-0",
+  "section": 3,
+  "objective": 2,
+  "term": "Portfolio Optimizer",
+  "plain": "The Portfolio Optimizer is the portfolio tool where a portfolio manager, steering committee or PMO compares the Business Case values of the projects in a portfolio. You open it with Portfolio Optimization in the portfolio's left panel. It needs completed Business Cases, a portfolio on each project, and a Project Budget and Planned Benefit.",
+  "fact": "The Portfolio Optimizer is the tool used for project evaluation and comparison.",
+  "source": "portfolio-optimizer-overview"
+ },
+ {
+  "id": "L3-po-1",
+  "section": 3,
+  "objective": 2,
+  "term": "Portfolio Optimizer Score",
+  "plain": "The Portfolio Optimizer Score is a ranking in the Score column, not the same as the Alignment Score. It weighs Cost, Alignment, Net Value, Risk to Benefit and ROI using the sliders you set. Scores are normalized so the best project always gets 100.",
+  "fact": "It gives every project in the optimizer a score and normalizes that score so there is always a project with a score of 100. This gives a high score to the best project.",
+  "source": "portfolio-optimizer-score"
+ },
+ {
+  "id": "L3-risk-0",
+  "section": 3,
+  "objective": 3,
+  "term": "Risks",
+  "plain": "Risks are possible events that could stop a project finishing on time or within budget. You record them in the Risks area of the Business Case or in the Risks tab of a project. Risks exist only on projects and templates, never on tasks or issues.",
+  "fact": "You can create risks only on projects or templates. You cannot associate risks with tasks or issues.",
+  "source": "create-edit-risks-on-projects"
+ },
+ {
+  "id": "L3-risk-2",
+  "section": 3,
+  "objective": 3,
+  "term": "Risk Types",
+  "plain": "Risk Types are labels that put risks into categories for reporting, which is a qualitative way to describe risk. Workfront has default Risk Types, and a Workfront administrator can create or edit more in Setup. They are system wide, so every project owner uses the same list.",
+  "fact": "Risk types are labels you can use for your risks to categorize them for reporting purposes.",
+  "source": "edit-create-risk-types"
+ },
+ {
+  "id": "L3-risk-7",
+  "section": 3,
+  "objective": 3,
+  "term": "Risk fields and status",
+  "plain": "The qualitative risk fields are Description, Risk Type and Mitigation Plan. The quantitative fields are Probability (a percentage), Potential Cost, Actual Cost and Mitigation Cost. A new risk starts with the Status Identified, and you update it as the project goes on.",
+  "fact": "You can edit risks during the life of a project or when changes occur (e.g. a change in their probability, potential cost, or status).",
+  "source": "create-edit-risks-on-projects"
+ },
+ {
+  "id": "L3-risk-1",
+  "section": 3,
+  "objective": 3,
+  "term": "Potential Cost",
+  "plain": "Potential Cost is the estimated cost if the risk happens. Together with Probability it turns a risk into a number. The cost of risks lowers the project's Net Value, which the Portfolio Optimizer uses to compare projects.",
+  "fact": "You can associate a potential cost with the risks you are defining in case they occur. The cost of the risks affects the Net Value of the project.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "L3-risk-3",
+  "section": 3,
+  "objective": 3,
+  "term": "Potential Risk Cost",
+  "plain": "The Potential Risk Cost of a project adds up each risk's Potential Cost multiplied by its Probability. For example, a 10,000 risk at 50% adds 5,000. The Planned Risk Cost field is the same value, and you can add it to project reports.",
+  "fact": "The Potential Risk Cost of a project takes into account the Potential Costs of the project risks and their probability of occurring.",
+  "source": "potential-risk-cost"
+ },
+ {
+  "id": "L3-risk-4",
+  "section": 3,
+  "objective": 3,
+  "term": "Risk cost vs Planned Cost",
+  "plain": "The Potential Risk Cost is kept apart from the project's Planned Cost. It does not raise the Planned Cost; it lowers the Net Value instead. This is a common mix-up on the exam.",
+  "fact": "The Potential Risk Cost is not incorporated into the Planned Cost of a project. It is instead used to determine its Net Value.",
+  "source": "potential-risk-cost"
+ },
+ {
+  "id": "L3-risk-5",
+  "section": 3,
+  "objective": 3,
+  "term": "Actual Risk Cost",
+  "plain": "If a risk really happens, you can enter its Actual Cost on the risk. This Actual Risk Cost is not added to the project's Actual Cost. Track real spending through expenses and labor, not through the risk.",
+  "fact": "Risks can be associated with cost, but Actual Risk Cost does not impact the Actual Cost of the Project.",
+  "source": "create-edit-risks-on-projects"
+ },
+ {
+  "id": "L3-risk-6",
+  "section": 3,
+  "objective": 3,
+  "term": "Risk to Net Value indicator",
+  "plain": "In the Portfolio Optimizer, the Risk to Net Value indicator compares total risk with total Net Value of the projects shown. You want low Risk and high Net Value. It is calculated only from the projects displayed in the Portfolio Optimizer, not from every project in the portfolio.",
+  "fact": "In the Portfolio Optimizer, the Risk to Net Value indicator measures the Potential Risk taking into account the Net Value provided by all projects displayed in the Portfolio Optimizer.",
+  "source": "calculate-risk-to-net-value-in-portfolio"
+ },
+ {
+  "id": "L3-prio-1",
+  "section": 3,
+  "objective": 4,
+  "term": "Portfolio Optimizer priority",
+  "plain": "In the Portfolio Optimizer you drag projects into order and click Set Priority, then Save. Projects at the top are more important and should be completed first. The priority shows as a number in the # column, and you need Manage permissions to all listed projects to set it.",
+  "fact": "The projects at the top of the Portfolio Optimizer are considered more important than the ones listed towards the bottom.",
+  "source": "prioritize-projects-in-portfolio-optimizer"
+ },
+ {
+  "id": "L3-prio-2",
+  "section": 3,
+  "objective": 4,
+  "term": "Priority field vs portfolio priority",
+  "plain": "The Priority field on a project's Project Details tab is only a visual flag you set by hand. It has nothing to do with the priority set in the Portfolio Optimizer. Do not confuse the two when a question asks how to rank projects in a portfolio.",
+  "fact": "The priority of projects in the Portfolio Optimizer is unrelated to the Priority field located on the Project Details tab of a project.",
+  "source": "prioritize-projects-in-portfolio-optimizer"
+ },
+ {
+  "id": "L3-budget-1",
+  "section": 3,
+  "objective": 4,
+  "term": "Budgeting vs scheduling",
+  "plain": "Budgeting resources means estimating which job roles and how many hours a project might need, before anyone is assigned. Scheduling means assigning real users to tasks and issues. You budget in the Resource Planner (or Resource Budgeting in the Business Case) and schedule in the Workload Balancer.",
+  "fact": "Budgeting resources is not the same as scheduling resources for a project.",
+  "source": "budget-resources-in-business-case"
+ },
+ {
+  "id": "L3-rp-1",
+  "section": 3,
+  "objective": 4,
+  "term": "Resource Planner",
+  "plain": "The Resource Planner is where you budget hours, FTE or cost for projects, job roles and users. You can only budget in the View by Project or View by Role views. Budgeted Hours then show in each project's Business Case, while the User view shows over or under allocation.",
+  "fact": "You can budget your resources only if you apply the View by Project or View by Role views to the Resource Planner.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "L3-rpprio-1",
+  "section": 3,
+  "objective": 4,
+  "term": "Resource Planner priority",
+  "plain": "In the Resource Planner, projects are listed by priority with the most important at the top. Resources go to projects in the order of their Resource Planner priority, not the Portfolio Priority. So to staff the top projects first, set the priority in the Resource Planner Project View too.",
+  "fact": "In the Resource Planner, projects receive resources in the order of their Resource Planner priority, and not that of the Portfolio Priority.",
+  "source": "prioritize-projects-in-portfolio-optimizer"
+ },
+ {
+  "id": "L3-budget-2",
+  "section": 3,
+  "objective": 4,
+  "term": "Budgeting reduces availability",
+  "plain": "When you budget hours for a project, that user's or role's Available Hours drop by the amount budgeted. Projects lower in the priority list then see less availability. That is why you budget the highest priority projects first.",
+  "fact": "When you budget time or cost for a resource, the Available Hours, FTE, or Cost for the resource decreases by the amount budgeted.",
+  "source": "overview-of-planner-hour-fte-cost-information-in-role-project-views"
+ },
+ {
+  "id": "L3-rpprio-2",
+  "section": 3,
+  "objective": 4,
+  "term": "Project Planning Priority",
+  "plain": "At first the Resource Planner orders projects by Alignment Score, then Planned Start Date, then name. After you save or reorder, it becomes your own custom order, which you can only change in the Project View. The order is unique to you and you cannot report on the Project Planning Priority field.",
+  "fact": "The order of the projects in the Resource Planner is unique to you. Other users can view the same projects in the Resource Planner, but in a different order.",
+  "source": "prioritize-projects-resource-planner"
+ },
+ {
+  "id": "L3-rpprio-3",
+  "section": 3,
+  "objective": 4,
+  "term": "Display Portfolio Priorities",
+  "plain": "To use the Portfolio Optimizer ranking while budgeting, turn on the Display Portfolio Priorities setting in the Resource Planner. You can then see and sort by each project's portfolio priority. Prioritizing in the Portfolio Optimizer needs a Prime or higher Workfront package.",
+  "fact": "You can see the priority of the project as it appears in the Portfolio Optimizer in the Resource Planner, by enabling the Display Portfolio Priorities setting in the Resource Planner.",
+  "source": "prioritize-projects-in-portfolio-optimizer"
+ },
+ {
+  "id": "L3-pool-1",
+  "section": 3,
+  "objective": 5,
+  "term": "Resource Pool",
+  "plain": "A Resource Pool is a named group of users that you attach to projects, for example by team, role or cost center. Filled Resource Pools attached to projects are a prerequisite for Resource Planning. A pool can be shared by many projects, and a project can have many pools.",
+  "fact": "A Resource Pool is a collection of users that are needed at the same time for the completion of a project.",
+  "source": "work-with-resource-pools"
+ },
+ {
+  "id": "L3-pool-2",
+  "section": 3,
+  "objective": 5,
+  "term": "Resource Pool structure",
+  "plain": "Adobe recommends pools by team, by similar roles (especially roles in high demand), or by department or cost center. Do not put every user in one pool when you have many users or many projects. Small, focused pools keep budgeting manageable.",
+  "fact": "We do not recommend adding all users in the system to one Resource Pools if you have a large number of users, or if you manage resources for a large number of projects at a time.",
+  "source": "work-with-resource-pools"
+ },
+ {
+  "id": "L3-pool-3",
+  "section": 3,
+  "objective": 5,
+  "term": "Pool Members",
+  "plain": "When you create a Resource Pool you can add users one by one or in bulk by Teams, Groups, Roles or Companies. Adding a team copies its current members only. Someone who joins that team later is not added to the pool automatically, so keep pools up to date.",
+  "fact": "If a user becomes a member of a group, team, company or is associated with a job role after the group, team, company or job role have been added to the Resource Pool, the new member is not automatically added to the Resource Pool.",
+  "source": "create-resource-pools"
+ },
+ {
+  "id": "L3-pool-4",
+  "section": 3,
+  "objective": 5,
+  "term": "Associate pools with projects",
+  "plain": "You attach Resource Pools in Project Settings when editing a project or template, or in bulk for many projects. Bulk adding overwrites the pools the projects had. Adobe recommends doing this and budgeting before the project starts.",
+  "fact": "We recommend that you create your resource pools in advance, associate them with projects, and budget your resources before the project starts.",
+  "source": "associate-resource-pools-with-projects-and-templates"
+ },
+ {
+  "id": "L3-fte-1",
+  "section": 3,
+  "objective": 5,
+  "term": "Percentage of FTE Availability",
+  "plain": "In the user profile, each job role of a user gets a Percentage of FTE Availability that splits their time between roles. Users can be budgeted for their Primary Role and Other Roles. If a role is at 0%, the user shows no Available Hours for that role and the role can show a negative Net Value.",
+  "fact": "If a user is associated with a role with a 0% Percentage of FTE Availability, the Available Hours value is zero for that job role. In this case, the role might show a negative Net Value.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "L3-rpuser-1",
+  "section": 3,
+  "objective": 5,
+  "term": "Resource Planner User view",
+  "plain": "The User view of the Resource Planner compares each user's Available Hours with their Planned Hours. It shows the difference as a number or percentage and also Actual Hours, but not Budgeted Hours and not Cost. Use it to find staffing gaps, then budget in the Project or Role view.",
+  "fact": "Select the User view to notice any user overallocations or underutilization between the Available and the Planned Hours for each user.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "L3-wb-2",
+  "section": 3,
+  "objective": 5,
+  "term": "Workload Balancer vs Resource Planner",
+  "plain": "Use the Resource Planner for high-level budgeting of job roles on projects. Use the Workload Balancer afterwards to assign the actual tasks and issues to users and Work Agents. A classic exam mix-up is using the Workload Balancer for role estimates.",
+  "fact": "You must use the Resource Planner and not the Workload Balancer to estimate job role allocations for your projects, at a high level.",
+  "source": "overview-workload-balancer"
+ },
+ {
+  "id": "L3-wb-3",
+  "section": 3,
+  "objective": 5,
+  "term": "Unassigned Work",
+  "plain": "The Workload Balancer has an Unassigned Work area and an Assigned Work area. Items assigned only to a role or team show in Unassigned Work, so you can see what still needs a person. You assign them one at a time, by drag and drop, or with Bulk Assignments.",
+  "fact": "Unassigned Work: Displays items that are not assigned to users.",
+  "source": "assign-work-in-workload-balancer"
+ },
+ {
+  "id": "L3-wb-1",
+  "section": 3,
+  "objective": 6,
+  "term": "Workload Balancer",
+  "plain": "The Workload Balancer shows each user's daily, weekly or monthly allocated hours on tasks and issues against their capacity. Red means overallocated and blue means within capacity. You can find it in Resourcing, on a project, or on a team.",
+  "fact": "When a user is overallocated, their allocated hours display with a red background in the user field.",
+  "source": "manage-user-allocations-workload-balancer"
+ },
+ {
+  "id": "L3-ov-1",
+  "section": 3,
+  "objective": 6,
+  "term": "Overallocation",
+  "plain": "A user is overallocated when their Planned Hours are higher than their Available Hours for a period. Planned Hours come from tasks and issues; Available Hours come from the schedule. The Resource Planner User view and its User Allocation chart show Overallocation % and Underutilization %.",
+  "fact": "An overallocation happens when the Planned Hours are higher than the Available Hours.",
+  "source": "resource-availability-allocation-resource-planner"
+ },
+ {
+  "id": "L3-alloc-1",
+  "section": 3,
+  "objective": 6,
+  "term": "User allocations",
+  "plain": "By default, a task's Planned Hours are spread evenly over each day of its Duration. With several assignees, the hours are split between users first, then across the days. Short tasks with many Planned Hours, or overlapping tasks, quickly push a user over capacity.",
+  "fact": "The task Planned Hours are distributed equally between all the days within the Duration of the task for the user assigned to the task.",
+  "source": "manage-user-allocations-workload-balancer"
+ },
+ {
+  "id": "L3-rmpref-1",
+  "section": 3,
+  "objective": 6,
+  "term": "Resource Management preferences",
+  "plain": "A Workfront administrator sets in Resource Management preferences whether availability uses the Default Schedule times the user's FTE, or the user's own schedule. Schedule exceptions and time off lower capacity. A user without a schedule gets the Default Schedule, which may not match their real hours.",
+  "fact": "If the user is not associated with a schedule, the Available Hours for the user are calculated using the Default Schedule.",
+  "source": "calculate-hours-fte-for-users-roles-resource-planner"
+ },
+ {
+  "id": "L3-worktime-1",
+  "section": 3,
+  "objective": 6,
+  "term": "Work Time",
+  "plain": "Work Time is the share of a user's FTE that is free for project work, not overhead. A value of 1 means all of their full-time equivalent can go to project work. A lower Work Time reduces capacity in the Workload Balancer, which can make the same work look overallocated.",
+  "fact": "Set the Work Time value to 1 to indicate that the user is available for project-related work their entire full-time equivalent.",
+  "source": "assign-work-in-workload-balancer"
+ },
+ {
+  "id": "L3-to-1",
+  "section": 3,
+  "objective": 6,
+  "term": "User Time Off setting",
+  "plain": "Time off shows grey with an airplane icon in the Workload Balancer. If the administrator enabled the User Time Off setting, allocated hours move to the next available day. If the setting is disabled, the hours stay on the time off day and the user shows as overallocated.",
+  "fact": "If the setting is disabled, the allocated hours remain on the day marked for time off and the user displays as overallocated.",
+  "source": "manage-user-allocations-workload-balancer"
+ },
+ {
+  "id": "L3-to-2",
+  "section": 3,
+  "objective": 6,
+  "term": "Time off added after assignment",
+  "plain": "If a user enters time off after being assigned, the hours do not move by themselves. You must recalculate the project's timeline to shift the allocation. Until then the user can show as overallocated on those days.",
+  "fact": "If the time off was marked after the user was assigned to a work item, you must recalculate the project's timeline to display the moved allocation.",
+  "source": "manage-user-allocations-workload-balancer"
+ },
+ {
+  "id": "L3-man-1",
+  "section": 3,
+  "objective": 6,
+  "term": "Manual allocations",
+  "plain": "You can edit daily, weekly or monthly allocations by hand in the Workload Balancer. Manual allocations are not reallocated when time off is added later, so they can cause overallocation. Adobe also advises picking one time frame and not switching between daily and weekly edits.",
+  "fact": "If allocations are made manually, the planned hours are not reallocated after the time off.",
+  "source": "manage-user-allocations-workload-balancer"
+ }
+]

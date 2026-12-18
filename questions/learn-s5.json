@@ -1,0 +1,434 @@
+[
+ {
+  "id": "L5-merge-0",
+  "section": 5,
+  "objective": 1,
+  "term": "Shared column",
+  "plain": "A shared column shows the values of two or more columns of a view inside one column. You build it in the view of a list or report, by editing the columns in text mode. It saves space, for example by showing Task Name and Issue Name in one Work Item column.",
+  "fact": "You can merge the information that displays in multiple separate columns and display it in one shared column.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "L5-merge-1",
+  "section": 5,
+  "objective": 1,
+  "term": "sharecol=true",
+  "plain": "Add the line sharecol=true in text mode to the first column you want to merge, and it shares its space with the column to its right. Without anything in between, the values run together with no break or space. That is why Adobe recommends it only for columns that never both have a value on the same record, like Task Name and Issue Name in a Work Item report.",
+  "fact": "This approach is recommended when you merge two columns that can never show a value for the same record at the same time.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "L5-merge-2",
+  "section": 5,
+  "objective": 1,
+  "term": "column.0. numbering",
+  "plain": "Once columns are merged, the text mode lines of each column start with its number, like column.1.valuefield=name. Counting starts at the leftmost column, which is column.0. Every column that shares its space with the next one needs its own column.N.sharecol=true line, and the last column in the merge does not get one.",
+  "fact": "Column counting always starts with the leftmost column of the list or report labeled as column.0.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "L5-merge-3",
+  "section": 5,
+  "objective": 1,
+  "term": "Merge with a line break",
+  "plain": "To put each value on its own line, add an extra column between the two columns you want to merge. Give that middle column value= (empty), valueformat=HTML, width=1 and sharecol=true, and add sharecol=true to the first column too. The columns you merge must be next to each other in the view.",
+  "fact": "Add a third column between the two columns you want to merge.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "L5-merge-4",
+  "section": 5,
+  "objective": 1,
+  "term": "CONCAT (valueexpression)",
+  "plain": "Another way to combine data is one calculated column that joins values with CONCAT in a valueexpression line. For example, valueexpression=CONCAT({project}.{name},' - ',{name}) shows the project name and the task name in one cell with a separator. Unlike sharecol, this builds one value, so it also works in a grouping.",
+  "fact": "To display the name of a project concatenated with the name of the task in a task report, use the following lines:",
+  "source": "text-mode-syntax-overview"
+ },
+ {
+  "id": "L5-merge-5",
+  "section": 5,
+  "objective": 1,
+  "term": "Formatting in merged columns",
+  "plain": "Conditional formatting may not work in a merged column. If the merged columns have different formatting, Workfront keeps the formatting of the first column and ignores the rest. In a PDF export, conditional formatting applies only to the first column of the merge.",
+  "fact": "Conditional formatting may not be supported in merged columns.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "L5-merge-6",
+  "section": 5,
+  "objective": 1,
+  "term": "viewalias in merged columns",
+  "plain": "The viewalias attribute can limit how many columns you can merge. The best practice is to avoid viewalias in merged columns. If a column must have it, put the viewalias line last in that column.",
+  "fact": "If you must include the viewalias attribute in a column, make sure that it is the last item listed in the column.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "L5-merge-7",
+  "section": 5,
+  "objective": 1,
+  "term": "Merged columns in exports",
+  "plain": "A merged column exists only on the screen. When you export the list or report to Excel or Tab Delimited, the shared columns are split back into separate columns, each with its own conditional formatting. So a merged view is for reading in Workfront, not for building a combined value in an export.",
+  "fact": "If you export a list with shared columns to an Excel or Tab Delimited format, these columns are separated out in the exported file.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "L5-wild-0",
+  "section": 5,
+  "objective": 2,
+  "term": "Wildcard filter variables",
+  "plain": "Wildcards (filter variables) stand for a generic user or date instead of a fixed one, so the results change with who runs the report and when. You can use them in filters of lists, reports and the Resource Planner, in advanced searches, calculated columns, conditional formatting and calculated custom fields. They save you from building the same report again for every person or every week.",
+  "fact": "Using wildcards, you can reference a generic user or date instead of a specific user or date.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "L5-wild-1",
+  "section": 5,
+  "objective": 2,
+  "term": "$$USER.ID",
+  "plain": "$$USER.ID always returns the ID of the user who is logged in. Build one report, for example Assigned To ID Equals $$USER.ID, share it with the whole team, and each person sees only their own work. Workfront uses it in built-in filters like My Tasks, My Issues and My Hours.",
+  "fact": "When you share such a filter or report with another user, the wildcard retrieves information for the user looking at the report. The two users see different results.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "L5-wild-3",
+  "section": 5,
+  "objective": 2,
+  "term": "$$USER.homeGroupID",
+  "plain": "$$USER.homeGroupID means the Home Group of the logged-in user, so a group report shows each viewer the work of their own group. $$USER.otherGroupIDs widens this to all groups of the user, including the Home Group. The team versions are $$USER.homeTeamID and $$USER.teamIDs, and $$USER.roleID uses the Primary Role.",
+  "fact": "As a Group Administrator, you can use this variable to filter only for items that belong to the users in your Home Group.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "L5-wild-2",
+  "section": 5,
+  "objective": 2,
+  "term": "$$TODAY",
+  "plain": "$$TODAY is a date wildcard that always equals midnight of the current day. Adobe recommends it for date filters, for example Planned Start Date Less Than $$TODAY, so the filter keeps working tomorrow without a rebuild. It works with any date filter attribute.",
+  "fact": "$$TODAY is always equal to midnight for the current day.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "L5-wild-4",
+  "section": 5,
+  "objective": 2,
+  "term": "$$NOW",
+  "plain": "$$NOW is like $$TODAY but includes the current time, not just midnight. Use it when the hour matters, for example hours entered up to now. The exam likes one limit: $$NOW is not supported in the Resource Planner.",
+  "fact": "This is similar to the $$TODAY wildcard but includes the current date and time.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "L5-wild-5",
+  "section": 5,
+  "objective": 2,
+  "term": "Wildcard modifiers (b, e, +, -)",
+  "plain": "You can shift a date wildcard with letters and signs. Attributes are h, d, w, m, q and y, b means the beginning and e the end of the period, and + or - adds or subtracts. So $$TODAYb+2w is two weeks from the start of this week, and $$TODAYbm is the first day of this month.",
+  "fact": "For example, the wildcard $$TODAYb+2w refers to \"2 weeks from the beginning of this week.\"",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "L5-wild-6",
+  "section": 5,
+  "objective": 2,
+  "term": "Wildcards and UTC",
+  "plain": "Date calculations that use $$TODAY or $$NOW, or that have no time portion, run on Coordinated Universal Time (UTC), not your local time zone. Users far from UTC can therefore see a date that looks one day off. Keep this in mind when a calculated field or filter shows an unexpected date.",
+  "fact": "If you create a date and time calculation that doesn't include a time portion, or that uses the date wildcards $$TODAY or $$NOW, the system uses the date according to the Coordinated Universal Time (UTC) zone, not according your local timezone.",
+  "source": "understand-wildcard-filter-variables"
+ },
+ {
+  "id": "L5-wild-7",
+  "section": 5,
+  "objective": 2,
+  "term": "Wildcards vs Run as (Access Rights)",
+  "plain": "A report can be set to run with the access rights of another user in Report Settings. If you fill in that field, a $$USER wildcard then points to that user, not to the person viewing. So a My Work style report with $$USER.ID shows everyone the same results, which breaks the personal view.",
+  "fact": "The report displays according to the value specified in the Run this report with the Access Rights of: field rather than what is defined in the wildcard filter.",
+  "source": "run-deliver-report-access-rights-another-user"
+ },
+ {
+  "id": "L5-parent-1",
+  "section": 5,
+  "objective": 3,
+  "term": "Number of Children = 0",
+  "plain": "Working tasks are tasks that are not parents of other tasks. In a task report, filter Number of Children Equal 0 to find them, and filter Parent ID Is Not Blank to find child tasks, which may be parents too. Use both Number of Children = 0 and Parent ID Is Blank to find standalone tasks with no parent and no children.",
+  "fact": "This pulls a report for all tasks which are working tasks in your system. Some of these tasks could have a parent, but they are not parent tasks themselves.",
+  "source": "filter-parent-task-filter"
+ },
+ {
+  "id": "L5-coll-1",
+  "section": 5,
+  "objective": 3,
+  "term": "Collection",
+  "plain": "A collection is the list of objects linked to one object, like all the tasks or issues on a project. This is a one-to-many relationship. A one-to-one relationship is different: a project links to only one portfolio at a time.",
+  "fact": "A collection is a list of objects that are linked to another object.",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "L5-coll-2",
+  "section": 5,
+  "objective": 3,
+  "term": "One-to-many needs text mode",
+  "plain": "The standard report builder can show one-to-one links, like the portfolio name in a project report. To show a one-to-many link, like the task names inside a project report, you must use text mode. This is a classic exam trap: native reporting can do it, but only in text mode.",
+  "fact": "However, you can only build a report showing the one-to-many relationship between objects by using the text mode interface in the report builder.",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "L5-coll-3",
+  "section": 5,
+  "objective": 3,
+  "term": "API Explorer collections tab",
+  "plain": "Not every collection can be reported on. Open the API Explorer, find the object of your report and look at its collections tab to see which collections you can use. Then open the collection object to see on its fields tab which fields you can show.",
+  "fact": "Only the objects listed on this tab can be represented as a collection in a report for the object you selected.",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "L5-coll-4",
+  "section": 5,
+  "objective": 3,
+  "term": "listmethod=nested(...)",
+  "plain": "A collection column in a view uses type=iterate, a listmethod line like listmethod=nested(tasks).lists, and a valuefield or valueexpression for the field to show. listdelimiter sets what separates the values, and <p> puts each on a new line. For issues you write issues in the listmethod line, not opTasks.",
+  "fact": "Notice that in a collection you must use issues for the listmethod line, instead of opTasks which is the database name for Issues.",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "L5-coll-5",
+  "section": 5,
+  "objective": 3,
+  "term": "Where collections work",
+  "plain": "You can reference a collection in views, filters and custom prompts of a report. You cannot use a collection in groupings or charts, and not in a standard prompt. A collection filter, for example tasks:name contains marketing in a project report, shows projects that have at least one matching task.",
+  "fact": "You cannot reference objects from a collection in the following reporting elements:",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "L5-coll-6",
+  "section": 5,
+  "objective": 3,
+  "term": "Limits of a collection view",
+  "plain": "A collection view has limits. You cannot sort its values, add conditional formatting, make its items clickable links, or nest a collection inside a collection. So in a project report you can list each task with its primary assignee, but not all assignees of each task.",
+  "fact": "You cannot build a collection view of another collection.",
+  "source": "reference-collections-report"
+ },
+ {
+  "id": "L5-ref-1",
+  "section": 5,
+  "objective": 3,
+  "term": "Objects away (view vs filter)",
+  "plain": "Text mode can reach linked objects with a chain like project:portfolio:ownerID. In a view you can display an object up to three objects away from the report object. In a grouping, filter or custom prompt you can go only two objects away, so a task view can show the Portfolio Owner but a task filter cannot use it.",
+  "fact": "You can display an object that is three objects away from the report or list object in a view.",
+  "source": "text-mode-syntax-overview"
+ },
+ {
+  "id": "L5-ref-2",
+  "section": 5,
+  "objective": 3,
+  "term": "Five-object filter limit",
+  "plain": "A filter can join to only a limited number of other objects. You can reference up to five objects, not counting the object of the report itself. To reach further or to find missing objects, Adobe uses EXISTS statements in text mode.",
+  "fact": "You can reference only five objects, excluding the object of the report, when you build a filter in Workfront.",
+  "source": "filters-overview"
+ },
+ {
+  "id": "L5-dash-1",
+  "section": 5,
+  "objective": 4,
+  "term": "Dashboard",
+  "plain": "A dashboard puts several reports, calendars and external pages on one page, so a team sees all its work in one place. You can add up to 25 items. When you share a dashboard, the reports, calendars and pages on it are shared with the same users by default.",
+  "fact": "When you share a dashboard with users, all the reports, calendars, and external pages that are on the dashboard are also shared with the same users by default.",
+  "source": "get-started-dashboards"
+ },
+ {
+  "id": "L5-chart-1",
+  "section": 5,
+  "objective": 4,
+  "term": "Chart (needs a Grouping)",
+  "plain": "A chart turns report results into a column, bar, line, pie, gauge or bubble picture. Most charts need a grouping first, because the chart counts or sums by the grouping value. The gauge chart is the only one you can add without a grouping.",
+  "fact": "You cannot add charts to most reports unless you first group the information in the report. The only chart that can be added without a grouping is a gauge chart.",
+  "source": "add-chart-report"
+ },
+ {
+  "id": "L5-prompt-1",
+  "section": 5,
+  "objective": 4,
+  "term": "Prompt",
+  "plain": "A prompt is an open filter that the user fills in each time the report runs, like choosing a project or a date range. One prompted report can replace many near-copies of the same report. A normal filter is fixed and gives the same rules on every run.",
+  "fact": "Prompts are open filters that can be customized and applied differently every time you run a report.",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "L5-cal-1",
+  "section": 5,
+  "objective": 4,
+  "term": "Calendar report",
+  "plain": "A calendar report shows tasks, issues and projects by date on a calendar, which makes deadlines and workload easy to see. It is a dynamic report, so it updates as the work changes. Whether you can create or only view calendars depends on your access level.",
+  "fact": "A calendar report is a dynamic report that provides a visual representation of your work.",
+  "source": "calendar-reports-overview"
+ },
+ {
+  "id": "L5-share-1",
+  "section": 5,
+  "objective": 4,
+  "term": "View vs Manage (report sharing)",
+  "plain": "When you share a report, you give each person or team View or Manage permission. View lets them see the report in the Reports area and run it. Manage gives full edit access, and under Advanced Settings you decide if they may also Share or Delete it.",
+  "fact": "Allows your recipient access to see the report in the  Reports  area and run it.",
+  "source": "share-report"
+ },
+ {
+  "id": "L5-runas-1",
+  "section": 5,
+  "objective": 4,
+  "term": "Run this report with the Access Rights of",
+  "plain": "By default each user only sees the objects in a report that they have permission to view. In Report Settings you can set Run this report with the Access Rights of to a user with higher access, so everyone sees the same data. If that user is deactivated, the report no longer shows for anyone it is shared with.",
+  "fact": "Populating the Run this Report with the Access Rights of: field ensures a report contains the same data, regardless of which user is accessing the report.",
+  "source": "run-deliver-report-access-rights-another-user"
+ },
+ {
+  "id": "L5-deliv-1",
+  "section": 5,
+  "objective": 4,
+  "term": "Report delivery",
+  "plain": "Report delivery emails a report to users, either on a schedule or once by hand, so people get their work list without logging in. The report arrives as an attachment. You cannot deliver reports from the Preview Sandbox.",
+  "fact": "You can schedule reports to be automatically delivered to users on a defined schedule, or you can send reports on one-time basis, manually.",
+  "source": "set-up-report-deliveries"
+ },
+ {
+  "id": "L5-deliv-2",
+  "section": 5,
+  "objective": 4,
+  "term": "Report delivery limits",
+  "plain": "Only the creator of a report can schedule it for delivery, while others can still send it manually. A report can have up to 10 repeating deliveries, and every schedule needs an end date. If it was set to Never, Workfront sets the end to 13 months from the next send.",
+  "fact": "You can schedule a report to be delivered only if you are the creator of the report.",
+  "source": "set-up-report-deliveries"
+ },
+ {
+  "id": "L5-login-1",
+  "section": 5,
+  "objective": 5,
+  "term": "Login Count",
+  "plain": "Login Count is a user field that shows how often a user logs in. Workfront counts at most one login per 24 hours, even if the user logs in from several browsers or devices that day. The count starts from the date the user was created.",
+  "fact": "Workfront counts a user logging in to the application once every 24 hours.",
+  "source": "view-user-login-info"
+ },
+ {
+  "id": "L5-login-2",
+  "section": 5,
+  "objective": 5,
+  "term": "Last Login Date",
+  "plain": "Last Login Date is the most recent date a user logged in from any browser, device or app. Add Login Count and Last Login Date as columns in a user list view or a user report. A report filtered on an old Last Login Date quickly shows who is not using Workfront and needs help or training.",
+  "fact": "You can display the Login Count and the Last Login Date fields in the view of a list of users, or in a report for users.",
+  "source": "view-user-login-info"
+ },
+ {
+  "id": "L5-login-3",
+  "section": 5,
+  "objective": 5,
+  "term": "What counts as a login",
+  "plain": "A login is not only the web application. Logging in through the Workfront Mobile Apps, a supported integration such as Slack, or a custom integration also counts. So a user who works only through Slack can still show a recent Last Login Date.",
+  "fact": "Logging in to Workfront in any of the following ways counts as a login to Workfront:",
+  "source": "view-user-login-info"
+ },
+ {
+  "id": "L5-usage-1",
+  "section": 5,
+  "objective": 5,
+  "term": "Report Usage view",
+  "plain": "In the list of reports you can pick the Report Usage view or add usage columns like Last 10 users, Views, Last Viewed By and Last Viewed Date. This shows which reports people really use and which can be cleaned up. A view is counted once per user per day.",
+  "fact": "Adobe Workfront counts one view per user per day.",
+  "source": "view-report-usage"
+ },
+ {
+  "id": "L5-usage-2",
+  "section": 5,
+  "objective": 5,
+  "term": "Report on reports",
+  "plain": "You can build a report whose object is Report to check your reporting. Columns like Run As User: Name, Shared With, Entered By and Last Viewed Date show reports tied to deactivated users or that nobody opens. This matters because a report set to run as a deactivated user stops showing for everyone.",
+  "fact": "If the user listed in the Run this Report with the Access Rights of: field is deactivated, the report no longer displays for any other users who the report is shared with.",
+  "source": "run-deliver-report-access-rights-another-user"
+ },
+ {
+  "id": "L5-audit-1",
+  "section": 5,
+  "objective": 5,
+  "term": "Audit logs",
+  "plain": "Audit logs let a Workfront administrator see changes users made to setup objects, such as access levels, custom forms, groups and statuses. They cover the past 90 days and show date, user, action, object and IP address. They track configuration changes, not how often users log in.",
+  "fact": "As an Adobe Workfront administrator, you can track user-changes triggered in the system during the past 90 days using the audit logs described below.",
+  "source": "audit-logs"
+ },
+ {
+  "id": "L5-rich-1",
+  "section": 5,
+  "objective": 6,
+  "term": "Rich text field",
+  "plain": "A Rich text custom field lets users type formatted text: bold, lists, links, headings and tables, up to 15,000 characters. It replaces the older Text with formatting field, and old fields can be changed with Convert to rich text. Rich text content is stored as HTML without the editor styles.",
+  "fact": "The Rich text field type is replacing the Text with formatting field type.",
+  "source": "design-a-form"
+ },
+ {
+  "id": "L5-rich-2",
+  "section": 5,
+  "objective": 6,
+  "term": "Tile type field (type=tile)",
+  "plain": "In a view, a formatted text field is a tile type field and shows type=tile in text mode. It cannot be edited inline in a list. If you merge it with another column, Workfront adds a forced line break in the merged column.",
+  "fact": "For example, Text Fields with Formatting are tile type fields.",
+  "source": "view-merge-columns"
+ },
+ {
+  "id": "L5-img-1",
+  "section": 5,
+  "objective": 6,
+  "term": "Image widget on a custom form",
+  "plain": "An Image widget on a custom form shows a picture to users of the object. It shows only in the object's Details area and in the Edit box with the new look. It does not render in lists and reports, so you cannot report on it as a column.",
+  "fact": "Users who work with the object the custom form is attached to can see the image, PDF, or video only in the following areas:",
+  "source": "design-a-form"
+ },
+ {
+  "id": "L5-img-2",
+  "section": 5,
+  "objective": 6,
+  "term": "Image in a view (image.valuefield)",
+  "plain": "To show a picture in a report column, put the image URL in a field such as the project URL field. Then edit the column in text mode with lines like image.valuefield=URL. Images show at their actual size, so use small images.",
+  "fact": "You can replace the name of an object in a view with an image using text mode.",
+  "source": "view-display-image-in-view"
+ },
+ {
+  "id": "L5-img-3",
+  "section": 5,
+  "objective": 6,
+  "term": "Image hosting for views",
+  "plain": "The image in a view must be hosted on a public web site that anyone can open without a login. Do not use images uploaded to Workfront, because their link has an access key that expires. After that, the image stops showing in the view.",
+  "fact": "Because images stored in Workfront are not publicly available and have an access key that expires after a period of time, these images stop displaying in the view over time.",
+  "source": "view-display-image-in-view"
+ },
+ {
+  "id": "L5-multi-1",
+  "section": 5,
+  "objective": 6,
+  "term": "Multi-select fields in reports",
+  "plain": "Checkbox Group and Multi-Select Dropdown fields let users pick several values on one object. That makes them hard to group and chart in reports, because one object can match many choices. Adobe suggests separate fields for each choice when easy charting and grouping matter.",
+  "fact": "Fields that allow multiple selections, such as the Checkbox Group and Multi-Select Dropdown, are difficult to chart and group in reports.",
+  "source": "design-a-form"
+ },
+ {
+  "id": "L5-multi-2",
+  "section": 5,
+  "objective": 6,
+  "term": "Grouping by a multi-select field",
+  "plain": "The standard grouping builder cannot group by multi-select custom fields. In text mode you can, with group.0.valueexpression={DE:Field Name}. Each combination becomes its own group, so items with Choice 1 and Choice 2 are not in the Choice 1 group.",
+  "fact": "You can group by the value in a multi-select custom field in a Adobe Workfront report only by using text mode.",
+  "source": "grouping-by-multi-select-custom-field"
+ },
+ {
+  "id": "L5-multi-3",
+  "section": 5,
+  "objective": 6,
+  "term": "Charting a multi-select field",
+  "plain": "You cannot build a chart on a multi-select field, and a report with a text mode grouping cannot be charted. The workaround is a calculated custom field that holds the chosen values, then group and chart by that calculated field. Adobe still prefers separate fields per option.",
+  "fact": "You cannot chart a report that uses a text-mode grouping.",
+  "source": "grouping-by-multi-select-custom-field"
+ },
+ {
+  "id": "L5-multi-4",
+  "section": 5,
+  "objective": 6,
+  "term": "Filtering a multi-select field",
+  "plain": "You can filter on multi-select fields, but Not Equal behaves in a surprising way. A filter Not Equal A removes only objects that have just A selected. Objects with A and B still show, because they match another option too.",
+  "fact": "However, when you want to exclude results that have only one of the options selected, the report will display any objects that have that option and any other option selected.",
+  "source": "filters-overview"
+ }
+]

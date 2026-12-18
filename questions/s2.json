@@ -1,0 +1,1636 @@
+[
+ {
+  "id": "s2-rq-b01",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-rq-1",
+  "prompt": "Which project status makes a Request Queue show in Requests?",
+  "options": [
+   "Current",
+   "Planning",
+   "Complete",
+   "On Hold"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A request queue project must be in a status equal to Current.",
+  "distractors": {
+   "1": "Planning projects do not show as request queues.",
+   "2": "Complete projects do not show as request queues.",
+   "3": "On Hold projects do not show as request queues."
+  },
+  "quote": "When you set up a project as a Request Queue, the project status must be Current in order to display in the Requests area of Workfront.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "s2-qt-b01",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-qt-1",
+  "prompt": "Best way to handle many request types?",
+  "options": [
+   "One queue with topic groups and queue topics",
+   "One request queue per request type",
+   "One custom form per requester",
+   "Share the queue with everyone"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Break down one request queue with topic groups and queue topics instead of creating many queues.",
+  "distractors": {
+   "1": "Too many queues make it hard for users to find what they need.",
+   "2": "More forms add upkeep and do not organize requests.",
+   "3": "Best practice is to avoid sharing queues with everyone."
+  },
+  "quote": "Control the total number of request queues available to users by breaking down a request queue using topic groups and queue topics, rather than creating multiple queues.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "s2-rr-b01",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-rr-1",
+  "prompt": "Can a Routing Rule route on a custom form field value?",
+  "options": [
+   "No, use separate queue topics",
+   "Yes, on any dropdown field",
+   "Yes, with a calculated field",
+   "Only on multi-object forms"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Routing rules cannot use custom form fields, so split request types into queue topics.",
+  "distractors": {
+   "1": "Dropdown answers cannot drive routing rules.",
+   "2": "Calculated fields cannot drive routing rules either.",
+   "3": "The form type makes no difference."
+  },
+  "quote": "Routing rules cannot be applied to fields of a custom form. So if different types of requests need to be routed to different teams/individuals, then make each type of request its own topic group/queue topic so the work can be routed properly.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "s2-calc-b01",
+  "section": 2,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calc-1",
+  "prompt": "You changed a calculated field formula. Old objects show old values. Why?",
+  "options": [
+   "Formula changes need manual recalculation",
+   "The form must be re-shared",
+   "The field needs a new Key",
+   "Only new projects can use it"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Changes to a formula require a manual recalculation, for example Recalculate Custom Expressions.",
+  "distractors": {
+   "1": "Sharing does not affect calculated values.",
+   "2": "Keys belong to statuses, not calculated fields.",
+   "3": "Existing objects can be updated by recalculating."
+  },
+  "quote": "Changes to a reference or formula require a manual recalculation of the field values.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-objcode-b01",
+  "section": 2,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-objcode-1",
+  "prompt": "What does $$OBJCODE return in a calculated field?",
+  "options": [
+   "The object type, like PROJ or TASK",
+   "The object's ID",
+   "The form's name",
+   "The current user"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "$$OBJCODE gives the object type so you can calculate per type.",
+  "distractors": {
+   "1": "The ID is a different field.",
+   "2": "The form name is not returned.",
+   "3": "The current user is a different wildcard ($$USER)."
+  },
+  "quote": "IF($$OBJCODE=\"PROJ\",\"This is a project\",IF($$OBJCODE=\"TASK\",\"This is a task\",\"This is an issue\"))",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-objcode-b02",
+  "section": 2,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-objcode-1",
+  "prompt": "A calculated field on a project and task form shows N/A on tasks. Fix?",
+  "options": [
+   "Use $$OBJCODE per object type",
+   "Make the field required",
+   "Add display logic",
+   "Use a separate Key"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Use $$OBJCODE to define a calculation for each object type.",
+  "distractors": {
+   "1": "Required does not fix an incompatible field.",
+   "2": "Display logic only hides or shows the field.",
+   "3": "Keys are for statuses, not fields."
+  },
+  "quote": "To ensure the calculated field is showing a correct result for all object types, you must use $$OBJCODE to define a calculation for each object type.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-calc-b03",
+  "section": 2,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calc-2",
+  "prompt": "Two forms with the same calculated field are on one task. Rule?",
+  "options": [
+   "The formulas must be identical",
+   "The first form's formula wins",
+   "The newest form's formula wins",
+   "The field shows N/A"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The same calculated field must have identical formulas on all forms attached to one object.",
+  "distractors": {
+   "1": "There is no first-wins rule; formulas must match.",
+   "2": "There is no newest-wins rule; formulas must match.",
+   "3": "N/A is for fields not compatible with the object type."
+  },
+  "quote": "If two or more forms containing the same calculated field are attached to an object, then the formulas must be identical on all of the forms.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-status-b01",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-status-1",
+  "prompt": "You set a new default system-level status. Which groups get it?",
+  "options": [
+   "Only groups created afterwards",
+   "All existing groups",
+   "Only top-level groups",
+   "Only groups with unlocked statuses"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "New groups inherit the default system status; existing groups do not.",
+  "distractors": {
+   "1": "Groups that already existed do not automatically inherit it.",
+   "2": "Top-level groups that already exist don't inherit it.",
+   "3": "Locking is not what decides this."
+  },
+  "quote": "Groups that already existed when you set the new default system status do not automatically inherit it.",
+  "source": "use-custom-statuses-as-default-statuses"
+ },
+ {
+  "id": "s2-conv-b01",
+  "section": 2,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-conv-1",
+  "prompt": "Issue and template forms share a field. Which value goes to the project?",
+  "options": [
+   "The issue's value",
+   "The template's value",
+   "The value is cleared",
+   "The newest edit"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The issue value is used; the template value is only used when the issue field is blank.",
+  "distractors": {
+   "1": "The template value is used only when the issue field is blank.",
+   "2": "The value is not cleared.",
+   "3": "Edit time is not the rule."
+  },
+  "quote": "If a custom form attached to the template contains a custom field also found in a custom form attached to the issue, the field value from the issue is used for the new project. However, if the custom field is blank on the issue, the value from the template is used.",
+  "source": "convert-issue-to-project"
+ },
+ {
+  "id": "s2-rr-b02",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-rr-1",
+  "prompt": "Where can a Routing Rule send a new request?",
+  "options": [
+   "A user, job role, team or project",
+   "Only to a single user",
+   "Only to another request queue",
+   "To a custom form field"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Routing rules route each request to a user, job role, team or project.",
+  "distractors": {
+   "1": "Routing rules can also target job roles, teams and projects.",
+   "2": "They route to resources and projects, not only queues.",
+   "3": "Routing rules cannot use custom form fields."
+  },
+  "quote": "Routing rules automatically assign new issues submitted to a request queue to the correct resource (user, job role, or team), and to the correct project.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "s2-qt-b02",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-qt-1",
+  "prompt": "What are the menus that sort requests by type inside one queue?",
+  "options": [
+   "Queue Topics",
+   "Routing Rules",
+   "Layout Templates",
+   "Approval Processes"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Queue Topics (grouped in Topic Groups) classify requests inside a request queue.",
+  "distractors": {
+   "1": "Routing Rules decide who gets the request, not the menu.",
+   "2": "Layout Templates change the user interface.",
+   "3": "Approval Processes approve work; they don't sort requests."
+  },
+  "quote": "Control the total number of request queues available to users by breaking down a request queue using topic groups and queue topics, rather than creating multiple queues.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "s2-rq-001",
+  "section": 2,
+  "objective": 1,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A marketing Request Queue has one queue topic, \"Creative Request\". Its custom form has a Request Type dropdown with Video, Print and Web. Each type should go to a different team. How should the admin set this up?",
+  "options": [
+   "Add one Routing Rule per dropdown value on the Request Type field",
+   "Create three separate Request Queues, one per request type",
+   "Make each type its own queue topic with a Routing Rule",
+   "Route everything to one traffic manager who reassigns by Request Type"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Routing rules cannot use custom form fields. When request types need different routing, each type should be its own queue topic (grouped in a topic group if needed) with its own Routing Rule.",
+  "distractors": {
+   "0": "Routing rules cannot be applied to fields of a custom form, so a dropdown value cannot drive routing.",
+   "1": "Best practice is to control the number of queues with topic groups and queue topics. Separate queues are for cases where different access is needed.",
+   "3": "Best practice is to route to a team rather than an individual, and manual reassigning is the work routing rules are meant to replace."
+  },
+  "quote": "Routing rules cannot be applied to fields of a custom form. So if different types of requests need to be routed to different teams/individuals, then make each type of request its own topic group/queue topic so the work can be routed properly.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "s2-calc-001",
+  "section": 2,
+  "objective": 6,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "A custom form is attached to both projects and tasks. Its calculated field \"In Charge\" should show the project Owner on a project and the Assigned To name on a task. With {assignedTo}.{name} alone, the field shows N/A on projects. Which formula is correct?",
+  "options": [
+   "IF($$OBJCODE=\"PROJ\",{project}.{owner}.{name},{assignedTo}.{name})",
+   "IF($$OBJCODE=\"PROJ\",{owner}.{name},{assignedTo}.{name})",
+   "IF($$OBJCODE=\"PROJ\",{DE:owner}.{name},{DE:assignedTo}.{name})",
+   "IF(ISBLANK({assignedTo}.{name}),{owner}.{name},{assignedTo}.{name})"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "On a multi-object form, use the $$OBJCODE variable to give each object type its own calculation. Owner and Assigned To are built-in fields, so they go in curly brackets without DE:.",
+  "distractors": {
+   "0": "The {project}. prefix pulls data from a parent project. On a project the form's own object is the project, so the Owner field is referenced directly as {owner}.{name}.",
+   "2": "DE: is only for custom fields. Owner and Assigned To are built-in fields.",
+   "3": "Tasks can have no assignee. Then the task would show the Owner field, which tasks do not have. The formula must test the object type."
+  },
+  "quote": "To ensure the calculated field is showing a correct result for all object types, you must use $$OBJCODE to define a calculation for each object type.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-status-001",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "An admin creates a custom issue status \"Reopened\" for Issue, Request and Bug Report, and wants it as a default status. It cannot be used. What is missing?",
+  "options": [
+   "It must be set up as a group status, not a system status",
+   "It must equate with the New system status",
+   "It must be locked so subgroups inherit it",
+   "The Change Order issue type must also be enabled for it"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A custom issue status can be a default status only when all four issue types are enabled for it: Bug Report, Change Order, Issue and Request.",
+  "distractors": {
+   "0": "Custom statuses can be default statuses at both the system level and the group level.",
+   "1": "Any equated status can be a default. The blocker here is the missing issue type.",
+   "2": "Locking controls whether subgroups can change an inherited status. It does not decide whether a status can be a default."
+  },
+  "quote": "If the custom status is an Issue status, all four issue types must be enabled for it (Bug Report, Change Order, Issue, and Request).",
+  "source": "use-custom-statuses-as-default-statuses"
+ },
+ {
+  "id": "s2-conv-001",
+  "section": 2,
+  "objective": 2,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "An issue from a Request Queue is converted to a project using a template. The issue's form and the template's form share the Region and Cost Center fields. The issue has Region = EMEA and Cost Center blank. The template has Region = Global and Cost Center = CC-100. What does the new project show?",
+  "options": [
+   "Region = EMEA and Cost Center = CC-100",
+   "Region = Global and Cost Center = CC-100",
+   "Region = EMEA and Cost Center blank",
+   "Region = Global and Cost Center blank"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "When a field is on both the issue's form and the template's form, the issue's value is used. If the issue's field is blank, the template's value is used.",
+  "distractors": {
+   "1": "The template value is only used when the issue's field is blank. Region has a value on the issue, so EMEA is kept.",
+   "2": "A blank field on the issue does not overwrite the template. The template's CC-100 fills it.",
+   "3": "This reverses the rule. The issue's values win, and the template's values only fill in blanks."
+  },
+  "quote": "If a custom form attached to the template contains a custom field also found in a custom form attached to the issue, the field value from the issue is used for the new project. However, if the custom field is blank on the issue, the value from the template is used.",
+  "source": "convert-issue-to-project"
+ },
+ {
+  "id": "s2-rq-b02",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-rq-2",
+  "prompt": "Where do you turn a project into a request queue?",
+  "options": [
+   "Project Details",
+   "Queue Details",
+   "Queue Topics",
+   "Routing Rules"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Publish as Help Request Queue is set in the Queue Details area.",
+  "distractors": {
+   "2": "Queue Topics only split an existing queue.",
+   "3": "Routing Rules only assign incoming requests.",
+   "0": "Project Details holds the description, not the queue setup."
+  },
+  "quote": "To set up a project or a template as a request queue, you must edit the Queue Details area of the project or the template.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "s2-rq-b03",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-rq-3",
+  "prompt": "What is Adobe's advice on who can add requests to a queue?",
+  "options": [
+   "Share it with everyone",
+   "Only show relevant queues",
+   "Share it only with admins",
+   "Let the routing rule decide"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Best practice is to avoid sharing with everyone so users see only relevant queues.",
+  "distractors": {
+   "0": "Sharing with everyone is what Adobe advises against.",
+   "2": "Admins only would block the real requesters.",
+   "3": "Routing rules assign requests, they do not control who submits."
+  },
+  "quote": "Avoid sharing request queues with \"everyone.\" Set up the queue details settings so users only see the queues relevant to their needs.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "s2-tg-b01",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tg-1",
+  "prompt": "How many tiers of Topic Groups can a request queue have?",
+  "options": [
+   "Up to 5",
+   "Up to 10",
+   "No limit",
+   "Up to 3"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You can create up to 10 tiers of topic groups in a request queue.",
+  "distractors": {
+   "3": "The limit is higher than 3.",
+   "0": "The limit is higher than 5.",
+   "2": "Queue topics have no limit, topic group tiers do."
+  },
+  "quote": "You can create up to 10 tiers of Topic Groups within a Request Queue.",
+  "source": "create-topic-groups"
+ },
+ {
+  "id": "s2-qt-b03",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-qt-2",
+  "prompt": "A Request Type is missing for requesters. Where must it be selected?",
+  "options": [
+   "Queue Details and Queue Topic",
+   "Routing rule and Queue Topic",
+   "Queue Details only",
+   "Queue Topic only"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The type shows only when it is selected on both Queue Details and the Queue Topic.",
+  "distractors": {
+   "2": "Queue Details alone is not enough.",
+   "3": "The Queue Topic only offers types set on Queue Details.",
+   "1": "Routing rules have no Request Type setting."
+  },
+  "quote": "When users access the request queue from the Requests area, the Request Types display as a selection only if the Request Type is selected in both the Queue Details and the Queue Topic pages.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "s2-qt-b04",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-qt-3",
+  "prompt": "A queue has many queue topics. Where should approvals go?",
+  "options": [
+   "On the custom form",
+   "On each queue topic",
+   "On the Queue Details",
+   "On the routing rule"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Adobe recommends approval processes on the queue topics when a queue has several.",
+  "distractors": {
+   "2": "Queue Details is the fallback for queues without many topics.",
+   "3": "Routing rules assign work, they hold no approval.",
+   "0": "Custom forms cannot carry an approval process."
+  },
+  "quote": "If you have multiple queue topics associated with a request queue, we recommend that you associate approval processes with the queue topics instead.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "s2-rr-b03",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-rr-2",
+  "prompt": "A new routing rule routes nothing. What step was missed?",
+  "options": [
+   "Selecting it as Default Route",
+   "Activating the queue topic",
+   "Sharing the rule with the team",
+   "Adding a custom form"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A routing rule only works once it is selected as the Default Route.",
+  "distractors": {
+   "1": "Queue topics have no activation step.",
+   "2": "Routing rules are not shared like objects.",
+   "3": "Custom forms do not trigger routing."
+  },
+  "quote": "This process only defines the Routing Rule. To ensure that the issue is routed when it is submitted to the request queue, you must select the routing rule on the Queue Details tab under Default Route.",
+  "source": "create-routing-rules"
+ },
+ {
+  "id": "s2-rr-b04",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-rr-3",
+  "prompt": "How do you use several routing rules in one request queue?",
+  "options": [
+   "One queue topic per rule",
+   "One custom form per rule",
+   "Link rules to topic groups",
+   "Add rules to the Default Route"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Each routing rule needs its own queue topic.",
+  "distractors": {
+   "3": "The Default Route holds one rule.",
+   "1": "Routing rules cannot use custom forms.",
+   "2": "Topic groups have no routing rule field."
+  },
+  "quote": "If you want to associate multiple routing rules with the request queue, you must create multiple queue topics and associate each one with a separate routing rule.",
+  "source": "create-routing-rules"
+ },
+ {
+  "id": "s2-rr-b05",
+  "section": 2,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-rr-4",
+  "prompt": "A routing rule's team was deactivated. What happens to new requests?",
+  "options": [
+   "They stay unassigned",
+   "They go to the default team",
+   "They are still routed to it",
+   "They go to the queue owner"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Requests keep going to deactivated users, roles or teams, so audit the rules.",
+  "distractors": {
+   "3": "Workfront does not reroute to the owner.",
+   "0": "The assignment is kept, not removed.",
+   "1": "The deactivated team is the default team."
+  },
+  "quote": "If a user, job role, or team are deactivated after they are associated with a routing rule, the requests continue to be routed to them.",
+  "source": "create-routing-rules"
+ },
+ {
+  "id": "s2-form-b01",
+  "section": 2,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-form-1",
+  "prompt": "What is a form that works on projects, tasks and issues called?",
+  "options": [
+   "Layout Template",
+   "Multi-object custom form",
+   "Universal request form",
+   "Shared field library"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A form set up for more than one object type is a multi-object custom form.",
+  "distractors": {
+   "2": "Universal form is a best practice idea, not the term for this.",
+   "3": "The field library holds fields, not forms.",
+   "0": "A Layout Template changes the interface, not forms."
+  },
+  "quote": "As you are building a custom form, you can configure it to work with more than one object type.",
+  "source": "custom-forms-overview"
+ },
+ {
+  "id": "s2-conv-b02",
+  "section": 2,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-conv-2",
+  "prompt": "Which issue forms move to the project on conversion?",
+  "options": [
+   "Every issue form",
+   "Forms also set up for projects",
+   "Only forms with required fields",
+   "No forms, only native fields"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Issue forms transfer only if they are also project custom forms.",
+  "distractors": {
+   "0": "Issue-only forms do not move.",
+   "2": "Required fields do not decide the transfer.",
+   "3": "Forms can transfer when they fit projects."
+  },
+  "quote": "Review the custom forms attached to the issue. They will transfer to the new project, if they are also project custom forms.",
+  "source": "convert-issue-to-project"
+ },
+ {
+  "id": "s2-conv-b03",
+  "section": 2,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-conv-3",
+  "prompt": "Best way to keep request form data on the converted project?",
+  "options": [
+   "Copy values with a report",
+   "A routing rule to the project",
+   "Rebuild the form on the template",
+   "Issue and project form"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A multi-object form for issues and projects keeps its saved values on conversion.",
+  "distractors": {
+   "0": "Reports do not copy values between objects.",
+   "1": "Routing rules place the issue, not form values.",
+   "2": "Template forms bring template values, not request values."
+  },
+  "quote": "If a multi-object custom form attached to the issue is configured for use with both issues and projects, all information saved in the form is retained when you make the conversion if the fields exist both on the issue as well as the project's custom forms.",
+  "source": "convert-issue-to-project"
+ },
+ {
+  "id": "s2-tmplform-b01",
+  "section": 2,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tmplform-1",
+  "prompt": "Values filled in on a template's custom form go where?",
+  "options": [
+   "To the template tasks",
+   "To the request queue",
+   "To projects created from it",
+   "Only to the template"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Template form values transfer to projects created from the template.",
+  "distractors": {
+   "3": "They do not stay only on the template.",
+   "0": "Task forms come from Task Default Custom Forms.",
+   "1": "Queue settings are separate from form values."
+  },
+  "quote": "Update information in any of the fields on the custom forms. The information will transfer to the projects that will be created from the template.",
+  "source": "edit-templates"
+ },
+ {
+  "id": "s2-attach-b01",
+  "section": 2,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-attach-1",
+  "prompt": "Which way transfers all template fields to the project?",
+  "options": [
+   "Converting a task with it",
+   "Attaching it to a project",
+   "Creating a project from it",
+   "Both work the same"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Creating from a template transfers all fields; attaching leaves some project fields unchanged.",
+  "distractors": {
+   "1": "Attaching leaves some project fields unchanged.",
+   "3": "Adobe says the two are not the same.",
+   "0": "Task conversion is a different process."
+  },
+  "quote": "Attaching a template to a project is not the same as creating a project from a template. When you create a project from a template, all template fields transfer to the new project.",
+  "source": "attach-template-to-project-overview"
+ },
+ {
+  "id": "s2-calcref-b01",
+  "section": 2,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calcref-1",
+  "prompt": "On a task form, how do you get the project's Profit field?",
+  "options": [
+   "{project}.{DE:Profit}",
+   "{DE:project.Profit}",
+   "project:DE:Profit",
+   "{parent}.{Profit}"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Put the parent object type in curly brackets before the field.",
+  "distractors": {
+   "1": "The object goes in its own brackets, outside DE:.",
+   "2": "Colon syntax is for text mode valuefield.",
+   "3": "There is no parent keyword, and DE: is missing."
+  },
+  "quote": "If you want the calculation to reference a field that will pull data from  the *parent* object when the custom form is attached to an object, you must precede the field name with the object type of the parent object, also in curly brackets.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-intake-b01",
+  "section": 2,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-intake-1",
+  "prompt": "Which feature creates a project with no issue to convert?",
+  "options": [
+   "Request Queue",
+   "Queue Topic",
+   "Convert to project",
+   "Project intake form"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Project intake forms create the project straight from the form.",
+  "distractors": {
+   "0": "A Request Queue creates issues.",
+   "1": "A Queue Topic sorts issues in a queue.",
+   "2": "Converting needs an existing issue."
+  },
+  "quote": "Project intake forms are a type of request form that allows users to request projects. The projects are created from the form, without needing to create a project from a submitted issue.",
+  "source": "create-project-intake-form"
+ },
+ {
+  "id": "s2-calc-b04",
+  "section": 2,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calc-0",
+  "prompt": "What does a calculated custom field do?",
+  "options": [
+   "Copies values from form to form",
+   "Runs a saved report on the object",
+   "Builds new data from existing data",
+   "Lets users type in a formula result"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "It uses existing data to generate new data on the object.",
+  "distractors": {
+   "3": "Users do not type into a calculated field.",
+   "0": "It does not copy values between forms.",
+   "1": "It is a field, not a report."
+  },
+  "quote": "You can add a calculated custom field that uses existing data to generate new data when the custom form is attached to an object.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-calc-b05",
+  "section": 2,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calc-syn",
+  "prompt": "How do you reference the custom field Profit in a calculation?",
+  "options": [
+   "[DE:Profit]",
+   "{Profit}",
+   "{DE:Profit}",
+   "DE:{Profit}"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Custom fields use DE: inside curly brackets.",
+  "distractors": {
+   "1": "Without DE: it looks for a built-in field.",
+   "3": "DE: goes inside the brackets.",
+   "0": "Square brackets are not valid syntax."
+  },
+  "quote": "If you want the calculation to reference a custom field, the name of the field must be surrounded by curly brackets, and preceded by DE: within the brackets.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-calc-b06",
+  "section": 2,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calc-case",
+  "prompt": "Why might {actualrevenue} fail in a calculation?",
+  "options": [
+   "Field names are case-sensitive",
+   "It needs DE: in front",
+   "Built-in fields need quotes",
+   "Only custom fields work"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Field names must match Workfront exactly, including case: {actualRevenue}.",
+  "distractors": {
+   "1": "DE: is only for custom fields.",
+   "2": "Field names do not take quotes.",
+   "3": "Built-in fields can be used."
+  },
+  "quote": "Field names are case-sensitive and must appear in the calculation exactly how they appear in the Workfront system.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-calc-b07",
+  "section": 2,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calc-fmt",
+  "prompt": "A calculated field will be totaled in reports. Which format?",
+  "options": [
+   "Number",
+   "Date",
+   "Rich text",
+   "Text"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Use Number or Currency when the field is used in math.",
+  "distractors": {
+   "3": "Text values do not total correctly.",
+   "1": "Date is for date results.",
+   "2": "Rich text is not a calculated format for math."
+  },
+  "quote": "If the field will be used in mathematical calculations, always use a  Number  or a  Currency  format.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-calc-b08",
+  "section": 2,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calc-fmt2",
+  "prompt": "Can you change a calculated field's format after saving the form?",
+  "options": [
+   "Only with recalculation",
+   "Only by a group admin",
+   "Yes, at any time",
+   "No, it is locked"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The format cannot be edited after the custom form is saved.",
+  "distractors": {
+   "2": "The format is locked after saving.",
+   "0": "Recalculation updates values, not the format.",
+   "1": "No role can edit it after saving."
+  },
+  "quote": "The format field can't be edited after the custom form is saved. And selecting the wrong format could impact future calculations and aggregate values in report and list groupings.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-calc-b09",
+  "section": 2,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calc-auto",
+  "prompt": "Which change updates a calculated field automatically?",
+  "options": [
+   "Moving it on the form",
+   "Editing a field it uses",
+   "Editing its formula",
+   "Changing its reference"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Changes to a direct field trigger an update; formula changes need recalculation.",
+  "distractors": {
+   "2": "Formula changes need a manual recalculation.",
+   "3": "Reference changes need a manual recalculation.",
+   "0": "Layout changes do not recalculate."
+  },
+  "quote": "Changes to a direct field automatically trigger an update of the calculated field's value.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-calc-b10",
+  "section": 2,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calc-utc",
+  "prompt": "A $$TODAY calculation shows the wrong day. Which time zone is used?",
+  "options": [
+   "The user's time zone",
+   "The company time zone",
+   "UTC",
+   "The project's schedule"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Dates without a time portion or with $$TODAY use UTC.",
+  "distractors": {
+   "0": "The user's time zone is not used here.",
+   "1": "The instance time zone is not used here.",
+   "3": "Schedules do not set the time zone."
+  },
+  "quote": "If you create a date and time calculation that doesn't include a time portion, or that uses the date wildcards $$TODAY or $$NOW, the system uses the date according to the Coordinated Universal Time (UTC) zone, not according your local timezone.",
+  "source": "calculated-data-expressions"
+ },
+ {
+  "id": "s2-calc-b11",
+  "section": 2,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-calc-col",
+  "prompt": "Which syntax is for a text mode valuefield line?",
+  "options": [
+   "{project}.{name}",
+   "{DE:project name}",
+   "project.{name}",
+   "project:name"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A valuefield line uses colons and no brackets.",
+  "distractors": {
+   "0": "This is calculated field or valueexpression syntax.",
+   "1": "DE: is for custom fields only.",
+   "2": "This mixes both syntaxes."
+  },
+  "quote": "Although the functions that you use are the same, the syntax for building an expression in a calculated custom field can be different from it is for  building a calculated custom column.",
+  "source": "calculated-data-expressions"
+ },
+ {
+  "id": "s2-tmpl-b01",
+  "section": 2,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tmpl-1",
+  "prompt": "What is a project template for?",
+  "options": [
+   "Tracking one-time requests",
+   "Comparing project scores",
+   "Repeatable project processes",
+   "Changing a user's menus"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Templates capture repeatable processes, information and settings.",
+  "distractors": {
+   "3": "That is a Layout Template.",
+   "0": "That is a Request Queue.",
+   "1": "That is Portfolio Optimizer."
+  },
+  "quote": "You can use project templates to capture most of the repeatable processes, information, and settings associated with the projects in your organization.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "s2-tmpl-b02",
+  "section": 2,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tmpl-2",
+  "prompt": "Which of these can you add to a project template?",
+  "options": [
+   "Layout templates",
+   "Queue topics",
+   "Timesheets",
+   "Access levels"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Templates can hold tasks, queue topics, custom forms, documents and more.",
+  "distractors": {
+   "2": "Timesheets belong to users, not templates.",
+   "3": "Access levels are set per user in Setup.",
+   "0": "Layout templates are assigned to users."
+  },
+  "quote": "You can define tasks, queue topics, custom forms, attach documents in your template.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "s2-tmpl-b03",
+  "section": 2,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tmpl-rq",
+  "prompt": "A template is set up as a request queue. What about its projects?",
+  "options": [
+   "They become request queues",
+   "They need Queue Details again",
+   "Only the first one is a queue",
+   "They copy only the topics"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Projects created from a request queue template become request queues.",
+  "distractors": {
+   "1": "Queue Details transfer from the template.",
+   "2": "Every project from it becomes a queue.",
+   "3": "The whole queue setup transfers."
+  },
+  "quote": "Projects created from templates set up as request queues will become request queues.",
+  "source": "create-request-queue"
+ },
+ {
+  "id": "s2-tmpl-b04",
+  "section": 2,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tmpl-days",
+  "prompt": "Template tasks use what instead of real dates?",
+  "options": [
+   "Planned Start and Completion Dates",
+   "Baseline start and end dates",
+   "Milestone Path target dates",
+   "Start Day and Completion Day"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Templates have no actual dates, only Start and Completion Days.",
+  "distractors": {
+   "0": "Planned dates appear on the project.",
+   "1": "Baselines are project snapshots.",
+   "2": "Milestone Paths do not set dates."
+  },
+  "quote": "A template and its tasks do not have actual dates, but rather an indication of which day (from when the future project might start) a task might start and on which day the task might need to complete.",
+  "source": "create-template"
+ },
+ {
+  "id": "s2-tmpl-b05",
+  "section": 2,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tmpl-roles",
+  "prompt": "Who should you assign to template tasks?",
+  "options": [
+   "The template owner",
+   "The request queue team",
+   "Named users",
+   "Job roles"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Adobe recommends job roles, not users, on template tasks.",
+  "distractors": {
+   "2": "Adobe says not to assign users to template tasks.",
+   "0": "The owner is not the one doing each task.",
+   "1": "Queue teams handle requests, not template tasks."
+  },
+  "quote": "Don't assign users to template tasks. Although you can leave the tasks unassigned, we recommend that you assign job roles to tasks.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "s2-tmpl-b06",
+  "section": 2,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tmpl-dur",
+  "prompt": "Which two values should every template task have?",
+  "options": [
+   "Status and Percent Complete",
+   "Duration and Planned Hours",
+   "Priority and Severity",
+   "Budget and Billing Rate"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Duration and Planned Hours let resource tools budget the tasks.",
+  "distractors": {
+   "2": "Severity is for issues.",
+   "3": "Billing rates are set elsewhere.",
+   "0": "Status and progress come during the project."
+  },
+  "quote": "Always give your template tasks a Duration and Planned Hours value.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "s2-tmpl-b07",
+  "section": 2,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tmpl-pred",
+  "prompt": "When should you add predecessors to template tasks?",
+  "options": [
+   "At the very end",
+   "Before adding tasks",
+   "After creating the project",
+   "Right after each task"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Add predecessors last, once the whole plan is clear.",
+  "distractors": {
+   "1": "You need the tasks first.",
+   "2": "They belong on the template.",
+   "3": "Adobe advises waiting until the plan is complete."
+  },
+  "quote": "Add the predecessor relationships between the tasks at the very end, when you have a clear understanding of the future project plan in its entirety.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "s2-tmpl-b08",
+  "section": 2,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tmpl-task",
+  "prompt": "Where on a template do you set Task Default Custom Forms?",
+  "options": [
+   "Issue Settings",
+   "Queue Details",
+   "Template Tasks list",
+   "Task Settings"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Task Settings define defaults for new tasks added later.",
+  "distractors": {
+   "0": "Issue Settings control inline issues.",
+   "1": "Queue Details control request intake.",
+   "2": "The task list edits existing template tasks."
+  },
+  "quote": "You can define the defaults that will be associated with all the new tasks when you add them to a project that is created from the template.",
+  "source": "edit-templates"
+ },
+ {
+  "id": "s2-tmpl-b09",
+  "section": 2,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-tmpl-access",
+  "prompt": "What happens to a template's Access settings?",
+  "options": [
+   "They apply to templates in the group",
+   "They reset to system defaults",
+   "They pass to the new project",
+   "They apply only to the template"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Template Access becomes the project's access settings.",
+  "distractors": {
+   "3": "They are meant for the future project.",
+   "0": "They are set per template.",
+   "1": "The template settings are kept."
+  },
+  "quote": "The Access you specify for your template will become the Access of users associated with the project when the template is used to create a project.",
+  "source": "edit-templates"
+ },
+ {
+  "id": "s2-share-b01",
+  "section": 2,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-share-1",
+  "prompt": "By default, who can fill out an attached custom form?",
+  "options": [
+   "Only users it is shared with",
+   "Users assigned to the object",
+   "Only Standard licenses",
+   "Only the form owner"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Any user assigned to the object can view and fill it out by default.",
+  "distractors": {
+   "2": "Contributor, Request and external users can too.",
+   "3": "Filling it out is not limited to the owner.",
+   "0": "Sharing controls attaching, not default filling."
+  },
+  "quote": "By default, when you create a new custom form and someone attaches it to an object, any user assigned to the object can view and fill out the form.",
+  "source": "share-access-to-a-custom-form"
+ },
+ {
+  "id": "s2-share-b02",
+  "section": 2,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-share-2",
+  "prompt": "Which setting lets a user add a form to objects?",
+  "options": [
+   "Attach to custom data",
+   "Remove custom data",
+   "Everyone in the system can view",
+   "Limited Edit"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Attach to custom data grants the right to attach the form.",
+  "distractors": {
+   "1": "That removes forms from objects.",
+   "2": "That only allows viewing and filling out.",
+   "3": "Limited Edit is a section break permission."
+  },
+  "quote": "When you make a custom form visible system-wide, you allow users only to see and fill it out on objects they are assigned to, not to attach it to other objects.",
+  "source": "share-access-to-a-custom-form"
+ },
+ {
+  "id": "s2-sect-b01",
+  "section": 2,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-sect-1",
+  "prompt": "How do you hide a few sensitive fields on a form?",
+  "options": [
+   "Display logic on each field",
+   "A separate request queue",
+   "A custom Layout Template",
+   "Section break with access"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Put the fields in a section break and grant access to that section.",
+  "distractors": {
+   "0": "Display logic reacts to answers, not user access.",
+   "1": "Queues do not restrict form fields.",
+   "2": "Layout Templates do not hide form fields."
+  },
+  "quote": "Also, if you need to limit access to certain custom fields and widgets to certain users, you can place them in a section and then grant access to the section to only those users.",
+  "source": "organize-a-form"
+ },
+ {
+  "id": "s2-sect-b02",
+  "section": 2,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-sect-2",
+  "prompt": "Limited Edit on a section break is not available for which object?",
+  "options": [
+   "Issue",
+   "User",
+   "Portfolio",
+   "Task"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Limited Edit exists only for Project, Task, Issue and User.",
+  "distractors": {
+   "3": "Task supports Limited Edit.",
+   "0": "Issue supports Limited Edit.",
+   "1": "User supports Limited Edit."
+  },
+  "quote": "The Limited Edit permission for custom form section breaks is available for only the Project, Task, Issue, and User object types.",
+  "source": "organize-a-form"
+ },
+ {
+  "id": "s2-fin-b01",
+  "section": 2,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-fin-1",
+  "prompt": "A text field needs a Finance permission type. Which format?",
+  "options": [
+   "Any format",
+   "Currency",
+   "Number",
+   "Text"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Non-calculated fields must use Currency to restrict financial access.",
+  "distractors": {
+   "2": "Number does not unlock the setting.",
+   "3": "Text does not unlock the setting.",
+   "0": "Any format works only for calculated fields."
+  },
+  "quote": "For calculated fields, any format is allowed. All other field types must use the Currency format, or the Finance permission type field will be unavailable.",
+  "source": "restrict-access-to-financial-data"
+ },
+ {
+  "id": "s2-logic-b01",
+  "section": 2,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-logic-1",
+  "prompt": "Can a field on one form hide a field on another form?",
+  "options": [
+   "No, logic is per form",
+   "Yes, if on the same object",
+   "Yes, with advanced mode",
+   "Only for section breaks"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Logic only applies within one form.",
+  "distractors": {
+   "1": "Being on the same object does not help.",
+   "2": "Advanced mode still works within one form.",
+   "3": "Section breaks follow the same rule."
+  },
+  "quote": "Logic only applies within one form and can't be based on selections from a different form.",
+  "source": "display-skip-logic-form-designer"
+ },
+ {
+  "id": "s2-logic-b02",
+  "section": 2,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-logic-2",
+  "prompt": "Basic display logic needs which field earlier on the form?",
+  "options": [
+   "A calculated field",
+   "A section break",
+   "A text field",
+   "A multiple choice field"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A radio button, dropdown or check box field must come before the target.",
+  "distractors": {
+   "0": "Calculated fields cannot drive basic display logic.",
+   "1": "Section breaks cannot drive logic.",
+   "2": "Text fields cannot drive basic display logic."
+  },
+  "quote": "To add display logic on a custom field, widget, or section break, at least one multiple choice field (radio buttons, dropdown, or check boxes) must be positioned prior to it on the form.",
+  "source": "display-skip-logic-form-designer"
+ },
+ {
+  "id": "s2-logic-b03",
+  "section": 2,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-logic-3",
+  "prompt": "Where is skip logic set?",
+  "options": [
+   "On the section break",
+   "On the form's sharing",
+   "On the defining field",
+   "On each skipped field"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Skip logic sits on the field where the choice is made.",
+  "distractors": {
+   "3": "That describes display logic placement.",
+   "0": "Skip logic cannot go on a section break.",
+   "1": "Sharing controls access, not logic."
+  },
+  "quote": "The logic is applied to the defining field where the selection is made, not to the fields that are skipped.",
+  "source": "display-skip-logic-form-designer"
+ },
+ {
+  "id": "s2-logic-b04",
+  "section": 2,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-logic-4",
+  "prompt": "A field hidden by display logic has a value. What happens to it?",
+  "options": [
+   "It is removed from the form",
+   "It keeps the value",
+   "The value is cleared",
+   "It shows N/A"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Hidden fields keep their values and still count in expressions.",
+  "distractors": {
+   "2": "Hiding does not clear values.",
+   "3": "N/A is for incompatible calculated fields.",
+   "0": "The field is hidden, not removed."
+  },
+  "quote": "Fields hidden by display logic keep their values, and they are still included in expressions such as CONCAT.",
+  "source": "display-skip-logic-form-designer"
+ },
+ {
+  "id": "s2-multi-b01",
+  "section": 2,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-multi-1",
+  "prompt": "How do you make one form work for projects and tasks?",
+  "options": [
+   "Add an object type",
+   "Copy the form per object",
+   "Use a Layout Template",
+   "Share it with both teams"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Add object types to the form under Object Types.",
+  "distractors": {
+   "1": "Copying makes more forms to maintain.",
+   "2": "Layout Templates do not set form object types.",
+   "3": "Sharing does not change object types."
+  },
+  "quote": "You can add additional object types to the form so that it can be attached to multiple objects.",
+  "source": "add-or-remove-objects-from-a-form"
+ },
+ {
+  "id": "s2-multi-b02",
+  "section": 2,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-multi-na",
+  "prompt": "A calculated field uses a project-only field. What shows on a task?",
+  "options": [
+   "0",
+   "An error message",
+   "The project value",
+   "N/A"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Fields not compatible with the object display N/A.",
+  "distractors": {
+   "0": "Workfront does not insert zero.",
+   "1": "The form still loads, the field shows N/A.",
+   "2": "It does not pull from the project unless you reference it."
+  },
+  "quote": "In a multi-object custom form, the selected object types must be compatible with at least one field referenced in the form's calculated custom fields. Fields not compatible with the object will display N/A on the form.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-objcode-b03",
+  "section": 2,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-objcode-2",
+  "prompt": "Which formula shows Owner on projects and Assigned To on tasks?",
+  "options": [
+   "IF($$USER=\"PROJ\",{owner}.{name},{assignedTo}.{name})",
+   "IF({objCode}=TASK,{owner}.{name},{assignedTo}.{name})",
+   "IF($$OBJCODE=\"PROJ\",{owner}.{name},{assignedTo}.{name})",
+   "IF({owner},{owner}.{name},{assignedTo}.{name})"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "$$OBJCODE checks the object type and picks the right field.",
+  "distractors": {
+   "3": "This tests the owner field, not the object type.",
+   "0": "$$USER is the user, not the object type.",
+   "1": "This is not the $$OBJCODE wildcard syntax."
+  },
+  "quote": "So, in your custom In Charge field, you could use $$OBJCODE as shown below to reference the Owner field when the custom form is attached to a project, and the Assigned To: Name field when the form is attached to a task:",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-path-b01",
+  "section": 2,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-path-1",
+  "prompt": "How do you separate objects in a related-object reference?",
+  "options": [
+   "Slashes",
+   "Periods",
+   "Colons",
+   "Commas"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Calculated fields separate objects and attributes with periods.",
+  "distractors": {
+   "2": "Colons are for text mode valuefield.",
+   "3": "Commas separate function arguments.",
+   "0": "Slashes are not valid."
+  },
+  "quote": "When you reference a related object in a calculated custom field, you must separate object names and attributes with periods.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-reuse-b01",
+  "section": 2,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-reuse-1",
+  "prompt": "You reuse a calculated field on a new form. What about its formula?",
+  "options": [
+   "You must add it again",
+   "It copies automatically",
+   "It links to the original",
+   "It becomes read-only"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The calculation does not transfer; add it again on the new form.",
+  "distractors": {
+   "1": "The formula does not come with the field.",
+   "2": "There is no live link between forms.",
+   "3": "Nothing makes it read-only."
+  },
+  "quote": "When using an existing calculated custom field, the calculation doesn't transfer to the new form. You must add the calculation again on the same field on the new custom form.",
+  "source": "add-a-calculated-field"
+ },
+ {
+  "id": "s2-convcalc-b01",
+  "section": 2,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-conv-calc",
+  "prompt": "Converting an issue with a multi-object calculated field needs what?",
+  "options": [
+   "A project template on the issue",
+   "A recalculation before converting",
+   "A System Administrator access level",
+   "Compatible referenced fields"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The issue and project must fit every field the formulas use.",
+  "distractors": {
+   "0": "No template is required for this.",
+   "1": "Recalculation does not solve incompatibility.",
+   "2": "Access level is not the requirement."
+  },
+  "quote": "If a multi-object custom form with a calculated field is attached to the issue as well as to the project, the issue and the project must be compatible with all fields referenced in the form's calculated custom fields.",
+  "source": "convert-issue-to-project"
+ },
+ {
+  "id": "s2-multi-b03",
+  "section": 2,
+  "objective": 6,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L2-multi-del",
+  "prompt": "You remove Task from a form in use. What happens to task data?",
+  "options": [
+   "It moves to the project",
+   "It stays but is hidden",
+   "It is permanently deleted",
+   "It is archived"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Data on that object type is permanently deleted.",
+  "distractors": {
+   "3": "There is no archive.",
+   "0": "Data does not move to another object.",
+   "1": "The data is deleted, not hidden."
+  },
+  "quote": "If people have already attached the custom form to objects of the type you want to delete and added data to it, that data is permanently deleted when you delete that object type on the form.",
+  "source": "add-or-remove-objects-from-a-form"
+ }
+]

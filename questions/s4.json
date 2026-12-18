@@ -1,0 +1,2130 @@
+[
+ {
+  "id": "s4-docs-b01",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-docs-1",
+  "prompt": "What happens when you move a document into a folder in Workfront?",
+  "options": [
+   "The file moves to different storage",
+   "Only the link to the object changes",
+   "The file is copied into the folder",
+   "A new document version is created"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Organizing documents only creates links, it does not relocate the file.",
+  "distractors": {
+   "2": "No copy is made.",
+   "3": "Versions come from uploads, not moves.",
+   "0": "The file is not relocated in the system."
+  },
+  "quote": "Organizing documents simply creates links between the documents and the objects you associate them with. It does not relocate them in the system.",
+  "source": "create-documents-folder"
+ },
+ {
+  "id": "s4-docapp-b01",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-docapp-1",
+  "prompt": "Who can you NOT add as approvers on a legacy document approval?",
+  "options": [
+   "Teams or groups",
+   "Users by name",
+   "Your manager",
+   "External people by email"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "You cannot request document approval from teams or groups.",
+  "distractors": {
+   "1": "Users are added by name.",
+   "3": "Allowed if the admin enabled it.",
+   "2": "Managers are users and can approve."
+  },
+  "quote": "You cannot request approval from teams or groups.",
+  "source": "request-document-approvals"
+ },
+ {
+  "id": "s4-docapp-b02",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-docapp-1",
+  "prompt": "Reviewers must mark up exact spots in the file. Which feature fits?",
+  "options": [
+   "A document approval",
+   "A Request Queue",
+   "A proof",
+   "A document check out"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Markup and comments on the content happen in a proof, in the proofing viewer.",
+  "distractors": {
+   "0": "A document approval has no markup tools.",
+   "3": "Check out only locks the document.",
+   "1": "A Request Queue collects work requests."
+  },
+  "quote": "The proofing viewer contains tools for marking content and making comments.",
+  "source": "document-approvals-and-proofing"
+ },
+ {
+  "id": "s4-resubmit-b01",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-resubmit-1",
+  "prompt": "You upload a new version of an approved document. What happens to the decision?",
+  "options": [
+   "It moves to the proof",
+   "It stays until you resubmit",
+   "It resets automatically",
+   "It is deleted with the old version"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Document approval decisions are not reset by a new version; you must click Resubmit.",
+  "distractors": {
+   "2": "Decisions are not reset automatically.",
+   "3": "The decision stays on the document.",
+   "0": "Document approvals and proofs are separate."
+  },
+  "quote": "Document approval decisions are not automatically reset when you upload a new version.",
+  "source": "request-document-approvals"
+ },
+ {
+  "id": "s4-proof-b01",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-proof-1",
+  "prompt": "What happens to a document when you proof it in Workfront?",
+  "options": [
+   "It is copied to the proofing servers",
+   "It is moved to Workfront Proof",
+   "It is deleted from Documents",
+   "It is locked from new versions"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Proofing copies the document to the proofing servers.",
+  "distractors": {
+   "1": "It is copied, not moved to a separate product.",
+   "2": "The document stays in Documents.",
+   "3": "You can still add new proof versions."
+  },
+  "quote": "When you use proofing in Workfront, the document is copied and added to the proofing servers.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-proof-b02",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-proof-1",
+  "prompt": "Can you proof a document linked from an external cloud provider?",
+  "options": [
+   "Yes, like an uploaded document",
+   "No, only uploaded files",
+   "Only from Google Drive",
+   "Only after downloading it"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Linked documents can be proofed and approved the same way as uploaded ones.",
+  "distractors": {
+   "1": "Linked documents can be proofed too.",
+   "2": "It is not limited to Google Drive.",
+   "3": "No download is needed."
+  },
+  "quote": "You can proof and approve documents linked to an external cloud provider the same way you do so with documents uploaded directly to Workfront.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-pviewer-b01",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-pviewer-1",
+  "prompt": "What does the proofing viewer give reviewers?",
+  "options": [
+   "Tools for marking and commenting",
+   "A dialog for sharing whole folders",
+   "Access level settings for users",
+   "Setup for external cloud providers"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The proofing viewer contains tools for marking content and making comments.",
+  "distractors": {
+   "1": "Folder sharing is in the Documents area.",
+   "2": "Access levels are set in Setup.",
+   "3": "Cloud providers are set up in Setup > Documents."
+  },
+  "quote": "The proofing viewer contains tools for marking content and making comments.",
+  "source": "document-approvals-and-proofing"
+ },
+ {
+  "id": "s4-ftypes-b01",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-ftypes-1",
+  "prompt": "Must reviewers have Photoshop installed to review a PSD proof?",
+  "options": [
+   "Yes, it must be installed",
+   "Only for users who approve",
+   "Only when it is a video file",
+   "No, the viewer shows it"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Reviewers can review files even without the software that created them.",
+  "distractors": {
+   "0": "The proofing viewer does not need the source program.",
+   "1": "No role needs the source program.",
+   "2": "Video is supported the same way."
+  },
+  "quote": "You can share and review various types of files with your reviewers, even if they do not have the software used to create the files (such as Photoshop or Illustrator) installed on their machines.",
+  "source": "supported-proofing-file-types"
+ },
+ {
+  "id": "s4-ftypes-b02",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-ftypes-1",
+  "prompt": "What is the maximum size for a single proof file?",
+  "options": [
+   "Less than 4 GB",
+   "Less than 30 MB",
+   "Less than 512 MB",
+   "Less than 100 MB"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Proof files must be less than 4 GB per file.",
+  "distractors": {
+   "2": "512 MB is the limit for Word and PowerPoint files.",
+   "1": "30 MB is the limit for files attached to comments.",
+   "3": "100 MB is the limit for Excel files."
+  },
+  "quote": "We support static, video, audio, web capture, and interactive file types up to 4 GB in size.",
+  "source": "supported-proofing-file-types"
+ },
+ {
+  "id": "s4-simple-b01",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-simple-1",
+  "prompt": "What does a Simple Proof have?",
+  "options": [
+   "No workflow and default settings",
+   "An Automated Workflow",
+   "A Basic workflow with stages",
+   "Private stages only"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A Simple Proof has no workflow and uses default proof settings.",
+  "distractors": {
+   "1": "Automated Workflows are set up with an Advanced Proof.",
+   "2": "Basic workflows are chosen in an Advanced Proof.",
+   "3": "Private stages belong to Automated Workflows."
+  },
+  "quote": "This option creates a proof with no workflow attached and applies the default proof settings.",
+  "source": "generate-proof-for-a-document"
+ },
+ {
+  "id": "s4-simple-b02",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-simple-1",
+  "prompt": "Which proof type lets you choose a Basic or Automated workflow?",
+  "options": [
+   "Simple Proof",
+   "Advanced Proof",
+   "Linked proof",
+   "Drag-and-drop proof"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "An Advanced Proof lets you configure a workflow and change proof settings.",
+  "distractors": {
+   "0": "A Simple Proof has no workflow.",
+   "2": "Linking a proof does not set up a workflow.",
+   "3": "Drag-and-drop creates a simple proof."
+  },
+  "quote": "This option allows you to configure a Basic or Advanced workflow and modify proof settings for the proof you create.",
+  "source": "generate-proof-for-a-document"
+ },
+ {
+  "id": "s4-autogen-b01",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-autogen-1",
+  "prompt": "Where is Automatically generate proofs when uploading documents set?",
+  "options": [
+   "In Setup > Documents",
+   "In the access level",
+   "In your user profile",
+   "In the project template"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "It is a personal setting in your user profile.",
+  "distractors": {
+   "0": "Setup > Documents holds integrations, not this setting.",
+   "1": "Access levels control rights, not proof creation.",
+   "3": "Templates do not hold this setting."
+  },
+  "quote": "If you have Automatically generate proofs when uploading documents enabled in your user profile, the system automatically creates a simple proof.",
+  "source": "generate-proof-for-a-document"
+ },
+ {
+  "id": "s4-autogen-b02",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-autogen-1",
+  "prompt": "What does auto-generate create when you upload a document?",
+  "options": [
+   "An Automated Workflow",
+   "An Advanced Proof",
+   "A simple proof",
+   "A document approval"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "With the setting on, the system automatically creates a simple proof.",
+  "distractors": {
+   "1": "Advanced proofs need you to pick a workflow.",
+   "3": "Approvals are added in the Summary.",
+   "0": "No workflow is attached automatically."
+  },
+  "quote": "If you have Automatically generate proofs when uploading documents enabled in your user profile, the system automatically creates a simple proof.",
+  "source": "generate-proof-for-a-document"
+ },
+ {
+  "id": "s4-cloud-b01",
+  "section": 4,
+  "objective": 1,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-cloud-1",
+  "prompt": "On Adobe cloud storage, what replaces classic proofing?",
+  "options": [
+   "The standalone Workfront Proof",
+   "Legacy document approvals only",
+   "Review and approval with Frame.io",
+   "The Desktop Proofing Viewer app"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Proofing is unavailable there; you use Workfront review and approval with Frame.io.",
+  "distractors": {
+   "0": "Standalone Workfront Proof is not the replacement.",
+   "1": "Legacy approvals belong to legacy storage.",
+   "3": "This is still classic proofing."
+  },
+  "quote": "Proofing is unavailable if your organization is on Adobe cloud storage. Instead, you can use Workfront review and approval with the Frame.io integration.",
+  "source": "document-approvals-and-proofing"
+ },
+ {
+  "id": "s4-markup-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-markup-1",
+  "prompt": "Which markup tool draws connected line segments for technical images?",
+  "options": [
+   "Highlight an area",
+   "Polyline",
+   "Text",
+   "Draw an arrow"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Polyline tool draws a connected sequence of line segments.",
+  "distractors": {
+   "0": "Highlight marks an area, not line segments.",
+   "3": "An arrow is a single pointer.",
+   "2": "Text is for text-based proofs."
+  },
+  "quote": "Draw a connected sequence of line segments that you can leave open or close as a shape.",
+  "source": "comment-on-proof-1"
+ },
+ {
+  "id": "s4-markup-b02",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-markup-1",
+  "prompt": "In a static proof, can one comment mark areas on several pages?",
+  "options": [
+   "Only when using the Text tool",
+   "Only on video proofs with playheads",
+   "Yes, with the annotation tools",
+   "No, only one area per comment"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "In static proofs you can mark multiple areas on multiple pages for one comment.",
+  "distractors": {
+   "3": "Several areas are allowed in static proofs.",
+   "0": "It applies to the regular tools, not the text tools.",
+   "1": "This is a static proof feature."
+  },
+  "quote": "In static proofs, you can mark multiple areas on multiple pages for one comment.",
+  "source": "comment-on-proof-1"
+ },
+ {
+  "id": "s4-tag-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-tag-1",
+  "prompt": "How do you add a user to a proof's workflow from a comment?",
+  "options": [
+   "Resolve the comment first",
+   "Add an action to the comment",
+   "Type @ and pick the user",
+   "Change the proof role on it"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Tagging with @ adds the user to the proof's workflow.",
+  "distractors": {
+   "0": "Resolving marks a comment as handled.",
+   "1": "Actions label the comment's work.",
+   "3": "Roles apply to people already on the proof."
+  },
+  "quote": "To tag another user in your comment and add them to the proof's workflow, type @ in the comment box, then type the user's name or email address and select the user in the menu that appears.",
+  "source": "comment-on-proof-1"
+ },
+ {
+  "id": "s4-actions-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-actions-1",
+  "prompt": "What is a proof action?",
+  "options": [
+   "A flag or label on a comment",
+   "A markup color and opacity setting",
+   "A stage in an Automated Workflow",
+   "A decision made on the proof"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Proof actions are a flag or label on a comment.",
+  "distractors": {
+   "3": "Decisions are made with Make Decision.",
+   "2": "Stages belong to an Automated Workflow.",
+   "1": "Color is a markup option."
+  },
+  "quote": "Proof actions are a “flag” or “label” on a comment and are often used to indicate an action has been taken or needs to be taken regarding the comment.",
+  "source": "manage-proof-comments"
+ },
+ {
+  "id": "s4-resolve-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-resolve-1",
+  "prompt": "Can a resolved proof comment be reopened?",
+  "options": [
+   "No, resolving is final",
+   "Only by the proof owner",
+   "Only by a Workfront administrator",
+   "Yes, by you or another reviewer"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "You can re-open a comment that you or another reviewer resolved.",
+  "distractors": {
+   "0": "Resolved comments can be reopened.",
+   "1": "Other reviewers can reopen it too.",
+   "2": "No admin is needed."
+  },
+  "quote": "You can mark comments resolved after they been addressed. You can re-open a comment that you or another reviewer has resolved.",
+  "source": "resolve-proof-comments"
+ },
+ {
+  "id": "s4-viewer-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-viewer-1",
+  "prompt": "What is the default proof email setting for a reviewer?",
+  "options": [
+   "All activity",
+   "Decisions",
+   "Daily summary",
+   "No email"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The system default is Daily summary, also shown as Not Set.",
+  "distractors": {
+   "0": "All activity must be chosen manually.",
+   "1": "Decisions must be chosen manually.",
+   "3": "No email must be chosen manually."
+  },
+  "quote": "The system default is Daily summary (also seen as Not Set).",
+  "source": "configure-proofing-viewer-settings"
+ },
+ {
+  "id": "s4-viewer-b02",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-viewer-1",
+  "prompt": "Which viewer setting affects only the proof you have open?",
+  "options": [
+   "Show markups",
+   "Show pins",
+   "Use expanded markup tools",
+   "Send me email notifications about"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The email notification setting applies only to the open proof.",
+  "distractors": {
+   "0": "Show markups affects all proofs you open.",
+   "1": "Show pins affects all proofs you open.",
+   "2": "Expanded markup tools applies to all proofs you open."
+  },
+  "quote": "Click one of the options below. This setting affects only the proof you have open.",
+  "source": "configure-proofing-viewer-settings"
+ },
+ {
+  "id": "s4-decision-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-decision-1",
+  "prompt": "Which decision means you must see another revision first?",
+  "options": [
+   "Approved",
+   "Changes required",
+   "Approved with changes",
+   "Not relevant"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Changes required means you need to see another revision before it moves on.",
+  "distractors": {
+   "2": "With this one you do not need to see the revision.",
+   "3": "Not relevant means no decision is needed from you.",
+   "0": "Approved means it is ready to move on."
+  },
+  "quote": "The proof requires changes and you need to see another revision before it moves to the next stage of the Automated Workflow.",
+  "source": "make-decisions-on-proof"
+ },
+ {
+  "id": "s4-decision-b02",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-decision-1",
+  "prompt": "What does Approved with changes mean?",
+  "options": [
+   "Fix it, no need to see it again",
+   "Send it back for a full new review",
+   "Lock the proof against new changes",
+   "The proof is not relevant to me"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Changes are needed, but you do not need to see the revision before it moves on.",
+  "distractors": {
+   "1": "That is Changes required.",
+   "3": "That is Not relevant.",
+   "2": "Locking is a proof setting, not a decision."
+  },
+  "quote": "The proof requires some changes, but you do not need to see the revision before it moves to the next stage of the Automated Workflow.",
+  "source": "make-decisions-on-proof"
+ },
+ {
+  "id": "s4-roles-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-roles-1",
+  "prompt": "Which proof role can comment and mark up but cannot approve?",
+  "options": [
+   "Approver",
+   "Reviewer",
+   "Author",
+   "Moderator"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Reviewer role adds markups and comments but cannot approve or deny.",
+  "distractors": {
+   "0": "Approvers make decisions.",
+   "2": "Authors have edit rights and decisions.",
+   "3": "Moderators have edit rights and decisions."
+  },
+  "quote": "If you are assigned the Reviewer role, you are being asked to review the proof by adding markups and comments, but you do not have the option to approve or deny the proof.",
+  "source": "proof-roles"
+ },
+ {
+  "id": "s4-roles-b02",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-roles-1",
+  "prompt": "When is a proof role given to a user?",
+  "options": [
+   "When the access level is set",
+   "When the project starts",
+   "When the user is created",
+   "When invited to the proof"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Proof roles are granted for an individual proof when the user is invited to review it.",
+  "distractors": {
+   "0": "Access levels are system wide, not per proof.",
+   "2": "User creation does not set a proof role.",
+   "1": "Project status does not set proof roles."
+  },
+  "quote": "If you are assigned the Reviewer role, you are being asked to review the proof by adding markups and comments, but you do not have the option to approve or deny the proof.",
+  "source": "proof-roles"
+ },
+ {
+  "id": "s4-aw-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aw-1",
+  "prompt": "What do Automated Workflows let you build?",
+  "options": [
+   "Sequential or parallel review stages",
+   "Daily user allocations",
+   "Linked external folders",
+   "Business Case scorecards"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Automated Workflows are made of sequential or parallel review stages with dependencies.",
+  "distractors": {
+   "1": "Allocations are in the Workload Balancer.",
+   "2": "Linked folders come from document integrations.",
+   "3": "Scorecards are part of the Business Case."
+  },
+  "quote": "Automated Workflows allow you to create a series of sequential or parallel review stages, establish dependencies between these stages, and limit their visibility to certain users.",
+  "source": "automated-workflow"
+ },
+ {
+  "id": "s4-aw-b02",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aw-1",
+  "prompt": "In a stage, whose decision makes the other decisions unnecessary?",
+  "options": [
+   "The proof owner",
+   "The primary decision maker",
+   "The last reviewer",
+   "The Project Sponsor"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "A primary decision maker's decision renders all other decisions for the stage unnecessary.",
+  "distractors": {
+   "0": "Owning the proof does not make you the decision maker.",
+   "2": "Order of reviewers does not matter here.",
+   "3": "The Project Sponsor approves Business Cases, not proof stages."
+  },
+  "quote": "You can appoint a primary decision maker for a stage. This person's decision renders all other decisions for the stage unnecessary.",
+  "source": "automated-workflow"
+ },
+ {
+  "id": "s4-pdm-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-pdm-1",
+  "prompt": "In a stage, whose decision makes all others unnecessary?",
+  "options": [
+   "The owner of the proof",
+   "The primary decision maker",
+   "The last reviewer to open it",
+   "Whoever has the Moderator role"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The primary decision maker's decision renders all other stage decisions unnecessary.",
+  "distractors": {
+   "0": "The owner is not automatically the decision maker.",
+   "2": "Order of reviewers does not matter here.",
+   "3": "A role does not make someone primary decision maker."
+  },
+  "quote": "You can appoint a primary decision maker for a stage. This person's decision renders all other decisions for the stage unnecessary.",
+  "source": "automated-workflow"
+ },
+ {
+  "id": "s4-priv-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-priv-1",
+  "prompt": "Who sees comments in a private stage?",
+  "options": [
+   "Everyone on the proof",
+   "Reviewers added to that stage",
+   "Only the proof owner",
+   "Only external reviewers"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Private stages are visible only to their own reviewers (plus users with edit rights).",
+  "distractors": {
+   "0": "That is the default for non-private stages.",
+   "2": "Stage reviewers also see them.",
+   "3": "Being external does not grant access."
+  },
+  "quote": "Private stages are only visible to reviewers added to those stages.",
+  "source": "automated-workflow"
+ },
+ {
+  "id": "s4-login-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-login-1",
+  "prompt": "With Login required on, what can you no longer do?",
+  "options": [
+   "Make decisions",
+   "Add markups",
+   "Add guest reviewers",
+   "Compare proof versions"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "With Login required, users cannot share the proof with Guest reviewers or subscribe.",
+  "distractors": {
+   "1": "Logged-in reviewers can still mark up.",
+   "0": "Decisions still work after login.",
+   "3": "Compare still works."
+  },
+  "quote": "When enabled, users cannot share the proof with Guest reviewers or subscribe to proofs.",
+  "source": "proof-security-overview"
+ },
+ {
+  "id": "s4-esign-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-esign-1",
+  "prompt": "Which setting asks reviewers for email and password when deciding?",
+  "options": [
+   "Subscription enabled",
+   "Login required",
+   "Lock proof",
+   "Electronic signature"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The electronic signature box asks deciding reviewers for email and password.",
+  "distractors": {
+   "1": "Login required asks at access, not at decision time.",
+   "0": "Subscription lets people add themselves.",
+   "2": "Lock stops changes after decisions."
+  },
+  "quote": "When the electronic signature setting is enabled on a proof, an electronic signature box prompts any reviewer who makes a decision to provide their email and password.",
+  "source": "proof-security-overview"
+ },
+ {
+  "id": "s4-lock-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-lock-1",
+  "prompt": "What does locking the proof when all decisions are made prevent?",
+  "options": [
+   "New comments and changed decisions",
+   "Downloading the original file",
+   "Opening and viewing the proof",
+   "Creating new versions of the proof"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "It stops reviewers from adding comments or changing decisions after the final decision.",
+  "distractors": {
+   "1": "Download has its own setting.",
+   "2": "Reviewers can still open and view it.",
+   "3": "Versions are not what this setting controls."
+  },
+  "quote": "This is useful if you want to make sure that your reviewers won't be able to go back to the proof and add additional comments or change their decisions.",
+  "source": "edit-proof-settings"
+ },
+ {
+  "id": "s4-defaults-b01",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-defaults-1",
+  "prompt": "When are your personal proofing defaults applied?",
+  "options": [
+   "Only on proofs that others create",
+   "On each new proof or proof version",
+   "Only after an admin approves them",
+   "Only on proofs with Automated Workflows"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Defaults apply each time you generate a first-time proof or upload a new proof version.",
+  "distractors": {
+   "0": "They apply to proofs you create.",
+   "3": "They apply to all your proofs.",
+   "2": "No admin approval is needed."
+  },
+  "quote": "These defaults are applied each time you generate a first-time proof or upload a new proof version in Workfront.",
+  "source": "set-proof-defaults"
+ },
+ {
+  "id": "s4-version-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-version-1",
+  "prompt": "How can you add a new version of an uploaded document?",
+  "options": [
+   "Check it out and rename it",
+   "Send it to a linked cloud provider",
+   "Drag the file onto the document",
+   "Upload it into a new folder"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Drag the new version on top of the existing one, or use Add New > Version.",
+  "distractors": {
+   "3": "That creates a separate document.",
+   "0": "Renaming does not add a version.",
+   "1": "Send to links the file to a provider."
+  },
+  "quote": "drag the new version of the document on top of the existing version in Workfront.",
+  "source": "upload-new-document-version"
+ },
+ {
+  "id": "s4-delver-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-delver-1",
+  "prompt": "You delete version 3 of 3. What is the next upload numbered?",
+  "options": [
+   "Version 1",
+   "Version 3",
+   "Version 4",
+   "Version 2"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "The new version gets the next sequential number, so version 4.",
+  "distractors": {
+   "1": "Numbers are not reused.",
+   "3": "Version 2 already exists.",
+   "0": "Version 1 is the original."
+  },
+  "quote": "For example, if there are 3 versions of a document and you delete version 3, the next document uploaded will be version 4.",
+  "source": "manage-document-versions"
+ },
+ {
+  "id": "s4-delver-b02",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-delver-1",
+  "prompt": "Can you recover a document version you deleted on its own?",
+  "options": [
+   "No, it cannot be recovered",
+   "Yes, from the recycle bin",
+   "Yes, within 30 days",
+   "Only a Workfront admin can"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A document version deleted individually cannot be recovered.",
+  "distractors": {
+   "1": "Versions deleted individually are not recoverable.",
+   "2": "There is no recovery window for versions.",
+   "3": "Admins cannot recover it either."
+  },
+  "quote": "You can't recover a document version that you delete individually.",
+  "source": "manage-document-versions"
+ },
+ {
+  "id": "s4-pver-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-pver-1",
+  "prompt": "Which method carries default proof settings to the new proof version?",
+  "options": [
+   "Add new > Version > Proof",
+   "Upload as a new document",
+   "Create proof > Simple",
+   "Drag-and-drop with auto-generate"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Add new > Version > Proof carries over the previous version's default proof settings.",
+  "distractors": {
+   "2": "Simple does not carry settings over.",
+   "3": "Drag-and-drop with auto-generate does not carry them over.",
+   "1": "A new document is not a proof version."
+  },
+  "quote": "Add new > Version > Proof: If you select this option, default proof settings carry over from the previous version.",
+  "source": "create-new-proof-version"
+ },
+ {
+  "id": "s4-checkout-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-checkout-1",
+  "prompt": "What does checking out a document prevent others from doing?",
+  "options": [
+   "Deleting it or adding a version",
+   "Opening it in the proofing viewer",
+   "Previewing the document",
+   "Downloading the document"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Check out prevents others from deleting it or uploading a new version.",
+  "distractors": {
+   "3": "Download is still allowed.",
+   "2": "Preview is still allowed.",
+   "1": "Proofing in the viewer is still allowed."
+  },
+  "quote": "You can check out a document to prevent other users from deleting it or uploading a new version of it.",
+  "source": "check-out-documents"
+ },
+ {
+  "id": "s4-checkout-b02",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-checkout-1",
+  "prompt": "Who can check in a document that someone else checked out?",
+  "options": [
+   "The owner of the project",
+   "Any user with View access",
+   "Any user with Manage access",
+   "A Workfront administrator"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Only the user who checked it out or the Workfront administrator can check it in.",
+  "distractors": {
+   "2": "Manage is not enough.",
+   "0": "Project ownership is not enough.",
+   "1": "View is not enough."
+  },
+  "quote": "Only the user who checked out the document or the Workfront administrator can check the document in.",
+  "source": "check-out-documents"
+ },
+ {
+  "id": "s4-docperm-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-docperm-1",
+  "prompt": "What permission does the uploader get on a document by default?",
+  "options": [
+   "Manage",
+   "View",
+   "None",
+   "Contribute"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The user who uploads a document has Manage permissions to it by default.",
+  "distractors": {
+   "1": "The uploader gets more than View.",
+   "3": "Documents use View and Manage.",
+   "2": "The uploader always gets access."
+  },
+  "quote": "The user who uploads a document to Workfront has Manage permissions to it, by default.",
+  "source": "document-permissions"
+ },
+ {
+  "id": "s4-docperm-b02",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-docperm-1",
+  "prompt": "Which action needs Manage, not View, on a document?",
+  "options": [
+   "Add updates and comments",
+   "Download the document",
+   "Upload new version",
+   "Preview the document"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Uploading a new version is a Manage action; View users can download, preview and comment.",
+  "distractors": {
+   "1": "View can download.",
+   "3": "View can preview.",
+   "0": "View can add updates and comments."
+  },
+  "quote": "Manage: User has full access to the document without administrative rights, which are granted at the access level (also includes all View permissions).",
+  "source": "document-permissions"
+ },
+ {
+  "id": "s4-docshare-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-docshare-1",
+  "prompt": "You share a document. What do users get access to?",
+  "options": [
+   "Only the version you shared",
+   "Only the proofs, not the files",
+   "Only the latest version",
+   "All versions and all proofs"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Sharing gives the same access to all versions and all proofs of the document.",
+  "distractors": {
+   "2": "All versions are included.",
+   "1": "Versions are included too.",
+   "0": "All versions are included."
+  },
+  "quote": "When you share a document, users have the same access to all the document versions and all the document proofs.",
+  "source": "document-permissions"
+ },
+ {
+  "id": "s4-docal-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-docal-1",
+  "prompt": "Which access level option lets users share documents with external users?",
+  "options": [
+   "Create and upload documents",
+   "Delete uploaded documents",
+   "Share Documents Publicly",
+   "Share System-wide"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Share Documents Publicly lets users share documents with external users.",
+  "distractors": {
+   "3": "System-wide shares with everyone inside the instance.",
+   "0": "Create lets users upload.",
+   "1": "Delete lets users remove uploads."
+  },
+  "quote": "Share documents with external users (don't have a Workfront license).",
+  "source": "grant-access-documents"
+ },
+ {
+  "id": "s4-perm-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-perm-1",
+  "prompt": "Where do subfolders get their permissions from?",
+  "options": [
+   "The parent folder",
+   "The document owner",
+   "The Access Level only",
+   "The Workfront administrator"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "All subfolders inherit permissions from the parent folder.",
+  "distractors": {
+   "1": "Ownership of a document does not set subfolder sharing.",
+   "2": "Access Level limits actions but doesn't share the folder.",
+   "3": "Admins don't assign subfolder permissions one by one."
+  },
+  "quote": "All subfolders inherit permissions from the parent folder.",
+  "source": "create-documents-folder"
+ },
+ {
+  "id": "s4-perm-b02",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-perm-1",
+  "prompt": "Who can disable inherited permissions for documents?",
+  "options": [
+   "Any project owner",
+   "The Workfront administrator",
+   "The proof reviewer",
+   "The Resource Manager"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Workfront administrator can turn off inherited document permissions in the Access Level.",
+  "distractors": {
+   "0": "Project owners can't change Access Levels.",
+   "2": "Reviewers have no setup rights.",
+   "3": "Resource Managers work with resources, not access levels."
+  },
+  "quote": "Your Workfront administrator can disable inherited permissions for documents in your access level.",
+  "source": "sharing-permissions-on-objects-overview"
+ },
+ {
+  "id": "s4-perm-b03",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-perm-1",
+  "prompt": "In the new Documents area, what do subfolders inherit permissions from?",
+  "options": [
+   "The parent folder",
+   "The project template",
+   "The user's access level only",
+   "Nothing, they are private"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "All subfolders inherit permissions from the parent folder.",
+  "distractors": {
+   "1": "Templates do not set folder permissions.",
+   "2": "Folders inherit from their parent.",
+   "3": "Subfolders are not private by default."
+  },
+  "quote": "All subfolders inherit permissions from the parent folder.",
+  "source": "create-documents-folder"
+ },
+ {
+  "id": "s4-attach-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-attach-1",
+  "prompt": "You move a task document into a project-level folder. What does it inherit?",
+  "options": [
+   "No permissions at all",
+   "Both, the higher wins",
+   "The project folder's permissions",
+   "Only the task's permissions"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "An attached document inherits only from the object where it was attached, not a parent's folder.",
+  "distractors": {
+   "2": "Folders on parent objects are not inherited.",
+   "1": "There is no merge with the parent folder here.",
+   "0": "It still inherits from the task."
+  },
+  "quote": "An attached document inherits permissions only from the object where it was attached.",
+  "source": "share-a-document-folder"
+ },
+ {
+  "id": "s4-folder-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-folder-1",
+  "prompt": "Which document folders can be shared?",
+  "options": [
+   "Folders in the top five levels",
+   "Any folder at any level",
+   "Only the top-level folders",
+   "Smart folders as well as folders"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A folder must be in the top five levels of the hierarchy, and smart folders can't be shared.",
+  "distractors": {
+   "1": "Deeper folders inherit from the folder above.",
+   "3": "Smart folders can't be shared.",
+   "2": "Up to five levels can be shared."
+  },
+  "quote": "The folder must be in the top five levels of a folder hierarchy on an object.",
+  "source": "share-a-document-folder"
+ },
+ {
+  "id": "s4-highest-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-highest-1",
+  "prompt": "Project shared with View, its folder with Manage. Access to the folder's documents?",
+  "options": [
+   "No access",
+   "Contribute",
+   "View",
+   "Manage"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Recipients get the highest of the two access types, so Manage.",
+  "distractors": {
+   "2": "The higher level wins, not the lower.",
+   "1": "Contribute was not granted here.",
+   "0": "Both shares give access."
+  },
+  "quote": "If you grant one type of access (View, Contribute, or Manage) to the parent object, and another type to the folder, your recipients have the highest of those two types of access to documents within the folder",
+  "source": "share-a-document-folder"
+ },
+ {
+  "id": "s4-never-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-never-1",
+  "prompt": "Where does an admin stop users inheriting document access?",
+  "options": [
+   "Access level, Set additional restrictions",
+   "The Sharing tab on each project",
+   "Setup > Documents > Cloud Providers",
+   "Proofing Viewer Settings on the proof"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Never inherit document access is under Set additional restrictions in the access level.",
+  "distractors": {
+   "2": "Cloud Providers enables integrations.",
+   "3": "That is for proof settings.",
+   "1": "Project sharing grants, it does not block inheritance."
+  },
+  "quote": "To restrict inherited permissions for documents from higher ranking objects, click Set additional restrictions, then select Never inherit document access from projects, tasks, issues, etc.",
+  "source": "grant-access-documents"
+ },
+ {
+  "id": "s4-never-b02",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-never-1",
+  "prompt": "A user has Never inherit document access. How do you give them a document?",
+  "options": [
+   "Add the user to the project team",
+   "Share the document directly",
+   "Share the folder it sits in",
+   "Share the parent project"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "With Never inherit, they do not inherit from shared objects or folders; share the document itself.",
+  "distractors": {
+   "3": "They do not inherit from the project.",
+   "2": "They do not inherit from a shared folder.",
+   "0": "Team membership still relies on inheritance."
+  },
+  "quote": "To give them access to a document in the folder, you must share the document.",
+  "source": "share-a-document-folder"
+ },
+ {
+  "id": "s4-cshare-b01",
+  "section": 4,
+  "objective": 3,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-cshare-1",
+  "prompt": "On Adobe cloud storage, how do you give someone access to a document?",
+  "options": [
+   "Check the document out to them",
+   "Share the project, task or issue",
+   "Share the single document",
+   "Make a public link for it"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You cannot share single documents there, you manage access on the work item.",
+  "distractors": {
+   "2": "Individual documents can't be shared there.",
+   "3": "Public links are a legacy sharing option.",
+   "0": "Check out is not available there."
+  },
+  "quote": "Instead, you manage access on the project, task, or issue.",
+  "source": "document-permissions"
+ },
+ {
+  "id": "s4-cprov-b01",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-cprov-1",
+  "prompt": "Users cannot see From Box under Add New. What is missing?",
+  "options": [
+   "Users need Manage on Box",
+   "Admin has not enabled Box",
+   "Users need a proof license",
+   "Box needs a Request Queue"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Workfront administrator must enable each document provider first.",
+  "distractors": {
+   "2": "Linking does not need a proof license.",
+   "3": "Request Queues are unrelated.",
+   "0": "Workfront has no Manage right on Box."
+  },
+  "quote": "Before you link documents or folders, your Workfront administrator must enable this functionality for each document provider, or for a custom document integration, as described in Configure document integrations.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-prevent-b01",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-prevent-1",
+  "prompt": "Which setting keeps files only in external storage?",
+  "options": [
+   "Never inherit document access",
+   "Block download of the original file",
+   "Login required on every proof",
+   "Prevent Users From Storing Documents"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Prevent Users From Storing Documents in Workfront keeps documents in the document services application only.",
+  "distractors": {
+   "0": "That restricts inherited permissions.",
+   "2": "That secures proof access.",
+   "1": "That is a proof download setting."
+  },
+  "quote": "You can also configure Workfront so that documents are stored only in document services applications and not in Workfront itself.",
+  "source": "configure-document-integrations"
+ },
+ {
+  "id": "s4-storage-b01",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-storage-1",
+  "prompt": "Where is a document linked from Google Drive stored?",
+  "options": [
+   "With the external provider",
+   "On Workfront servers",
+   "On the proofing servers",
+   "In Workfront DAM storage"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Linked documents are stored with the external cloud provider.",
+  "distractors": {
+   "1": "Only thumbnails or previews may be stored there.",
+   "2": "Only if you proof it.",
+   "3": "Workfront DAM is a separate provider."
+  },
+  "quote": "Documents that are linked to Workfront from an external application are stored with the external cloud provider, not within Workfront.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-custom-b01",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-custom-1",
+  "prompt": "What must exist before an admin adds a custom document integration?",
+  "options": [
+   "A Workfront Fusion scenario",
+   "A built integration",
+   "An AEM package",
+   "A proof template"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You first build the integration, using the Document Webhooks API, then add it in Setup.",
+  "distractors": {
+   "0": "Fusion is not required for this.",
+   "2": "AEM packages are for the legacy connector.",
+   "3": "Proof templates are unrelated."
+  },
+  "quote": "To make the custom integration available to users, you first need to build the integration.",
+  "source": "configure-document-integrations"
+ },
+ {
+  "id": "s4-custom-b02",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-custom-1",
+  "prompt": "Which Authentication Types can a custom document integration use?",
+  "options": [
+   "SAML or SSO",
+   "OAuth or ApiKey",
+   "Basic or Digest",
+   "Token or Session"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "The Authentication Type is OAuth or ApiKey.",
+  "distractors": {
+   "0": "SAML and SSO are login options, not choices here.",
+   "2": "Not offered.",
+   "3": "Not offered."
+  },
+  "quote": "If you choose OAuth , continue with Step 5.",
+  "source": "configure-document-integrations"
+ },
+ {
+  "id": "s4-ext-b01",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-ext-1",
+  "prompt": "Whose credentials sync a linked external folder?",
+  "options": [
+   "The user who linked it",
+   "The user opening it",
+   "The Workfront administrator",
+   "A shared system account"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Sync uses the credentials of the user who originally linked the folder.",
+  "distractors": {
+   "1": "The viewer's login is not used for sync.",
+   "2": "Admin credentials are not used.",
+   "3": "There is no shared account for this."
+  },
+  "quote": "When synchronizing folder content from an external document application, Workfront uses the credentials of the user who originally linked the folder.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-ext-b02",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-ext-1",
+  "prompt": "What must happen before users can link documents from a provider?",
+  "options": [
+   "The admin enables that provider",
+   "Each user installs a plugin",
+   "The project gets a Baseline",
+   "A proof is created first"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "A Workfront administrator must enable each document provider first.",
+  "distractors": {
+   "1": "No plugin install is needed.",
+   "2": "Baselines are unrelated to documents.",
+   "3": "Proofs are not required to link documents."
+  },
+  "quote": "Before you link documents or folders, your Workfront administrator must enable this functionality for each document provider, or for a custom document integration",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-ext-b03",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-ext-1",
+  "prompt": "Whose credentials sync a linked folder that another user opens?",
+  "options": [
+   "The user who linked it",
+   "The owner of the project",
+   "The user who opens it",
+   "The Workfront administrator"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Sync uses the credentials of the user who originally linked the folder.",
+  "distractors": {
+   "2": "The viewer's credentials are not used.",
+   "3": "Admin credentials are not used.",
+   "1": "Project ownership does not matter."
+  },
+  "quote": "When synchronizing folder content from an external document application, Workfront uses the credentials of the user who originally linked the folder.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-names-b01",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-names-1",
+  "prompt": "No access in the external app, but access in Workfront. What do you see?",
+  "options": [
+   "The full file contents",
+   "Only file and folder names",
+   "Read-only previews of the files",
+   "Nothing at all, it is hidden"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "They can view only the names of the files and folders, not their contents.",
+  "distractors": {
+   "0": "Contents are hidden.",
+   "3": "Names are still visible.",
+   "2": "Contents are not shown."
+  },
+  "quote": "If users do not have access to view files and folders in the external application, but do have access to view the linked folder via Workfront, they can view only the names of the files and folders in Workfront, not their contents.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-relink-b01",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-relink-1",
+  "prompt": "The user who linked a folder left the company. What fixes it?",
+  "options": [
+   "Share it system-wide",
+   "Re-enable the provider",
+   "Change the folder's owner",
+   "An active user relinks it"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "A user with rights to the folder in the external app must re-link it.",
+  "distractors": {
+   "2": "Owner changes do not change sync credentials.",
+   "1": "The provider is still enabled.",
+   "0": "Sharing does not restore sync."
+  },
+  "quote": "If the user who originally linked the folder is removed from the Workfront system, users are no longer able to access content on the linked folder via Workfront.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-disable-b01",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-disable-1",
+  "prompt": "An admin disables a cloud provider. What happens to linked documents?",
+  "options": [
+   "They become read-only in Workfront",
+   "They are moved to Workfront DAM",
+   "Their links disappear from Workfront",
+   "They are copied into Workfront"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "When you disable a provider, the links to its documents disappear from Workfront.",
+  "distractors": {
+   "3": "Nothing is copied.",
+   "0": "Users can no longer see them at all.",
+   "1": "Nothing moves to another provider."
+  },
+  "quote": "When you disable the connection between Workfront and a document provider, the links to the documents disappear from Workfront.",
+  "source": "disable-document-integrations"
+ },
+ {
+  "id": "s4-dropbox-b01",
+  "section": 4,
+  "objective": 4,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-dropbox-1",
+  "prompt": "Why does renaming a Dropbox file break its Workfront link?",
+  "options": [
+   "Dropbox blocks API calls",
+   "Dropbox links by file path",
+   "Workfront locks Dropbox names",
+   "Links expire on rename"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Dropbox stores documents based on the file path.",
+  "distractors": {
+   "2": "Workfront does not lock names.",
+   "0": "The cause is the path, not API calls.",
+   "3": "Links do not expire."
+  },
+  "quote": "Dropbox stores documents based on the file path. Because of this, if a file linked from Dropbox is moved, renamed, or deleted, it becomes inaccessible in Workfront.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-aemov-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aemov-1",
+  "prompt": "Which products does the native Experience Manager integration support?",
+  "options": [
+   "AEM Assets Cloud Service and Assets Essentials",
+   "Only Frame.io for review and approval",
+   "Only Workfront DAM and its metadata mapping",
+   "Only AEM 6.5 installed on your own servers"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "It supports Experience Manager Assets as a Cloud Service and Assets Essentials.",
+  "distractors": {
+   "3": "AEM 6.5 belongs to the legacy connector.",
+   "2": "Workfront DAM is a separate integration.",
+   "1": "Frame.io is for review and approval."
+  },
+  "quote": "Adobe Experience Manager Assets as a Cloud Service",
+  "source": "aem-asset-integrations"
+ },
+ {
+  "id": "s4-aemlegacy-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aemlegacy-1",
+  "prompt": "Can the enhanced connector run with the native AEM integration?",
+  "options": [
+   "Only in the Preview environment",
+   "Yes, they can run side by side",
+   "No, not supported in parallel",
+   "Only when using Assets Essentials"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Adobe does not support using the legacy or enhanced connectors and the integration in parallel.",
+  "distractors": {
+   "1": "Running both is not supported.",
+   "0": "There is no sandbox exception.",
+   "3": "There is no product exception."
+  },
+  "quote": "Adobe does not support using the legacy or enhanced connectors and Experience Manager integration in parallel.",
+  "source": "aem-asset-integrations"
+ },
+ {
+  "id": "s4-aempre-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aempre-1",
+  "prompt": "What must Workfront have before you set up the AEM integration?",
+  "options": [
+   "A Workfront Fusion license",
+   "An Admin Console Organization ID",
+   "A custom document integration",
+   "The legacy connector package"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Workfront must be in an Admin Console with an assigned Organization ID.",
+  "distractors": {
+   "0": "Fusion is not a prerequisite.",
+   "3": "The legacy connector must not run in parallel.",
+   "2": "Custom integrations are a different feature."
+  },
+  "quote": "Workfront must be in an Admin Console with an assigned Organization ID.",
+  "source": "aem-asset-integrations"
+ },
+ {
+  "id": "s4-aemsetup-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aemsetup-1",
+  "prompt": "Which AEM integration field can't be changed after the first save?",
+  "options": [
+   "The Name that users see in Workfront",
+   "Experience Manager Assets repository",
+   "The linked folder workflow setup",
+   "The metadata field mapping list"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You can't change the repository after you save the initial configuration.",
+  "distractors": {
+   "0": "Only the repository is locked after the first save.",
+   "3": "Only the repository is locked after the first save.",
+   "2": "Only the repository is locked after the first save."
+  },
+  "quote": "Due to the complexity of the integration, you can't change the repository after you save the initial configuration.",
+  "source": "configure-aacs-integration"
+ },
+ {
+  "id": "s4-aemsetup-b02",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aemsetup-1",
+  "prompt": "Where does an admin add the Experience Manager integration?",
+  "options": [
+   "Setup > Documents > Custom Integration",
+   "AEM Tools > Cloud Services > Workfront",
+   "Setup > Documents > Experience Manager Assets",
+   "Setup > Documents > Cloud Providers page"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Select Documents, then Experience Manager Assets, then Add Experience Manager Integration.",
+  "distractors": {
+   "3": "Cloud Providers is for Box, Dropbox and others.",
+   "0": "Custom Integration is for other systems.",
+   "1": "That path was used by the legacy connector."
+  },
+  "quote": "This configuration area appears only if your Workfront environment is included under an Adobe Admin Console.",
+  "source": "configure-aacs-integration"
+ },
+ {
+  "id": "s4-aemmeta-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aemmeta-1",
+  "prompt": "Which direction does AEM integration metadata mapping go?",
+  "options": [
+   "Experience Manager to Workfront",
+   "Workfront to Experience Manager",
+   "Only between assets",
+   "Both directions"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You can map metadata only from Workfront to Experience Manager.",
+  "distractors": {
+   "0": "Metadata from AEM is not transferred to Workfront.",
+   "3": "It is one direction only.",
+   "2": "Workfront object data is mapped."
+  },
+  "quote": "You can map metadata only in one direction: from Workfront to Experience Manager.",
+  "source": "configure-aacs-integration"
+ },
+ {
+  "id": "s4-aemmap-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aemmap-1",
+  "prompt": "Which metadata mapping is NOT allowed?",
+  "options": [
+   "A custom field to an AEM field",
+   "Many Workfront fields to one AEM field",
+   "One Workfront field to many AEM fields",
+   "A built-in field to an AEM field"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "You can't map multiple Workfront fields to a single Experience Manager Assets field.",
+  "distractors": {
+   "2": "This is allowed.",
+   "0": "Custom fields can be mapped.",
+   "3": "Built-in fields can be mapped."
+  },
+  "quote": "You can map a single Workfront field to multiple Experience Manager Assets fields. You can't map multiple Workfront fields to a single Experience Manager Assets field.",
+  "source": "configure-aacs-integration"
+ },
+ {
+  "id": "s4-aemsend-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aemsend-1",
+  "prompt": "Which assets do NOT count toward Workfront document storage?",
+  "options": [
+   "Uploaded documents that are proofed",
+   "Assets linked from Assets Essentials",
+   "Documents sent to Assets Essentials",
+   "New versions of uploaded documents"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Assets linked from Assets Essentials don't count towards overall storage.",
+  "distractors": {
+   "2": "Uploaded and sent documents still count.",
+   "3": "Uploaded versions count.",
+   "0": "Uploaded proofs count."
+  },
+  "quote": "Documents uploaded and sent from Workfront to Assets Essentials still count against your overall document storage. Assets linked from Assets Essentials don't count towards overall storage.",
+  "source": "send-to-aem"
+ },
+ {
+  "id": "s4-aemfolder-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aemfolder-1",
+  "prompt": "How many linked folder locations can one AEM integration have?",
+  "options": [
+   "One",
+   "Unlimited",
+   "Five",
+   "One per project"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Each integration can have only one folder location for linked folders.",
+  "distractors": {
+   "2": "There is no five-location option.",
+   "3": "The location is set per integration.",
+   "1": "It is limited to one."
+  },
+  "quote": "The linked folder is created in the location specified by the Workfront administrator when they set up the integration. Each integration can have only one folder location for linked folders.",
+  "source": "create-linked-folder"
+ },
+ {
+  "id": "s4-aemwf-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aemwf-1",
+  "prompt": "Where are AEM integration workflows assigned?",
+  "options": [
+   "To Automated Workflow stages",
+   "To Project Templates",
+   "To user access levels",
+   "To Request Queues"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Admins configure workflows and assign them to Project Templates.",
+  "distractors": {
+   "2": "Access levels control rights.",
+   "3": "Request Queues are for incoming requests.",
+   "0": "Proof stages are a proofing feature."
+  },
+  "quote": "As a Workfront administrator, you can configure workflows in Workfront, then assign them to Project Templates.",
+  "source": "configure-aacs-integration"
+ },
+ {
+  "id": "s4-advisor-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-advisor-1",
+  "prompt": "Content Advisor is NOT available for which product?",
+  "options": [
+   "Workfront tasks",
+   "Experience Manager Assets",
+   "Workfront projects",
+   "Assets Essentials"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Content Advisor is not available for Assets Essentials.",
+  "distractors": {
+   "1": "Content Advisor links content from Experience Manager Assets.",
+   "2": "You use it inside Workfront.",
+   "0": "You use it inside Workfront."
+  },
+  "quote": "You can now use Content Advisor to link content from Experience Manager Assets directly within Workfront. Content Advisor is not available for Assets Essentials.",
+  "source": "link-to-aem"
+ },
+ {
+  "id": "s4-aemmove-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aemmove-1",
+  "prompt": "Moving a document onto a linked AEM folder works with which product?",
+  "options": [
+   "Only AEM Assets Essentials",
+   "Both products in the same way",
+   "Neither, only legacy connectors",
+   "Only AEM Assets as a Cloud Service"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "Moving to a linked folder is only available for Experience Manager Assets as a Cloud Service.",
+  "distractors": {
+   "0": "Assets Essentials does not support it.",
+   "1": "Only one product supports it.",
+   "2": "Cloud Service supports it."
+  },
+  "quote": "This functionality is only available for Experience Manager Assets as a Cloud Service. It is not available for Experience Manager Assets Essentials.",
+  "source": "send-to-aem"
+ },
+ {
+  "id": "s4-aem-b01",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aem-1",
+  "prompt": "Does auto-proof on upload work in an AEM Assets linked folder?",
+  "options": [
+   "No, it does not work there",
+   "Yes, always",
+   "Only for PDF files",
+   "Only with an Automated Workflow"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "The Automatically generate proofs setting does not work in AEM Assets linked folders.",
+  "distractors": {
+   "1": "The setting is skipped for these folders.",
+   "2": "File type does not change this.",
+   "3": "Workflow type does not change this."
+  },
+  "quote": "This setting does not work if the document is uploaded to a folder linked with Adobe Experience Manager Assets.",
+  "source": "generate-proof-for-a-document"
+ },
+ {
+  "id": "s4-aem-b02",
+  "section": 4,
+  "objective": 5,
+  "type": "duel",
+  "difficulty": 1,
+  "learn": "L4-aem-1",
+  "prompt": "Can you link documents to Workfront from AEM Assets Essentials?",
+  "options": [
+   "Yes, as an external source",
+   "No, only upload is possible",
+   "Only through Kick-Starts",
+   "Only as proofs"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "Experience Manager Assets Essentials is one of the sources you can link documents from.",
+  "distractors": {
+   "1": "Linking is supported.",
+   "2": "Kick-Starts import data, not documents.",
+   "3": "Linked documents are not limited to proofs."
+  },
+  "quote": "You can link documents to Workfront from Experience Manager Assets Essentials.",
+  "source": "link-documents-from-external-apps"
+ },
+ {
+  "id": "s4-aw-001",
+  "section": 4,
+  "objective": 2,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "An agency proofs a brochure in two rounds: the internal creative team reviews first, then the client. The internal team's comments must not be visible to the client, and the client round should start only after the creative director decides. How should the proof be set up?",
+  "options": [
+   "A Simple Proof shared with both groups",
+   "An Advanced Proof with a Basic workflow and two reviewer groups",
+   "An Automated workflow with a private internal stage",
+   "Two separate proofs, one per group"
+  ],
+  "answer": [
+   2
+  ],
+  "explain": "Automated Workflows run stages in order, can activate a stage when a decision is made on the parent stage, and support private stages that hide comments from other reviewers.",
+  "distractors": {
+   "0": "A Simple Proof has no workflow, so it has no stages, dependencies or private stages.",
+   "1": "A Basic workflow does not provide dependent stages or private stages.",
+   "3": "Separate proofs split the review history and give up the stage dependency."
+  },
+  "quote": "If you want to prevent certain groups of reviewers from seeing other reviewer's comments, you can create private stages.",
+  "source": "automated-workflow"
+ },
+ {
+  "id": "s4-viewer-001",
+  "section": 4,
+  "objective": 2,
+  "type": "duel",
+  "difficulty": 2,
+  "prompt": "A reviewer changes a setting in the proofing viewer and later notices that it applied only to the proof they had open, not to their other proofs. Which setting was it?",
+  "options": [
+   "Show markups",
+   "Use expanded markup tools",
+   "Show pins",
+   "Send me email notifications about"
+  ],
+  "answer": [
+   3
+  ],
+  "explain": "The email notification setting applies only to the open proof. Show markups, Show pins and Use expanded markup tools apply to all proofs you open.",
+  "distractors": {
+   "0": "Show markups affects all proofs you open.",
+   "1": "Use expanded markup tools is in effect for all proofs you open.",
+   "2": "Show pins affects all proofs you open."
+  },
+  "quote": "Click one of the options below. This setting affects only the proof you have open.",
+  "source": "configure-proofing-viewer-settings"
+ },
+ {
+  "id": "s4-folder-001",
+  "section": 4,
+  "objective": 3,
+  "type": "scenario",
+  "difficulty": 2,
+  "prompt": "A company on Adobe cloud storage uploads a document to a task. Later a system-generated folder for that task is moved to a task on a different project. A user who could see the folder before now cannot. Why?",
+  "options": [
+   "The folder now inherits permissions from its new parent object",
+   "Moving a folder removes all sharing until the project owner re-shares it",
+   "System-generated folders keep the original task's permissions",
+   "The user lost access because the folder was renamed after the move"
+  ],
+  "answer": [
+   0
+  ],
+  "explain": "When a system-generated folder is moved, its linked object changes to the new object and it inherits permissions from that new parent.",
+  "distractors": {
+   "1": "Workfront does not remove sharing on a move. The folder takes the new parent's permissions.",
+   "2": "A moved folder does not keep the old permissions. It inherits from the new parent.",
+   "3": "Renaming a folder does not change who can see it."
+  },
+  "quote": "If a system-generated folder is moved to another location, its linked object is updated to the new object and permissions are inherited from the new parent object.",
+  "source": "create-documents-folder"
+ },
+ {
+  "id": "s4-ext-001",
+  "section": 4,
+  "objective": 4,
+  "type": "scenario",
+  "difficulty": 3,
+  "prompt": "A security team allows contracts to be linked into Workfront from SharePoint because the files stay in SharePoint. The legal team then starts proofing these linked contracts in Workfront. What should the admin tell the security team?",
+  "options": [
+   "Linked documents are always copied to Workfront servers when linked",
+   "Proofing a linked document copies it to the proofing servers",
+   "Linked documents cannot be proofed until they are downloaded",
+   "Proofing keeps the file only in SharePoint, like any other link"
+  ],
+  "answer": [
+   1
+  ],
+  "explain": "Linked documents are stored with the external provider, except that thumbnails may be stored by Workfront and proofing copies the document to the proofing servers.",
+  "distractors": {
+   "0": "Linked documents stay with the external provider. Only thumbnails, previews and proofs are exceptions.",
+   "2": "Linked documents can be proofed the same way as documents uploaded to Workfront.",
+   "3": "Proofing is one of the stated exceptions, so the file does not stay only in SharePoint."
+  },
+  "quote": "When you use proofing in Workfront, the document is copied and added to the proofing servers.",
+  "source": "link-documents-from-external-apps"
+ }
+]

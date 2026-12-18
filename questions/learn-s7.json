@@ -1,0 +1,380 @@
+[
+ {
+  "id": "L7-goal-1",
+  "section": 7,
+  "objective": 1,
+  "term": "Define objectives",
+  "plain": "An implementation does not start with building things in Setup. First you document how work is done today: the current processes, the organizational structure and the workflows. Only then do you define the objectives that say how Workfront fits into the organization. Building templates, forms or queues before this step is the classic wrong answer.",
+  "fact": "We recommend you start by documenting your current processes, organizational structure, and workflows, and then define your overall objectives for how Workfront fits in your organization.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "L7-goal-3",
+  "section": 7,
+  "objective": 1,
+  "term": "Key implementation questions",
+  "plain": "Adobe suggests four questions to ask at the start: what are you trying to solve, why are you implementing Workfront, how will the software improve your processes, and how will you know the implementation is successful. The answers to these questions become your objectives and, later, your success criteria.",
+  "fact": "When implementing Adobe Workfront, it is important to identify the principles of your success criteria.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "L7-goal-4",
+  "section": 7,
+  "objective": 1,
+  "term": "Objective to feature: Request Queue",
+  "plain": "Each business objective maps to concrete Workfront configuration. For the objective of faster service response times, the doc example is a Request Queue to manage requests, plus a report that shows issues not closed within 5 days. On the exam, link the objective to the feature that delivers it.",
+  "fact": "Create a Workfront Request Queue to manage specific requests within your organization.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "L7-goal-5",
+  "section": 7,
+  "objective": 1,
+  "term": "Standard project methodology",
+  "plain": "For better time and budget use, Adobe recommends a standard project methodology. That means deciding who creates and manages projects and who grants approvals, and turning repeatable projects into templates. It can also mean organizing projects in portfolios and programs for deeper budget and resource management.",
+  "fact": "Identify any repeatable projects that can be used to create templates.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "L7-goal-6",
+  "section": 7,
+  "objective": 1,
+  "term": "Portfolios and programs",
+  "plain": "When a department runs many related projects, you decide early whether to group them in portfolios and programs. This structure gives more in-depth budget and resource management, and a dashboard can then show the progress of the year's portfolios. Making this choice up front saves rework later.",
+  "fact": "Determine whether you should organize your projects in portfolios and programs, for more in-depth budget and resource management.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "L7-goal-2",
+  "section": 7,
+  "objective": 1,
+  "term": "Success criteria",
+  "plain": "After the objectives are set, you define success criteria: measurable signs that the implementation worked. They should reflect why the company bought Workfront in the first place. Examples from the docs: all approved projects for the year are in Workfront, and all departmental requests go through Workfront Request Queues.",
+  "fact": "The criteria should reflect the reasons you purchased Workfront in the first place.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "L7-goal-7",
+  "section": 7,
+  "objective": 1,
+  "term": "Stakeholder review and feedback",
+  "plain": "Objectives and success criteria are not written by the admin alone. Give implementation team members and other stakeholders chances to review them, and build their feedback in. Adobe calls this feedback key to success because it makes adoption smoother across the departments involved.",
+  "fact": "Incorporating their feedback is key to success and facilitates a smooth adoption of the Workfront solution.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "L7-goal-8",
+  "section": 7,
+  "objective": 1,
+  "term": "Groups for cross-functional work",
+  "plain": "Groups normally match departments, but cross-functional work changes the advice. If departments often work together on projects and share resources, you do not need to split them into many small groups. A few high level groups might work best, so sharing and reporting stay simple.",
+  "fact": "If departments in your organization often work together to manage projects and the resources on those projects, it might not be necessary to divide departments into many smaller groups.",
+  "source": "groups"
+ },
+ {
+  "id": "L7-flow-5",
+  "section": 7,
+  "objective": 2,
+  "term": "Approval process and status",
+  "plain": "An approval process is the tool for adding a sign-off step to an existing workflow. Each approval process is tied to one status. When someone changes an item to that status, the approvers must approve before the new status applies, and meanwhile the item shows the status with Pending Approval.",
+  "fact": "Each approval process corresponds to a certain work item status in the Workfront system.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "L7-flow-3",
+  "section": 7,
+  "objective": 2,
+  "term": "Approvals are not automatic",
+  "plain": "Creating a system-level or group-level approval process does not add it to any work. A new work item has no approval process until someone with Manage permission attaches one. So when a process changes mid-flight, you must attach the approval to the projects, tasks or issues already running.",
+  "fact": "When you create a work item, it does not automatically have an approval process attached. You must attach one manually if you want to use one.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "L7-flow-4",
+  "section": 7,
+  "objective": 2,
+  "term": "Approval on a template",
+  "plain": "To make sure future projects also get the new step, attach the approval process to the template. Project approvals go on the template and task approvals go on template tasks. Projects created from that template then carry the approval. Existing projects still need it attached directly.",
+  "fact": "You can attach project approval processes to a template, and task approval processes to a template task.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "L7-flow-6",
+  "section": 7,
+  "objective": 2,
+  "term": "Attach a template to a project",
+  "plain": "If an in-flight project needs new steps, you can attach a template to the existing project. The template tasks are added to the bottom of the task list, next to the tasks already there. Some project fields take the template values, but others keep what the project already had.",
+  "fact": "When you attach a template to an existing project, you are modifying some of the information on the project according to that of the template. Some of the information on the project remains unchanged.",
+  "source": "attach-template-to-project-overview"
+ },
+ {
+  "id": "L7-flow-7",
+  "section": 7,
+  "objective": 2,
+  "term": "Attach vs create from template",
+  "plain": "Attaching a template and creating a project from a template give different results. Creating from a template copies all template fields into the new project. Attaching keeps some existing project fields as they are. Custom forms from the template are added, but fields that already hold data keep the project's data.",
+  "fact": "Attaching a template to a project is not the same as creating a project from a template.",
+  "source": "attach-template-to-project-overview"
+ },
+ {
+  "id": "L7-flow-8",
+  "section": 7,
+  "objective": 2,
+  "term": "Template changes and existing projects",
+  "plain": "A project copies the template when it is created, so later template changes do not flow back into it. Even deactivating a template leaves the projects built from it untouched. To change running projects you edit them directly, or attach a template to them.",
+  "fact": "Deactivated templates do not affect existing projects that were created using them.",
+  "source": "edit-templates"
+ },
+ {
+  "id": "L7-flow-1",
+  "section": 7,
+  "objective": 2,
+  "term": "Preference changes and existing projects",
+  "plain": "Some setting changes only apply to new work. If you change the User Time Off project preference, only projects and templates created after the change inherit the new setting. Projects already in flight keep the old behavior, so you must plan for them separately.",
+  "fact": "When you change this setting, only the projects and templates created after the change inherit the updated setting.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "L7-flow-2",
+  "section": 7,
+  "objective": 2,
+  "term": "Recalculate timelines",
+  "plain": "Changes made outside a project, like new schedules or personnel time off, do not move its dates right away. They only take effect when the project timeline is recalculated. This happens automatically nightly or on scope change for qualifying projects, or manually by a user with Manage permissions.",
+  "fact": "External influences do not take effect on your project until the recalculation occurs.",
+  "source": "recalculate-project-timeline"
+ },
+ {
+  "id": "L7-flow-9",
+  "section": 7,
+  "objective": 2,
+  "term": "Changing a project's group",
+  "plain": "Moving an in-flight project to another group can break group-level approvals. If the approval uses group-level custom statuses, the new group may not have them, which creates a conflict and an error. Adobe advises removing the group-level approval processes before you update the project's group.",
+  "fact": "Consider removing the group-level approval processes on the project, or its tasks or issues before updating the group of the project.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "L7-pref-1",
+  "section": 7,
+  "objective": 3,
+  "term": "Locked project preferences",
+  "plain": "System-wide project preferences are locked by default, and every group inherits a locked preference. One change by the admin therefore hits all groups at once. That is why Adobe says to talk with users and groups across the organization before you set them, so every team's needs are covered.",
+  "fact": "When a project preference is locked, any changes you make to that preference are inherited by all groups in the system.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "L7-pref-3",
+  "section": 7,
+  "objective": 3,
+  "term": "Timeline Calculations",
+  "plain": "Timeline Calculations hold Typical hours per work day (default 8) and Typical work days per week (default 5). They convert days to hours and set the Full Time Equivalent (FTE) used for user allocations. They feed project timelines, resource budgeting and time logging, but not timesheets.",
+  "fact": "From the Typical work days per week field, Workfront calculates the Full Time Equivalent (FTE) value for your system.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "L7-pref-4",
+  "section": 7,
+  "objective": 3,
+  "term": "Timeline Calculations cannot be unlocked",
+  "plain": "Most project preferences can be unlocked so groups manage their own. Timeline Calculations are the exception: an admin cannot unlock them, so one value applies to the whole system. Because FTE and allocations depend on them, pick the right values at the start of the implementation.",
+  "fact": "Workfront administrators cannot unlock Timeline Calculations preferences.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "L7-pref-2",
+  "section": 7,
+  "objective": 3,
+  "term": "User Time Off",
+  "plain": "This project preference decides whether time off of a task's Primary Assignee moves the task's planned dates. The default is to consider time off; the Duration stays the same and only the dates move, based on the Task Constraint. Changing it later only affects projects and templates created after the change.",
+  "fact": "Any time off scheduled for a task's Primary Assignee adjusts the task's planned dates if the time off occurs during the task's duration. This is the default setting.",
+  "source": "set-project-preferences"
+ },
+ {
+  "id": "L7-pref-5",
+  "section": 7,
+  "objective": 3,
+  "term": "Status Equates With",
+  "plain": "Every custom status must equate with a built-in status, such as Current or Complete, because that decides how the status behaves. Once the status is created, the Equates With choice cannot be changed. A wrong choice means creating a new status and moving work to it.",
+  "fact": "Every status must equate with one of these options because this determines how the status functions.",
+  "source": "create-or-edit-a-status"
+ },
+ {
+  "id": "L7-pref-6",
+  "section": 7,
+  "objective": 3,
+  "term": "Status Key",
+  "plain": "Each status has a Key, a short code that must be unique and is used in reporting. Like Equates With, the Key cannot be modified after the status is created. The keys of the Planning, Current and Complete statuses are also fixed, which matters for text mode reports.",
+  "fact": "You cannot change the key code for Planning, Current, and Complete statuses.",
+  "source": "create-or-edit-a-status"
+ },
+ {
+  "id": "L7-pref-7",
+  "section": 7,
+  "objective": 3,
+  "term": "Custom field Format",
+  "plain": "When you add a text field to a custom form, you pick its Format, such as Text, Number or Currency. After the form is saved, the Format can't be edited in that field setup. If the field will be used in math or calculated fields, choose Number or Currency from the start.",
+  "fact": "This field can't be edited after the form is saved. If you intend to use your field in mathematical calculations, ensure that you select a Number or Currency format.",
+  "source": "design-a-form"
+ },
+ {
+  "id": "L7-pref-8",
+  "section": 7,
+  "objective": 3,
+  "term": "Custom field API name",
+  "plain": "Every custom field has a label that users see and an API name that the system uses in reports, Home and integrations. You can change the label freely. Changing the API name after the form is in use breaks reports, calculations and integrations that refer to the old name.",
+  "fact": "Though it's possible to do so, we recommend that you don't change this API name after the custom form is used in Workfront.",
+  "source": "design-a-form"
+ },
+ {
+  "id": "L7-chg-1",
+  "section": 7,
+  "objective": 4,
+  "term": "Technology-blame",
+  "plain": "Adobe says the most common obstacle to a successful rollout is not the technology but technology-blame. When people face new colleagues, new processes and a new tool at once, they blame the tool. Good change management limits how much changes at the same time.",
+  "fact": "When teams encounter the challenge of working with new people, new processes, and new tools at once, the tool becomes a target for frustration.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "L7-chg-2",
+  "section": 7,
+  "objective": 4,
+  "term": "Pilot team",
+  "plain": "Instead of an enterprise-wide rollout on day one, start with one pilot team that is ready and eager to try the new way of working. Their proof of concept shows value quickly and becomes the model for the next teams. This guidance comes from Adobe's Workfront Planning rollout guide but applies to any rollout.",
+  "fact": "Focus on a proof-of-concept with a team that is eager to innovate and can provide a blueprint for others.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "L7-chg-3",
+  "section": 7,
+  "objective": 4,
+  "term": "Parallel path vs clean break",
+  "plain": "There are two ways to move a pilot team over. On the parallel path the team keeps its current workflow while it also works the next cycle in the new tool. With the clean break the team validates the model with sample data and then moves its live work over fully.",
+  "fact": "This builds muscle memory and confidence without the risk of a single point of failure.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "L7-chg-4",
+  "section": 7,
+  "objective": 4,
+  "term": "Champion",
+  "plain": "Each team should have a champion: a power user who leads the change inside the team. The champion is the single point of contact for the team, answers questions and passes feedback back to the admins. Peers trust a colleague more than a mandate from outside.",
+  "fact": "Identify a power user in each team to lead the transition.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "L7-chg-5",
+  "section": 7,
+  "objective": 4,
+  "term": "Psychological safety",
+  "plain": "People resist change when they fear losing the tools they know. Adobe advises telling teams that their legacy tools stay in place until they feel comfortable with the new workflow. You retire spreadsheets and old tools later, once the new process has matured.",
+  "fact": "Let teams know that legacy tools stay in place until they are comfortable with the new workflow.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "L7-chg-6",
+  "section": 7,
+  "objective": 4,
+  "term": "Don't mandate large-scale changes",
+  "plain": "A big-bang switch where everyone must move on the first day is a common change management mistake. It overloads users and causes technology-blame. A phased rollout, team by team, with quick wins to celebrate, builds buy-in instead.",
+  "fact": "Forcing everyone to switch on the first day causes technology-blame.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "L7-chg-7",
+  "section": 7,
+  "objective": 4,
+  "term": "Explain the why",
+  "plain": "Users adopt a new tool faster when they understand what is in it for them. Adobe lists ignoring the why as a don't: every team member should see how the new setup makes their work more visible. Pair this with the stakeholder feedback you collected while defining objectives.",
+  "fact": "Ensure every team member understands how the strategic thread makes their work more visible.",
+  "source": "30-day-launchpad"
+ },
+ {
+  "id": "L7-chg-8",
+  "section": 7,
+  "objective": 4,
+  "term": "Over governance vs zero governance",
+  "plain": "After a first success, admins can make two opposite mistakes. Over governance locks the system down so tightly that new teams go back to spreadsheets. Zero governance lets every team create its own fields and structures, which brings back the old sprawl. Aim for guided autonomy between the two.",
+  "fact": "Locking down the system so tightly that new teams revert to spreadsheets.",
+  "source": "playbook-how-to-scale"
+ },
+ {
+  "id": "L7-team-1",
+  "section": 7,
+  "objective": 5,
+  "term": "Groups match departments",
+  "plain": "Groups and teams are both collections of users, but they have different jobs. Adobe recommends groups that match the departmental structure, for example a Finance group. Only a Workfront administrator can create a group, and groups drive things like custom statuses, license tracking and project ownership.",
+  "fact": "We recommend that you configure groups to match your departmental structure.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "L7-team-2",
+  "section": 7,
+  "objective": 5,
+  "term": "Groups keep work separate",
+  "plain": "Groups let each department manage its own setup without affecting the others. A group can keep its own users, templates, custom forms and projects separate from other departments. Group administrators then manage their group's objects, which takes load off the system administrator.",
+  "fact": "Each group can then keep their Workfront information such as users, templates, and custom forms, and projects separate from those of other departments.",
+  "source": "groups"
+ },
+ {
+  "id": "L7-team-3",
+  "section": 7,
+  "objective": 5,
+  "term": "Teams match the working structure",
+  "plain": "Teams mirror how people actually work day to day inside a department, for example Payroll or Accounts Payable within Finance. Unlike groups, teams can be assigned tasks and issues, can be approvers and can be tagged in comments. Users with a Standard or Plan license can create teams.",
+  "fact": "We recommend that you configure teams to match the day-to-day working structure of your departmental teams.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "L7-team-4",
+  "section": 7,
+  "objective": 5,
+  "term": "Assign work to a team",
+  "plain": "A Project Manager often knows which team should do the work but not which person. Assigning the whole team to a task saves that decision. Team members see the work in Teams > Team Requests and one of them volunteers to take it, which balances work across the team.",
+  "fact": "Once a team is created, the Project Manager can assign an entire team to a task instead of deciding on an individual or job role.",
+  "source": "teams-overview"
+ },
+ {
+  "id": "L7-team-5",
+  "section": 7,
+  "objective": 5,
+  "term": "Home Group",
+  "plain": "Every user must have exactly one Home Group, even if they belong to other groups too. Adobe recommends Home Groups that represent larger units, such as departments, budgets, regions or cost centers. Home Groups also make license counts easier to manage, with optional maximum license counts per Home Group.",
+  "fact": "A user can belong to more than one group, but they can have only one Home Group.",
+  "source": "home-groups"
+ },
+ {
+  "id": "L7-team-6",
+  "section": 7,
+  "objective": 5,
+  "term": "Layout Template by Home Group",
+  "plain": "A Layout Template simplifies the interface for a set of users. When you assign it to a group, users whose Home Group is that group see its settings. This is an efficient way to give each department a menu that fits its work without setting up every user one by one.",
+  "fact": "When you assign a Layout Template to a group, all users that have the group assigned as their Home Group can see the settings specified in the Layout Template.",
+  "source": "home-groups"
+ },
+ {
+  "id": "L7-team-7",
+  "section": 7,
+  "objective": 5,
+  "term": "Subgroups",
+  "plain": "You can nest up to 14 levels of subgroups under one group. A subgroup inherits the membership of its parent group, so its users get the same access to objects shared with the parent. Adding a whole group as a subgroup is faster than adding many users one by one.",
+  "fact": "Subgroups inherit the membership of their parent group.",
+  "source": "subgroups"
+ },
+ {
+  "id": "L7-team-8",
+  "section": 7,
+  "objective": 5,
+  "term": "Route requests to a team",
+  "plain": "Routing Rules decide where requests from a Request Queue go. Best practice is to route to a team, not to one person, and to set at least a default routing rule for each queue topic. Then requests are not stuck when that one person is away.",
+  "fact": "Route requests to a team, rather than an individual.",
+  "source": "request-queues-bp"
+ },
+ {
+  "id": "L7-team-9",
+  "section": 7,
+  "objective": 5,
+  "term": "Fewer queues, more topics",
+  "plain": "Many teams with many request queues confuse requesters. Adobe recommends keeping the number of queues low by splitting one Request Queue into topic groups and queue topics. Use topic groups once a queue has more than 10 queue topics.",
+  "fact": "Control the total number of request queues available to users by breaking down a request queue using topic groups and queue topics, rather than creating multiple queues.",
+  "source": "request-queues-bp"
+ }
+]

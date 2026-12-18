@@ -1,9 +1,10 @@
 """Copy extra pages from the Adobe docs clone into docs/ and register them. Usage: add_doc.py <section> <path-under-help/> ..."""
-import json, sys
+import fcntl, json, sys
 from pathlib import Path
 root = Path(__file__).resolve().parent.parent
 repo = root / "downloads" / "workfront.en"
 idx_path = root / "docs" / "index.json"
+lock = open(root / "docs" / ".lock", "w"); fcntl.flock(lock, fcntl.LOCK_EX)  # several writers may run at once
 index = json.load(open(idx_path)); known = {d["id"] for d in index}
 section = int(sys.argv[1])
 for rel in sys.argv[2:]:

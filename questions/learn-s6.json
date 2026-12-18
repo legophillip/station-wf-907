@@ -1,0 +1,650 @@
+[
+ {
+  "id": "L6-port-1",
+  "section": 6,
+  "objective": 1,
+  "term": "Portfolio",
+  "plain": "A portfolio is the top container for related projects in Workfront. The projects in it usually compete for the same resources, budget or time slot, so you can compare them side by side. For a campaign, the portfolio is where its projects are judged and prioritized together.",
+  "fact": "In Adobe Workfront, a portfolio is a collection of projects that have unifying characteristics. Those projects usually compete for the same resources, budget, or time slot.",
+  "source": "portfolio-overview"
+ },
+ {
+  "id": "L6-prog-1",
+  "section": 6,
+  "objective": 1,
+  "term": "Program",
+  "plain": "A program groups related projects inside a portfolio. Programs are a sub-group of portfolios, so the order is Portfolio, then Program, then Project. You can keep all projects of one campaign together in one program, and a program can hold many projects.",
+  "fact": "In Adobe Workfront, a program is a collection of projects that have unifying characteristics. For example, they might compete for the same budget, resources, or timeframe.",
+  "source": "programs-overview"
+ },
+ {
+  "id": "L6-prog-2",
+  "section": 6,
+  "objective": 1,
+  "term": "Programs and the Portfolio Optimizer",
+  "plain": "The Portfolio Optimizer works on portfolios, not on programs. You cannot compare the projects of one program on their own there. To compare how the campaign projects perform, analyze them at the portfolio level.",
+  "fact": "You cannot compare the performance of multiple projects across the same program alone. You must analyze project performance at the portfolio level.",
+  "source": "programs-overview"
+ },
+ {
+  "id": "L6-tmpl-1",
+  "section": 6,
+  "objective": 1,
+  "term": "Project template",
+  "plain": "A project template stores a repeatable plan: tasks, documents, approvals, queue details, routing rules, custom forms, and company and group information. You can build new projects from it or attach it to an existing project, and everything on the template carries over. Templates keep similar campaign projects consistent and easy to report on together.",
+  "fact": "You can use project templates to capture most of the repeatable processes, information, and settings associated with the projects in your organization.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "L6-tmpl-2",
+  "section": 6,
+  "objective": 1,
+  "term": "Template task best practices",
+  "plain": "Adobe's best practice for template tasks is to assign job roles instead of named users. Give every template task a Duration and Planned Hours, or the resource management tools can't budget it. Add predecessors at the very end, once you understand the whole plan.",
+  "fact": "Always give your template tasks a Duration and Planned Hours value.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "L6-form-1",
+  "section": 6,
+  "objective": 1,
+  "term": "Custom form",
+  "plain": "A custom form adds your own fields to a Workfront object, for example a campaign code or a channel on each project. You build it in the form designer, attach it to the object, and users fill it out there. Custom fields are the building blocks of the form, and you can use them in reports to track the campaign.",
+  "fact": "In a custom form, you can create additional fields that prompt users for information that is unique to their workflows.",
+  "source": "custom-forms-overview"
+ },
+ {
+  "id": "L6-form-2",
+  "section": 6,
+  "objective": 1,
+  "term": "One custom form, many object types",
+  "plain": "One custom form can be set up for several object types at once, such as Project, Task, Program and Portfolio. Forms can also go on issues, documents, users, companies, billing records and more. This lets one campaign form follow the work from the program down to single tasks.",
+  "fact": "As you are building a custom form, you can configure it to work with more than one object type.",
+  "source": "custom-forms-overview"
+ },
+ {
+  "id": "L6-ms-1",
+  "section": 6,
+  "objective": 1,
+  "term": "Milestone path",
+  "plain": "A milestone path is a list of predefined milestones that a Workfront administrator creates in Setup under Processes > Milestone Paths. You attach the path to a project and link key tasks to its milestones. Managers and stakeholders then get a high-level view of how far the project has come.",
+  "fact": "The sum of all the predefined milestones is called a milestone path.",
+  "source": "create-milestone-path"
+ },
+ {
+  "id": "L6-ms-2",
+  "section": 6,
+  "objective": 1,
+  "term": "Milestones are general phases",
+  "plain": "One milestone path can be used on many projects, so its milestones should be general phases such as Concept, Production and Launch. Don't name milestones after the tasks of one project. Give each milestone its own color, because the color is used in visuals and reports.",
+  "fact": "Because you can associate a milestone path to multiple projects, the milestone steps must be general phases or stages of any project.",
+  "source": "create-milestone-path"
+ },
+ {
+  "id": "L6-bc-1",
+  "section": 6,
+  "objective": 2,
+  "term": "Business Case",
+  "plain": "A Business Case is the justification for a project before it starts. It holds general project info, goals, estimated expenses, resource budgets, an alignment score and a risk assessment. Portfolio managers use this data in the Portfolio Optimizer and the Resource Planner to choose which projects go ahead.",
+  "fact": "To create efficient portfolios that bring value to your organization, you must start with a Project Request where you define the Business Case for each project which is later added to the portfolio.",
+  "source": "portfolio-overview"
+ },
+ {
+  "id": "L6-bc-2",
+  "section": 6,
+  "objective": 2,
+  "term": "Business Case sections",
+  "plain": "The Business Case areas are Project Info, Goals, Expenses, Resource Budgeting, Risks, Scorecard and Custom Forms, plus a read-only Business Case Summary. Only Project Info is always shown. The Workfront administrator or a group administrator controls the other areas in the project preferences, and Custom Forms is off until someone turns it on.",
+  "fact": "Your Adobe Workfront administrator or group administrator must enable all the sections in the Business Case before they are visible on the project, except for the Project Info section.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "L6-bc-3",
+  "section": 6,
+  "objective": 2,
+  "term": "Goals (the only optional section)",
+  "plain": "Goals describe what the project should achieve and are listed in order of priority. A project gets a Portfolio Optimizer score only when its Business Case is complete. Goals are the one section you may skip; every other section must be filled in before the project is scored.",
+  "fact": "Defining the goals is optional for the project to receive a Score in the Portfolio Optimizer. This section is the only optional section in the Business Case.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "L6-bc-4",
+  "section": 6,
+  "objective": 2,
+  "term": "Business Case risks",
+  "plain": "Risks are things that might stop a project from finishing on time or on budget. In the Business Case you can give each risk a potential cost. That cost affects the project's Net Value, which helps the portfolio manager or sponsor decide whether to approve it.",
+  "fact": "You can associate a potential cost with the risks you are defining in case they occur. The cost of the risks affects the Net Value of the project.",
+  "source": "areas-of-business-case"
+ },
+ {
+  "id": "L6-sc-1",
+  "section": 6,
+  "objective": 2,
+  "term": "Scorecard",
+  "plain": "A scorecard is a set of questions that checks how well a project fits the goals of its portfolio. Each question has points, and each answer is worth a percentage of those points. The questions and answers must be quantifiable so different projects can be compared.",
+  "fact": "A scorecard measures how well a project aligns with the previously established criteria of a portfolio.",
+  "source": "create-scorecard"
+ },
+ {
+  "id": "L6-sc-2",
+  "section": 6,
+  "objective": 2,
+  "term": "Who creates scorecards",
+  "plain": "Portfolio managers decide which questions and answers matter, and the Workfront administrator builds the scorecard in Setup. Project managers then pick the scorecard in the Business Case and answer it. The Scorecard area only shows on the Business Case once a scorecard exists.",
+  "fact": "As a Adobe Workfront administrator, you can create scorecards based on the recommendations from portfolio managers.",
+  "source": "create-scorecard"
+ },
+ {
+  "id": "L6-align-1",
+  "section": 6,
+  "objective": 2,
+  "term": "Alignment Score",
+  "plain": "When the scorecard is filled in, Workfront calculates the project's Alignment Score as a percentage: points met divided by possible points. The portfolio's alignment score is the average of its projects' scores. The project value shows in the Alignment column of the Portfolio Optimizer and in the Business Case Summary.",
+  "fact": "The alignment score of the portfolio is an average of the alignment scores of all the projects in the portfolio.",
+  "source": "apply-scorecard-to-project-to-generate-alignment-score"
+ },
+ {
+  "id": "L6-pos-1",
+  "section": 6,
+  "objective": 2,
+  "term": "Portfolio Optimizer score",
+  "plain": "The Portfolio Optimizer score is a ranking Workfront calculates to help prioritize projects. It weighs Cost, Alignment, Net Value, Risk to Benefit and ROI from the Business Cases. Don't mix it up with the Alignment Score: the optimizer score is normalized, so the best project always gets 100.",
+  "fact": "It gives every project in the optimizer a score and normalizes that score so there is always a project with a score of 100.",
+  "source": "portfolio-optimizer-score"
+ },
+ {
+  "id": "L6-pri-1",
+  "section": 6,
+  "objective": 2,
+  "term": "Portfolio priority vs Priority field",
+  "plain": "In the Portfolio Optimizer you drag projects into order and click Set Priority; projects at the top are the most important. That portfolio priority has nothing to do with the Priority field on Project Details, which is only a manual visual flag. The Resource Planner uses its own priority but can display the portfolio priority.",
+  "fact": "The priority of projects in the Portfolio Optimizer is unrelated to the Priority field located on the Project Details tab of a project.",
+  "source": "prioritize-projects-in-portfolio-optimizer"
+ },
+ {
+  "id": "L6-role-1",
+  "section": 6,
+  "objective": 3,
+  "term": "Job role (skill, not title)",
+  "plain": "A job role describes the skill set a person brings to work, such as Designer or Copywriter. Job titles don't always match the work people do, so don't create one role per job title. Keep roles from getting too granular, because roles drive billing rates, cost rates and resource planning.",
+  "fact": "Job roles represent the skill set a user possesses to complete a task. Job titles don't always reflect the user's skill set or type of work they do.",
+  "source": "job-roles-bp"
+ },
+ {
+  "id": "L6-role-2",
+  "section": 6,
+  "objective": 3,
+  "term": "Job roles on template tasks",
+  "plain": "On project templates, assign tasks to job roles instead of named users. Then the template still works when people change jobs, and real users can be picked when the project is created. Job roles on tasks also let Workfront forecast resource needs in the resource management tools.",
+  "fact": "Also, having job roles assigned to tasks helps you forecast your resource needs and assign work using Workfront's resource management tools.",
+  "source": "job-roles-bp"
+ },
+ {
+  "id": "L6-rate-0",
+  "section": 6,
+  "objective": 3,
+  "term": "System-level billing rate",
+  "plain": "The basic billing rate for a job role is set by the Workfront administrator when the job role is created. This system-level rate is the default used to calculate revenue. It can be overridden for a company or for a single project.",
+  "fact": "As a Workfront administrator, you can define the system-level billing rate associated with a job role when you are creating that job role.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "L6-rate-2",
+  "section": 6,
+  "objective": 3,
+  "term": "Company-level billing rate",
+  "plain": "A Workfront administrator can give a job role a different billing rate for one company. Every project linked to that company then uses the company rate instead of the system rate. Use it when one client has its own agreed rates.",
+  "fact": "Job role rates changed at the company level will impact all projects associated with that company.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "L6-rate-1",
+  "section": 6,
+  "objective": 3,
+  "term": "Project-level billing rate override",
+  "plain": "A project manager can change the billing rate of a job role on a single project. That change only affects that project and wins over the system and company rates. Remember the order: system rate, then company rate, then project rate, where the most specific one wins.",
+  "fact": "Job role rates changed on the project will only impact that project.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "L6-rev-1",
+  "section": 6,
+  "objective": 3,
+  "term": "Revenue Type (role billing rates)",
+  "plain": "Billing rates only turn into revenue when the task's Revenue Type uses them. For job role rates, the task needs a role type such as Role Hourly, Role Hourly w/Cap or Role Hourly plus Fixed. Outside the Workflow Ultimate package, user billing rates can't be overridden, only job role rates.",
+  "fact": "To calculate revenue on projects based on the billing rates of job roles, the Revenue Type of the tasks on the projects must be one of the following:",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "L6-bill-1",
+  "section": 6,
+  "objective": 3,
+  "term": "Billing Record (Billed)",
+  "plain": "A Billing Record collects the hours of a project for one billing period so you can invoice them. When you mark the record as Billed, the hours in it keep the rates they had. Billing rate overrides made later don't change the Actual Revenue of those billed hours.",
+  "fact": "In the case of Actual Revenue, the billing rates applied to hours that are added to a Billing Record which is marked as Billed, should not be affected by billing rate overrides that occur after the Billing Record has been billed.",
+  "source": "override-role-billing-rates-and-calculate-project-revenue"
+ },
+ {
+  "id": "L6-rp-1",
+  "section": 6,
+  "objective": 3,
+  "term": "Resource Planner budgeting",
+  "plain": "The Resource Planner is the forecasting tool for budgeting people on projects. You can budget only in the View by Project or View by Role views, entering hours, FTE or cost for job roles or users. Don't confuse it with the Workload Balancer, which is for assigning and balancing users' actual work.",
+  "fact": "The main function of the Resource Planner is to budget your resources for the work that must be completed on projects.",
+  "source": "budget-resources-project-role-views-resource-planner"
+ },
+ {
+  "id": "L6-util-1",
+  "section": 6,
+  "objective": 3,
+  "term": "Utilization report",
+  "plain": "The Utilization report shows the progress, cost or revenue of a project, program or portfolio in one place. It compares budgeted and planned values with actuals, and you can compare revenue against cost. You open it in the Resourcing area for many projects, or on one project for its job roles and users.",
+  "fact": "The Utilization report allows you to view the progress, cost, or revenue of a project, program, or portfolio in a single report. You can also compare revenue against cost.",
+  "source": "view-utilization-information"
+ },
+ {
+  "id": "L6-util-2",
+  "section": 6,
+  "objective": 3,
+  "term": "Planned Revenue (Utilization report)",
+  "plain": "In the Utilization report, Planned Revenue only counts revenue from the project's tasks. The project's Fixed Revenue is left out, so the number can be lower than the revenue shown on the project. This is a common trap when totals don't match.",
+  "fact": "The Planned Revenue in the Utilization Report displays Planned Revenue associated only with the tasks in the project.",
+  "source": "view-utilization-information"
+ },
+ {
+  "id": "L6-appr-0",
+  "section": 6,
+  "objective": 4,
+  "term": "Approval process",
+  "plain": "An approval process makes chosen people review a change before the work moves on. It works on work items (projects, tasks, issues, templates and template tasks), and separately on documents and proofs. A new work item never gets one automatically; you attach it yourself.",
+  "fact": "You can create an approval process and attach it to an object to make sure that designated users review certain changes before the object progresses.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "L6-appr-1",
+  "section": 6,
+  "objective": 4,
+  "term": "Approval process (status-based)",
+  "plain": "Every work item approval process is linked to one status. When someone sets the item to that status, approvers must confirm it first, and meanwhile the status shows with Pending Approval. Once approved, the item can only move to that linked status, not to any other one.",
+  "fact": "Each approval process corresponds to a certain work item status in the Workfront system.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "L6-appr-4",
+  "section": 6,
+  "objective": 4,
+  "term": "System-level global approval process",
+  "plain": "A system-level global approval process can be reused on any project, task or issue in the system. Only the Workfront administrator or a user with administrative access to approval processes can create one. It can also be set as the default for a project's tasks, or for a request queue's Queue Details or Queue Topics.",
+  "fact": "The Workfront administrator or a user with administrative access to approval processes can create a system-level global approval processes for use throughout the system.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "L6-appr-3",
+  "section": 6,
+  "objective": 4,
+  "term": "Group-level global approval process",
+  "plain": "A group-level global approval process is reusable too, but only for items that belong to one group. A group administrator with administrative access to approval processes can create it for the groups they manage. It can use global statuses as well as that group's own statuses.",
+  "fact": "A group administrator with administrative access to approval processes can create a group-level global approval process for use only by a certain group that they manage.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "L6-appr-2",
+  "section": 6,
+  "objective": 4,
+  "term": "Single-use approval process",
+  "plain": "A single-use approval process is made for one project, task, issue, template or template task. It affects only that item and can't be picked for anything else. Anyone with Manage permissions to the item can create one, so it's the choice when no global approval fits.",
+  "fact": "You can use a single-use approval process only once for the specific item for which it was created.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "L6-appr-5",
+  "section": 6,
+  "objective": 4,
+  "term": "Approvers: users, job roles, teams",
+  "plain": "Approvers can be users, job roles or teams, and also roles on the project such as Project Owner or Sponsor. With a job role, any Project Team member who has that role (primary or other) can decide. With a team, any member of the team can decide, whether it is their home team or another team.",
+  "fact": "The entities associated with an approval process can be users, job roles, or teams. Users are ultimately responsible for accepting or rejecting the approval.",
+  "source": "approval-process-in-workfront"
+ },
+ {
+  "id": "L6-appr-8",
+  "section": 6,
+  "objective": 4,
+  "term": "Global approvals on templates",
+  "plain": "Best practice is to add global approval processes to templates and template tasks. Every project built from the template then gets the same approvals without setting them up again. This is how you build a repeatable workflow with approval steps.",
+  "fact": "Use global approval processes and add them to your template and template tasks if possible.",
+  "source": "project-template-overview"
+ },
+ {
+  "id": "L6-grpchg-1",
+  "section": 6,
+  "objective": 4,
+  "term": "Group change makes approvals single-use",
+  "plain": "If a project uses group-level approvals with group statuses, changing the project's group can clash with statuses that the new group doesn't have, and you get an error. Moving a group-level approval process to another group turns the approvals already attached into single-use ones. Adobe advises removing group-level approvals before changing the project's group.",
+  "fact": "Consider removing the group-level approval processes on the project, or its tasks or issues before updating the group of the project.",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "L6-grpchg-2",
+  "section": 6,
+  "objective": 4,
+  "term": "Group-level to All groups",
+  "plain": "When a group-level approval process is switched to All groups, it becomes system-wide and items already using it see no change. The reverse is riskier. When a system-wide process is limited to one group, items in other groups get a single-use copy and their default approval fields reset to N/A.",
+  "fact": "When someone changes the Group option in a group-specific approval process to \"All groups,\" the approval process becomes system-wide and the following occurs:",
+  "source": "how-changes-affect-group-approvals"
+ },
+ {
+  "id": "L6-gov-1",
+  "section": 6,
+  "objective": 5,
+  "term": "Define objectives first",
+  "plain": "Before you expand Workfront to new teams, write down what problem you are solving and how you will measure success. Adobe recommends documenting current processes, organizational structure and workflows first, then deciding how Workfront fits. This keeps the new setup tied to real goals instead of one-off settings.",
+  "fact": "We recommend you start by documenting your current processes, organizational structure, and workflows, and then define your overall objectives for how Workfront fits in your organization.",
+  "source": "define-wf-goals-objectives"
+ },
+ {
+  "id": "L6-gov-grp",
+  "section": 6,
+  "objective": 5,
+  "term": "A group per department",
+  "plain": "When a new department joins, the Workfront administrator usually creates a group that matches the departmental structure. The group gets access to the areas it needs and keeps its users, templates, custom forms and projects apart from other departments. Every group needs at least one group administrator.",
+  "fact": "Each group can then keep their Workfront information such as users, templates, and custom forms, and projects separate from those of other departments.",
+  "source": "groups"
+ },
+ {
+  "id": "L6-gov-al",
+  "section": 6,
+  "objective": 5,
+  "term": "Copy built-in access levels",
+  "plain": "Don't edit the built-in access levels, so you can always refer back to them. To give a new team different rights, copy a built-in access level and change the copy. You can copy every access level except System Administrator and External User.",
+  "fact": "We strongly recommend that you leave the built-in access levels unchanged so that you can refer to them after you set up your users.",
+  "source": "grant-users-admin-access-certain-areas"
+ },
+ {
+  "id": "L6-gov-adm",
+  "section": 6,
+  "objective": 5,
+  "term": "Admin access to certain areas",
+  "plain": "You don't need more full Workfront administrators to share the admin work. With an access level you can give Standard or Plan users admin rights to specific areas only, such as approval processes, custom forms or milestones. Full administrator access is granted in the Adobe Admin Console, not with an access level.",
+  "fact": "As an Adobe Workfront administrator, you can use an access level to grant users with a Standard or Plan license administrative access to certain areas of the system.",
+  "source": "grant-users-admin-access-certain-areas"
+ },
+ {
+  "id": "L6-gov-sbx",
+  "section": 6,
+  "objective": 5,
+  "term": "Preview Sandbox",
+  "plain": "The Preview Sandbox is a test copy of production that Workfront refreshes every weekend, so its data can be up to a week old. Data only flows from Production to Preview, never back. It also gets new features before Production, which makes it good for training and for testing setup changes for a new team.",
+  "fact": "The Preview Sandbox serves as an environment where users in your organization can safely test and work with data from the production environment without affecting the production environment.",
+  "source": "wf-preview-sandbox-environment"
+ },
+ {
+  "id": "L6-gov-crs",
+  "section": 6,
+  "objective": 5,
+  "term": "Custom Refresh Sandbox",
+  "plain": "The Custom Refresh Sandbox is a second test environment that you refresh yourself, as often as once a week, and it costs extra. Unlike the Preview Sandbox, it has the same features as Production, not upcoming ones. Use it when you need production data at a time you choose.",
+  "fact": "New features are not introduced to the Custom Refresh Sandbox before they become available in Production.",
+  "source": "wf-custom-refresh-sandbox-environment"
+ },
+ {
+  "id": "L6-gov-ep",
+  "section": 6,
+  "objective": 5,
+  "term": "Environment promotion",
+  "plain": "Environment promotion moves configuration objects from one Workfront environment to another. You build and test, for example, a template in the sandbox, put it in a package and install the package in Production. This lets admins test a new team's setup safely before go-live.",
+  "fact": "For example, you can create a template and configure it in your sandbox environment, knowing that any testing you do will not affect your organization's actual data.",
+  "source": "environment-promotion-in-wf"
+ },
+ {
+  "id": "L6-gov-ep2",
+  "section": 6,
+  "objective": 5,
+  "term": "Transactional objects aren't promoted",
+  "plain": "Environment promotion only moves configuration, such as projects, templates, teams, custom forms, layout templates and reports. Transactional objects like documents, issues, requests, updates and proof decisions are not moved. Real work data has to be created in Production.",
+  "fact": "Because environment promotion deals with object configuration, transactional objects (objects that change frequently or that are highly dependent on use case) are not included.",
+  "source": "environment-promotion-in-wf"
+ },
+ {
+  "id": "L6-gt-1",
+  "section": 6,
+  "objective": 6,
+  "term": "Groups match departments",
+  "plain": "Groups and teams are both collections of users, but they have different jobs. Use groups for the departmental structure, such as Finance or Marketing. Only a Workfront administrator can create groups, and groups control things like custom statuses, custom form visibility and license tracking.",
+  "fact": "We recommend that you configure groups to match your departmental structure.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "L6-gt-2",
+  "section": 6,
+  "objective": 6,
+  "term": "Teams match the working structure",
+  "plain": "Use teams for the people who work together day to day, like a Payroll team inside Finance. Teams can be assigned tasks and issues, act as approvers and be tagged in comments; groups can't. Each user has one Home Group and one Home Team but can join many others, though Adobe recommends keeping the number small.",
+  "fact": "We recommend that you configure teams to match the day-to-day working structure of your departmental teams.",
+  "source": "understanding-differences-and-similarities-between-groups-and-teams"
+ },
+ {
+  "id": "L6-team-1",
+  "section": 6,
+  "objective": 6,
+  "term": "Assign work to a team",
+  "plain": "When teams share work, a project manager can assign a task to a whole team instead of one person or job role. Team members see it in Teams > Team Requests and can volunteer to take it. A Workfront team is not the same as a project team, which is the people working on one project.",
+  "fact": "Once a team is created, the Project Manager can assign an entire team to a task instead of deciding on an individual or job role.",
+  "source": "teams-overview"
+ },
+ {
+  "id": "L6-grp-few",
+  "section": 6,
+  "objective": 6,
+  "term": "A few high-level groups",
+  "plain": "When you expand an instance, don't split departments into many small groups if they share projects and resources. A few high-level groups are often easier to run. Being in a group gives users access to anything shared with that group and its subgroups.",
+  "fact": "If departments in your organization often work together to manage projects and the resources on those projects, it might not be necessary to divide departments into many smaller groups. A few high level groups might work best.",
+  "source": "groups"
+ },
+ {
+  "id": "L6-grp-proj",
+  "section": 6,
+  "objective": 6,
+  "term": "Project group is not sharing",
+  "plain": "A project has exactly one group, which shows who owns it or who it is delivered for. Setting the group does not give that group's members access. Users from any group can work together on the project once it is shared with them or with their groups.",
+  "fact": "This does not implicitly grant each member of the group rights to the project. In order to have rights to the project users must have the project shared with them.",
+  "source": "groups"
+ },
+ {
+  "id": "L6-layout-1",
+  "section": 6,
+  "objective": 6,
+  "term": "Layout template assignment",
+  "plain": "A layout template shapes what users see: the Main Menu, left panel, Home, views, filters, groupings and on-screen terminology. Give each new team a layout template that fits its work, and assign it to groups, teams or job roles rather than to single users. Group administrators can build layout templates but can't assign them to job roles or teams.",
+  "fact": "After you create or modify a layout template, you can assign it to individual users, teams, groups, or job roles.",
+  "source": "create-and-manage-layout-templates"
+ },
+ {
+  "id": "L6-share-1",
+  "section": 6,
+  "objective": 6,
+  "term": "Make this public to external users",
+  "plain": "Make this public to external users creates a URL for a report. Anyone with the URL can see the report without a Workfront license, which helps when stakeholders outside the instance need it. Think before using it, because the link is open to whoever gets it.",
+  "fact": "Anyone with the URL can access the report, without having an Adobe Workfront license.",
+  "source": "share-report"
+ },
+ {
+  "id": "L6-prompt-1",
+  "section": 6,
+  "objective": 6,
+  "term": "Custom prompt",
+  "plain": "A custom prompt is a report prompt with predefined choices, each written in text mode with fixed filter rules. When someone runs the report they pick a choice but can't change its rules. One report can then serve several teams, each choosing its own slice.",
+  "fact": "A custom prompt is a predefined prompt where you hard code the filtering criteria before you run the report.",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "L6-prompt-2",
+  "section": 6,
+  "objective": 6,
+  "term": "Prompted report via public link",
+  "plain": "Prompts only work for people who run the report inside Workfront. If a prompted report is shared through a public link, viewers can't use the prompts, whether they are logged in or not. Use separate filtered reports when outside viewers need different slices.",
+  "fact": "When you share a prompted report, both logged in and not logged in users viewing the report using the public share link cannot run the report using its prompts.",
+  "source": "add-prompt-report"
+ },
+ {
+  "id": "L6-brd-1",
+  "section": 6,
+  "objective": 7,
+  "term": "Workfront Boards",
+  "plain": "Workfront Boards are shared boards made of columns and cards for team collaboration. A card can be anything: a task, an issue, a person or an idea. Boards are a quick, visual way to show where work stands without building a full project plan.",
+  "fact": "Adobe Workfront Boards are flexible tools that allow team collaboration by providing access to a shared board that contains columns and cards.",
+  "source": "boards-overview"
+ },
+ {
+  "id": "L6-brd-col",
+  "section": 6,
+  "objective": 7,
+  "term": "Columns as statuses",
+  "plain": "The most common way to show progress on a board is to let columns stand for statuses, such as To Do, In Progress and Done. A new board starts with three columns, and you can add, rename, reorder or delete them. A column that still holds cards, even archived ones, can't be deleted until you choose another column for them.",
+  "fact": "Showing task status is a common use for boards, but you can group any items together.",
+  "source": "boards-overview"
+ },
+ {
+  "id": "L6-brd-pol",
+  "section": 6,
+  "objective": 7,
+  "term": "Column policy (status update)",
+  "plain": "A column policy can update field values automatically when a card enters the column, for example setting the status to Complete. It also works the other way: if a card's status changes to match a column's policy, the card moves to that column. A card whose status matches no policy stays where it is.",
+  "fact": "When a card is moved to a column with a policy, the card status is updated to the status defined in the policy. This applies to both ad hoc and connected cards.",
+  "source": "manage-board-columns"
+ },
+ {
+  "id": "L6-brd-conn",
+  "section": 6,
+  "objective": 7,
+  "term": "Connected card",
+  "plain": "A connected card is linked to a real Workfront task or issue, while an ad hoc card lives only on the board. Name, description, assignees, status, planned completion date, story points, subtasks and documents stay in sync both ways. So progress shown on the board also shows on the task in the project.",
+  "fact": "A single connected task or issue can only be added once per board. The same task or issue can be connected to multiple boards.",
+  "source": "connected-cards"
+ },
+ {
+  "id": "L6-brd-sub",
+  "section": 6,
+  "objective": 7,
+  "term": "Subtasks on cards",
+  "plain": "Subtasks on a card create a parent and child hierarchy, and each one is also added to the task in the Workfront project. A counter shows how many subtasks are done out of the total. Subtasks only work on connected cards for tasks, not on ad hoc cards or issues.",
+  "fact": "Subtasks are only available on connected cards, and they are not available on issues.",
+  "source": "manage-subtasks-on-boards"
+ },
+ {
+  "id": "L6-brd-chk",
+  "section": 6,
+  "objective": 7,
+  "term": "Checklist items",
+  "plain": "A checklist breaks the work on a card into small steps, and it works on both ad hoc and connected cards. Each item can have a description, assignees, a due date and estimation hours. The counter on the card shows completed items out of the total, which gives a quick progress view.",
+  "fact": "The counter at the top of the checklist shows the number of completed items and the total number of items.",
+  "source": "manage-checklist-items"
+ },
+ {
+  "id": "L6-brd-cnt",
+  "section": 6,
+  "objective": 7,
+  "term": "Column card count",
+  "plain": "In the Configure panel, under Column, you can turn on Display a column card count. A counter then appears at the top of each column, so you see how much work sits in each stage. A column with a WIP limit gets no separate card counter, because the WIP counter already shows the number.",
+  "fact": "You can use a configuration setting to display the number of cards in each column.",
+  "source": "manage-board-columns"
+ },
+ {
+  "id": "L6-brd-wip",
+  "section": 6,
+  "objective": 7,
+  "term": "Work In Progress (WIP) limit",
+  "plain": "A Work In Progress (WIP) limit is a column policy that sets how many cards should be in a column. The counter at the top turns red when the column holds more cards than the limit. It is only a visual warning: Workfront still lets you add more cards.",
+  "fact": "The WIP limit is simply a visual warning and does not restrict you from having more items in each column than the limit you set.",
+  "source": "manage-wip-limit-on-board"
+ },
+ {
+  "id": "L6-brd-iter",
+  "section": 6,
+  "objective": 7,
+  "term": "Iteration metrics",
+  "plain": "For Agile work in a workstream, each iteration shows metrics: total points, completed points and remaining points. You see them above the Iteration Process board and on the workstream dashboard. The dashboard shows only the current iteration, so open the iteration board to review others.",
+  "fact": "Metrics are available for each iteration in a workstream, on the iteration process board and the dashboard.",
+  "source": "review-iteration-metrics"
+ },
+ {
+  "id": "L6-gadm-0",
+  "section": 6,
+  "objective": 8,
+  "term": "Why use group administrators",
+  "plain": "In a large organization the Workfront administrator doesn't have to run every department alone. A common model is one group per department, with subgroups below it, each managed by a group administrator. The Workfront administrator keeps the system-wide settings, and group administrators handle their own groups.",
+  "fact": "Instead, they can create a group for each department and subgroups within that group, each managed by a group administrator.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L6-gadm-1",
+  "section": 6,
+  "objective": 8,
+  "term": "Group administrator",
+  "plain": "A group administrator manages a group and its subgroups: users, layout templates, custom data, statuses and preferences. They can also manage teams, schedules, milestone paths, companies and custom forms for their groups. Some things stay with the Workfront administrator only, such as job roles, Kick-Starts, audit logs and system-level preferences.",
+  "fact": "A group administrator can manage the needs of a group, such as user membership, layout templates, custom data, statuses, and preferences.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L6-gadm-req",
+  "section": 6,
+  "objective": 8,
+  "term": "At least one group administrator",
+  "plain": "Every top-level group needs at least one group administrator. Subgroups don't need their own, because administrators of the groups above already manage them. A group administrator must have a Plan license, or a Standard license in the new model.",
+  "fact": "Every top-level group must have at least one group administrator.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L6-gadm-few",
+  "section": 6,
+  "objective": 8,
+  "term": "Fewer Workfront administrators",
+  "plain": "Many Workfront administrators means many people who can change the whole system. Before naming group administrators, Adobe suggests noting how many Workfront administrators and groups you have. Then check whether some Workfront administrators could become group administrators instead.",
+  "fact": "Determine whether you can change the access level of some of the Workfront administrators and designate them as group administrators instead.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L6-gadm-acc",
+  "section": 6,
+  "objective": 8,
+  "term": "Group admin needs higher access",
+  "plain": "A group administrator's access level must be higher than that of the users they manage. Adobe recommends Edit access to users, so they can log in as other users and reset passwords in their groups. These extra rights come from the access level, not from the group administrator role itself.",
+  "fact": "Group admins must have higher access than those they manage; otherwise, they will not be able to view or modify lower access levels.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L6-gadm-sub",
+  "section": 6,
+  "objective": 8,
+  "term": "Subgroup administration",
+  "plain": "Groups can have up to 14 levels of subgroups. Administrators of any group higher in the hierarchy can manage every subgroup below it. You can also name separate group administrators for a subgroup, but that is optional.",
+  "fact": "All group administrators in the hierarchy above a subgroup have administrative rights to manage that subgroup.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L6-gadm-2",
+  "section": 6,
+  "objective": 8,
+  "term": "Locked preferences (group admin)",
+  "plain": "Project, task, issue and timesheet preferences are set at the system level by the Workfront administrator. A group administrator can change one of them for a group only after the Workfront administrator unlocks it for groups. While a preference is locked, every group uses the system setting.",
+  "fact": "When a project preference, task or issue preference, or timesheets and hours preference is unlocked for groups throughout the system, edit that preference for groups you manage.",
+  "source": "group-administrators"
+ },
+ {
+  "id": "L6-gadm-lock",
+  "section": 6,
+  "objective": 8,
+  "term": "Locking a preference for subgroups",
+  "plain": "After a preference is unlocked at the system level, a group administrator can set it for the group and lock it again. Then the group and all its subgroups use the same setting, and subgroup admins can't change it. Talk to the subgroup admins first, because locking replaces settings they made.",
+  "fact": "Locking a project, task, or issue preference that you have configured at the level ensures that everyone in your group and in its subgroups is using the same setting for that preference.",
+  "source": "lock-or-unlock-a-group-preference"
+ },
+ {
+  "id": "L6-bl-1",
+  "section": 6,
+  "objective": 8,
+  "term": "Business Leader",
+  "plain": "The Business Leader is the person who makes decisions for a group, like the CMO for Marketing. A group administrator can assign one Business Leader to a group or subgroup. Unlike a group administrator, the Business Leader can't view or change the group's settings or members; the field is mainly used in reports.",
+  "fact": "Unlike the group administrator of a group, the Business leader doesn't have the ability to view or change any configurations or memberships for the group.",
+  "source": "business-leader-overview"
+ }
+]
